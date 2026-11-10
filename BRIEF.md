@@ -54,7 +54,7 @@ Tools:
 - ✅ Google Drive stores Raw photos, Ready to Post, TV packs and Briefs.
 - ✅ Metricool does scheduling and best-time lookup, and provides engagement metrics for the weekly review.
 - ✅ Gmail is available if Chowbus ever emails reports (future).
-- 💲 Higgsfield: cancelled, do not use. 💲 Canva Pro features (resize, brand templates, bulk autofill): not available. Canva Free is OK for manual touch-ups only.
+- ❌ (paid) Higgsfield: cancelled, do not use. ❌ (paid) Canva Pro features (resize, brand templates, bulk autofill): not available. Canva Free is OK for manual touch-ups only.
 - ⚠️ GitHub: a private repo holds this project.
 
 ## PROCESS
