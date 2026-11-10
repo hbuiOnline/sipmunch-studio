@@ -25,7 +25,8 @@ Design a finished, print-quality café poster for Sip Munch, using the attached 
 PRODUCT RULES (do not break):
 - Use the exact cup and drink from the attached photo: same cup shape, same white "Sip Munch – Coffee Tea & More" logo on the cup (same size and position, not redrawn), same foam colour and texture, same drink layers, ice and condensation.
 - The cup is clear plastic, so whatever is behind it must show through it naturally. Light it to match the poster background, with one soft contact shadow. It must look photographed in place, not cut out and pasted.
-- No extra props unless the style asks for them. No hands, no people, no straws.
+- Props: ONLY the PROPS listed in the drink block, small, placed naturally at the cup base, never covering the cup or any text. Same amount in every poster of a batch. No hands, no people, no straws.
+- The drink NAME must always appear clearly and be readable from a distance, even if the style's big words are different words.
 
 TEXT RULES:
 - Use ONLY the words given below, spelled exactly as written. No other words, no fake website, no address, no phone number, no social handles, no watermark.
@@ -45,7 +46,7 @@ STYLE: Warm paper background in the colour of the photo's backdrop. The drink na
 
 **STACK**: giant words filling the poster (TV portrait, feed)
 ```
-STYLE: Warm cream paper background with a subtle printed, slightly grainy texture. Three giant, ultra-condensed, heavy uppercase words in the drink's INK colour fill the whole poster from left edge to right edge, stacked tight with almost no line spacing: the three STACK WORDS below. The letters have a slightly worn, risograph/letterpress print texture. The cup is large and placed lower-right, overlapping and standing IN FRONT of the bottom two words, cutting into them. Small "Sip Munch" brand mark bottom-left in Jewel Green. Bold, confident, poster-like.
+STYLE: Warm cream paper background with a subtle printed, slightly grainy texture. Three giant, ultra-condensed, heavy uppercase words in the drink's INK colour fill the whole poster from left edge to right edge, stacked tight with almost no line spacing: the three STACK WORDS below. The letters have a slightly worn, risograph/letterpress print texture. The cup is large and placed lower-centre/right, standing IN FRONT of the bottom two words and covering at most a third of each, so every big word stays readable. Below the big words, on a clean band of paper: the drink NAME in a bold condensed uppercase in Jewel Green, then the SHORT LINE in small uppercase in the INK colour. Small SERIES words at the very top. Price (TV only) in a rounded INK-coloured box bottom-right with white numbers. Bottom-left: the Sip Munch wordmark in Jewel Green, styled like the logo on the cup (rounded bold "Sip Munch" with "COFFEE TEA & MORE" underneath). Bold, confident, poster-like.
 ```
 
 **VERTICAL**: rotated giant word, split panel (side TVs, stories)
@@ -106,6 +107,7 @@ INGREDIENTS: Lychee · Coconut water · Matcha foam
 TASTE NOTES: fresh · tropical · light
 STACK WORDS: LYCHEE / COCONUT / MATCHA
 VERTICAL WORD: ISLAND
+PROPS: 2 fresh lychees (one peeled), 2 camellia leaves, a few toasted coconut flakes
 SERIES: Shizuoka Series
 CTA: New at Sip Munch
 PRICE: $__.__
@@ -121,6 +123,7 @@ INGREDIENTS: Roasted rice · Jasmine green tea · Matcha foam
 TASTE NOTES: toasty · creamy · cozy
 STACK WORDS: ROASTED / RICE / MATCHA
 VERTICAL WORD: AMBER
+PROPS: a small pile of roasted rice grains, a small mound of matcha powder, 2 camellia leaves
 SERIES: Shizuoka Series
 CTA: New at Sip Munch
 PRICE: $__.__
@@ -136,10 +139,11 @@ INGREDIENTS: Matcha · Milk · Banana foam
 TASTE NOTES: silky · sweet · comforting
 STACK WORDS: MATCHA / OVER / BANANA
 VERTICAL WORD: NANA
+PROPS: 3 banana slices, 1 short peeled banana piece, a small mound of matcha powder, 2 camellia leaves
 SERIES: Shizuoka Series
 CTA: New at Sip Munch
-PRICE: $__.__
-COLOURS: INK #A87A06 (banana gold) · ACCENT #EFC64E (banana yellow) · pastel #F3D27A
+PRICE: $7.99
+COLOURS: INK #B8860B (warm banana gold) · ACCENT #EFC64E (banana yellow) · pastel #F3D27A
 ```
 
 **New drink (template)**
@@ -151,6 +155,7 @@ INGREDIENTS: · ·
 TASTE NOTES: · ·
 STACK WORDS: / /
 VERTICAL WORD:
+PROPS: (max 4 of the drink's own ingredients)
 SERIES:
 CTA:
 PRICE: $
@@ -168,6 +173,9 @@ BASE + STACK + TV portrait + Amber Green, pasted together in one message, with `
 3. The cup looks photographed in place (backdrop showing through the plastic, real shadow), not pasted.
 4. Social formats show no price; TV formats show the right price.
 5. Same style and format across the whole batch, with only the drink changing.
+
+## TV posters: resolution
+Gemini outputs about 1,000 px; the TVs are 2160×3840. AI-made posters look soft on the 4K screens because the text gets blurry when enlarged. For TVs, use the Gemini poster as the approved **design**, then have Claude rebuild it in Poster Studio at full 4K with sharp type (same layout, same words), using the hero photo.
 
 ## Saving
 Download (full size) → Drive `Products/<Series>/` → name it
