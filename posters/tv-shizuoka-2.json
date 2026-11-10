@@ -2,7 +2,7 @@
   "id": "tv-shizuoka-2",
   "template": "hero",
   "theme": "light",
-  "image": "../assets/aligned/amber-green-OLD.jpg",
+  "image": "../assets/aligned/amber-green-v2.jpg",
   "photoTop": "26%",
   "focus": { "portrait": "50% 70%" },
   "eyebrow": "Shizuoka Series · 2 of 3",

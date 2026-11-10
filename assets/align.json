@@ -1,8 +1,23 @@
 {
   "target_rim_width": 600,
   "photos": [
-    { "file": "island-shizuoka.jpg",   "rim_l": 330, "rim_r": 895,  "base_y": 1500 },
-    { "file": "amber-green-OLD.jpg",   "rim_l": 515, "rim_r": 1127, "base_y": 1628 },
-    { "file": "nana-shizuoka-OLD.jpg", "rim_l": 322, "rim_r": 800,  "base_y": 1622 }
+    {
+      "file": "island-shizuoka.jpg",
+      "rim_l": 328,
+      "rim_r": 972,
+      "base_y": 1500
+    },
+    {
+      "file": "amber-green-v2.jpg",
+      "rim_l": 170,
+      "rim_r": 495,
+      "base_y": 782
+    },
+    {
+      "file": "nana-shizuoka-OLD.jpg",
+      "rim_l": 322,
+      "rim_r": 800,
+      "base_y": 1622
+    }
   ]
 }

@@ -1,0 +1,6 @@
+{ "in": "amber-green-v2-raw.png", "out": "amber-green-v2-a.jpg",
+  "cup": [[163,298],[502,298],[452,792],[216,792]],
+  "regions": [
+    { "name": "matcha foam", "hue": [42, 70], "sat_min": 0.22, "y": [295, 520], "hue_shift": 20, "sat_mul": 1.10, "val_mul": 0.97, "feather": 3 },
+    { "name": "milk tea",    "hue": [24, 46], "sat_min": 0.12, "y": [455, 792], "sat_target": 0.24, "sat_pull": 0.75, "val_mul": 1.10, "val_add": 0.02, "feather": 5 }
+  ] }
