@@ -1,6 +1,7 @@
 { "in": "amber-green-v2-raw.png", "out": "amber-green-v2.jpg",
+  "_approved": "2026-11-10 by Han: TV set triptych v2 look",
   "cup": [[163,298],[502,298],[452,792],[216,792]],
   "regions": [
-    { "name": "matcha foam (approved look, close to Island Shizuoka)", "hue": [42, 70], "sat_min": 0.22, "y": [295, 520], "hue_shift": 9, "sat_mul": 1.28, "val_mul": 0.92, "feather": 3 },
-    { "name": "jasmine milk tea: brighter, more yellow", "hue": [24, 50], "sat_min": 0.12, "y": [455, 792], "hue_shift": 7, "sat_target": 0.40, "sat_pull": 0.75, "val_mul": 1.13, "val_add": 0.02, "feather": 5 }
+    { "name": "matcha foam (approved)", "hue": [42, 70], "sat_min": 0.22, "y": [295, 520], "hue_shift": 9, "sat_mul": 1.28, "val_mul": 0.92, "feather": 3 },
+    { "name": "milk tea (approved, light creamy beige)", "hue": [24, 46], "sat_min": 0.12, "y": [455, 792], "sat_target": 0.26, "sat_pull": 0.75, "val_mul": 1.10, "val_add": 0.02, "feather": 5 }
   ] }
