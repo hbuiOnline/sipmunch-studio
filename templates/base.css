@@ -1,0 +1,41 @@
+/* Sip Munch brand tokens — from the Visual Studio skill. Edit here, every template follows. */
+:root {
+  --munch-green: #0B8643;
+  --jewel-green: #106B39;
+  --deep-green: #0A3D22;
+  --honey-gold: #FBB861;
+  --paper: #FCF8F0;
+  --studio: #F5F5F0;
+  --ink: #14261B;
+  --font-head: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* --W --H --u (1% of the short side) and --s-* safe zones are injected per format */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: var(--W); height: var(--H); overflow: hidden; background: var(--paper); }
+body { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.canvas { position: relative; width: var(--W); height: var(--H); overflow: hidden; }
+.safe { position: absolute; top: var(--s-top); right: var(--s-right); bottom: var(--s-bottom); left: var(--s-left); display: flex; flex-direction: column; }
+
+.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo.contain { object-fit: contain; }
+
+.eyebrow { font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: calc(var(--u) * 2.6); color: var(--munch-green); }
+.headline { font-family: var(--font-head); font-weight: 900; line-height: .98; padding: .04em 0 .16em; letter-spacing: -.02em; font-size: calc(var(--u) * 12); color: var(--jewel-green); overflow: hidden; }
+.sub { font-weight: 500; font-size: calc(var(--u) * 3.6); line-height: 1.3; max-width: 26ch; overflow: hidden; }
+.cta { display: inline-flex; align-items: center; gap: .5em; align-self: flex-start; background: var(--munch-green); color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: calc(var(--u) * 3); padding: .8em 1.4em; border-radius: 999px; }
+.cta.gold { background: var(--honey-gold); color: var(--deep-green); }
+.price { font-family: var(--font-head); font-weight: 900; color: var(--deep-green); background: var(--honey-gold); border-radius: 999px; font-size: calc(var(--u) * 5); padding: .2em .7em; align-self: flex-start; }
+
+.brand { display: flex; align-items: center; gap: calc(var(--u) * 1.6); }
+.brand img { height: calc(var(--u) * 7); width: auto; }
+.mono { width: calc(var(--u) * 7); height: calc(var(--u) * 7); border-radius: 50%; background: var(--munch-green); color: #fff; display: grid; place-items: center; font-family: var(--font-head); font-weight: 900; font-size: calc(var(--u) * 3); }
+.wordmark { font-family: var(--font-head); font-weight: 900; font-size: calc(var(--u) * 3.6); color: var(--jewel-green); }
+
+/* dark theme: white type over photo */
+.theme-dark .headline, .theme-dark .wordmark, .theme-dark .sub { color: #fff; }
+.theme-dark .eyebrow { color: var(--honey-gold); }
+.theme-dark .mono { background: #fff; color: var(--munch-green); }
+
+/* QA overlay (only with --debug) */
+.debug .safe { outline: 3px dashed rgba(255, 0, 90, .8); }

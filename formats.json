@@ -1,0 +1,58 @@
+{
+  "_notes": "Every output size the studio renders. safe = px kept clear of platform UI (story bars, TikTok buttons, TV overscan, IG grid crop). showPrice follows the brand rule: prices only on in-store/TV/print, never on social or ads.",
+  "ig-feed": {
+    "label": "Instagram / Facebook feed 4:5 (preferred feed format)",
+    "w": 1080, "h": 1350, "kind": "social", "showPrice": false,
+    "safe": { "top": 70, "right": 80, "bottom": 70, "left": 80 },
+    "networks": ["instagram:POST", "facebook:POST"],
+    "why": "Fills the most screen in feed. Side safe zone survives the 3:4 profile-grid crop."
+  },
+  "square": {
+    "label": "Square 1:1 (carousels, flat-lays, Threads, X)",
+    "w": 1080, "h": 1080, "kind": "social", "showPrice": false,
+    "safe": { "top": 64, "right": 64, "bottom": 64, "left": 64 },
+    "networks": ["instagram:POST", "facebook:POST"]
+  },
+  "story": {
+    "label": "Story / Reel / TikTok cover 9:16",
+    "w": 1080, "h": 1920, "kind": "social", "showPrice": false,
+    "safe": { "top": 250, "right": 140, "bottom": 400, "left": 64 },
+    "networks": ["instagram:STORY", "facebook:STORY", "tiktok"],
+    "why": "Top 250px = profile bar; bottom 400px = reply box / caption; right 140px = TikTok like/share rail."
+  },
+  "pinterest": {
+    "label": "Pinterest pin 2:3",
+    "w": 1000, "h": 1500, "kind": "social", "showPrice": false,
+    "safe": { "top": 60, "right": 60, "bottom": 160, "left": 60 },
+    "networks": ["pinterest"]
+  },
+  "gbp": {
+    "label": "Google Business Profile 4:3",
+    "w": 1200, "h": 900, "kind": "social", "showPrice": false,
+    "safe": { "top": 60, "right": 60, "bottom": 60, "left": 60 },
+    "networks": ["gmb:photo"]
+  },
+  "landscape": {
+    "label": "Landscape 16:9 (Facebook link, YouTube, website hero)",
+    "w": 1920, "h": 1080, "kind": "social", "showPrice": false,
+    "safe": { "top": 80, "right": 100, "bottom": 80, "left": 100 },
+    "networks": ["facebook:POST"]
+  },
+  "tv-portrait": {
+    "label": "In-store TV 21\"x37\" portrait (42\" 4K screen turned vertical)",
+    "w": 2160, "h": 3840, "kind": "tv", "showPrice": true,
+    "safe": { "top": 192, "right": 108, "bottom": 192, "left": 108 },
+    "why": "21x37in is a 42-inch 16:9 panel. 2160x3840 is its native 4K pixel grid; 5% title-safe margin covers overscan."
+  },
+  "tv-landscape": {
+    "label": "In-store TV 37\"x21\" landscape (42\" 4K screen)",
+    "w": 3840, "h": 2160, "kind": "tv", "showPrice": true,
+    "safe": { "top": 108, "right": 192, "bottom": 108, "left": 192 }
+  },
+  "print-21x37": {
+    "label": "Printed poster 21\"x37\" @150dpi (PDF + PNG)",
+    "w": 3150, "h": 5550, "kind": "print", "showPrice": true, "inches": [21, 37],
+    "safe": { "top": 150, "right": 150, "bottom": 150, "left": 150 },
+    "why": "150dpi is sharp at poster viewing distance; 0.5in margin inside trim."
+  }
+}

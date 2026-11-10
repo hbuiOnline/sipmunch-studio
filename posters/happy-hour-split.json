@@ -1,0 +1,11 @@
+{
+  "id": "happy-hour-split",
+  "template": "split",
+  "image": "../assets/demo-matcha.jpg",
+  "focus": { "default": "50% 45%" },
+  "eyebrow": "Mon–Thu · 2–4pm",
+  "headline": "Boba Happy Hour",
+  "sub": "Add free boba to any milk tea.",
+  "cta": "Today only",
+  "formats": ["ig-feed", "story", "square", "landscape", "tv-portrait"]
+}

@@ -1,0 +1,162 @@
+#!/usr/bin/env node
+// Poster Studio renderer — "Remotion for stills".
+//   node render.mjs posters/<spec>.json [--formats ig-feed,story] [--motion] [--debug]
+// Renders one spec into every requested format, auto-fits the copy, checks the safe zones,
+// and writes PNG + JPG (+ PDF for print, + MP4 with --motion) to out/<id>/.
+import { createRequire } from 'node:module';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { resolve, dirname, join } from 'node:path';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+const ROOT = dirname(fileURLToPath(import.meta.url));
+
+const args = process.argv.slice(2);
+const specPath = args.find(a => !a.startsWith('--'));
+const flag = (n) => args.includes(`--${n}`);
+const opt = (n) => { const i = args.indexOf(`--${n}`); return i > -1 ? args[i + 1] : undefined; };
+if (!specPath) { console.error('usage: node render.mjs posters/<spec>.json [--formats a,b] [--motion] [--debug]'); process.exit(1); }
+
+const FORMATS = JSON.parse(readFileSync(join(ROOT, 'formats.json'), 'utf8'));
+const spec = JSON.parse(readFileSync(specPath, 'utf8'));
+const specDir = dirname(resolve(specPath));
+
+// format selection: --formats > spec.formats ; groups "social" | "tv" | "all"
+const groups = {
+  all: Object.keys(FORMATS).filter(k => !k.startsWith('_')),
+  social: Object.keys(FORMATS).filter(k => FORMATS[k].kind === 'social'),
+  tv: Object.keys(FORMATS).filter(k => FORMATS[k].kind === 'tv'),
+  print: Object.keys(FORMATS).filter(k => FORMATS[k].kind === 'print'),
+};
+const wanted = (opt('formats')?.split(',') || spec.formats || ['social', 'tv'])
+  .flatMap(f => groups[f] || [f]);
+for (const f of wanted) if (!FORMATS[f]) { console.error(`unknown format "${f}" — see formats.json`); process.exit(1); }
+
+// resolve local asset paths relative to the spec file
+const asset = (p) => !p ? p : /^(https?:|data:|file:)/.test(p) ? p : pathToFileURL(resolve(specDir, p)).href;
+const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo) };
+
+const font = (pkg, file) => pathToFileURL(join(ROOT, 'node_modules/@fontsource', pkg, 'files', file)).href;
+const fontCss = `
+@font-face{font-family:'Fraunces';font-weight:700;src:url(${font('fraunces', 'fraunces-latin-700-normal.woff2')})}
+@font-face{font-family:'Fraunces';font-weight:900;src:url(${font('fraunces', 'fraunces-latin-900-normal.woff2')})}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-400-normal.woff2')})}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-500-normal.woff2')})}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:600;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-600-normal.woff2')})}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-700-normal.woff2')})}`;
+const baseCss = readFileSync(join(ROOT, 'templates/base.css'), 'utf8');
+
+const template = (await import(pathToFileURL(join(ROOT, 'templates', `${spec.template || 'hero'}.mjs`)).href)).default;
+
+const outDir = join(ROOT, 'out', spec.id);
+mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const manifest = { id: spec.id, caption: spec.caption || '', created: new Date().toISOString(), files: [] };
+let problems = 0;
+
+for (const key of wanted) {
+  const f = FORMATS[key];
+  const orient = f.w > f.h * 1.15 ? 'landscape' : f.h > f.w * 1.15 ? 'portrait' : 'square';
+  const fmt = { ...f, key, orient };
+  // per-format overrides: spec.overrides["story"] = { headline: "shorter" }
+  const s = { ...baseSpec, ...(spec.overrides?.[key] || {}) };
+  const u = Math.min(f.w, f.h) / 100;
+  const vars = `--W:${f.w}px;--H:${f.h}px;--u:${u}px;` +
+    Object.entries(f.safe).map(([k, v]) => `--s-${k}:${v}px`).join(';');
+
+  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss}${baseCss}:root{${vars}}</style></head>
+<body class="${flag('debug') ? 'debug' : ''}">${template(s, fmt)}</body></html>`;
+
+  const ctx = await browser.newContext({ viewport: { width: f.w, height: f.h } });
+  const page = await ctx.newPage();
+  // load from a real file:// URL so local photos + fonts are allowed
+  const htmlPath = join(outDir, `.${key}.html`);
+  writeFileSync(htmlPath, html);
+  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+
+  // auto-fit + QA, inside the page
+  const qa = await page.evaluate((safe) => {
+    const notes = [];
+    const over = (el) => el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 2;
+    for (const el of document.querySelectorAll('[data-fit]')) {
+      const start = parseFloat(getComputedStyle(el).fontSize); let size = start;
+      while (over(el) && size > start * 0.4) { size *= 0.96; el.style.fontSize = size + 'px'; }
+      if (over(el)) notes.push(`headline still overflows — shorten it`);
+      else if (size < start * 0.6) notes.push(`headline shrunk to ${Math.round(size / start * 100)}% to fit — consider shorter copy for this size`);
+    }
+    for (const el of document.querySelectorAll('[data-fit-list]')) {
+      let z = 1;
+      // grow to fill big screens (TV), then step back once it overflows
+      while (!over(el) && z < 1.8) { z += 0.03; el.style.zoom = z; }
+      while (over(el) && z > 0.5) { z -= 0.03; el.style.zoom = z; }
+      if (over(el)) notes.push('menu list does not fit — split into two boards');
+      else if (z < 0.8) notes.push(`menu list scaled to ${Math.round(z * 100)}% — readable from distance?`);
+    }
+    const W = innerWidth, H = innerHeight;
+    const box = { l: safe.left, t: safe.top, r: W - safe.right, b: H - safe.bottom };
+    for (const el of document.querySelectorAll('.headline,.sub,.cta,.price,.eyebrow,.brand')) {
+      const r = el.getBoundingClientRect();
+      if (!r.width) continue;
+      if (r.left < box.l - 1 || r.top < box.t - 1 || r.right > box.r + 1 || r.bottom > box.b + 1)
+        notes.push(`.${el.className.split(' ')[0]} pokes outside the safe zone`);
+    }
+    const img = document.querySelector('img.photo');
+    if (img && img.naturalWidth && img.naturalWidth < img.getBoundingClientRect().width * 0.75)
+      notes.push(`photo is low-res for this size (${img.naturalWidth}px wide, shown at ${Math.round(img.getBoundingClientRect().width)}px)`);
+    if (img && !img.naturalWidth) notes.push('photo failed to load — check the image path');
+    return notes;
+  }, f.safe);
+
+  const base = join(outDir, `${spec.id}_${key}_${f.w}x${f.h}`);
+  const shot = async (o) => { try { await page.screenshot(o); } catch { await page.waitForTimeout(500); await page.screenshot(o); } };
+  await shot({ path: `${base}.png` });
+  const outputs = [`${base}.png`];
+  if (f.kind === 'social') {
+    await shot({ path: `${base}.jpg`, type: 'jpeg', quality: 92 });
+    outputs.push(`${base}.jpg`);
+  }
+  if (f.kind === 'print' && f.inches) {
+    const [wi, hi] = f.inches;
+    await page.pdf({ path: `${base}.pdf`, width: `${wi}in`, height: `${hi}in`, scale: (wi * 96) / f.w, printBackground: true, pageRanges: '1' });
+    outputs.push(`${base}.pdf`);
+  }
+  await ctx.close();
+
+  // motion version: slow push-in, 6s, for Reels/TikTok/Stories (stills can't be Reels)
+  if (flag('motion') && f.kind !== 'print') {
+    const mp4 = `${base}.mp4`;
+    const secs = spec.motionSeconds || 6, fps = 30, frames = secs * fps;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', `${base}.png`,
+      '-vf', `scale=${f.w * 2}:${f.h * 2},zoompan=z='1+0.06*on/${frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${frames}:s=${f.w}x${f.h}:fps=${fps},format=yuv420p`,
+      '-t', String(secs), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-movflags', '+faststart', mp4]);
+    outputs.push(mp4);
+  }
+
+  problems += qa.length;
+  const status = qa.length ? `⚠  ${qa.join(' | ')}` : '✓';
+  console.log(`${key.padEnd(13)} ${String(f.w + 'x' + f.h).padEnd(10)} ${status}`);
+  manifest.files.push({ format: key, label: f.label, networks: f.networks || [], kind: f.kind, outputs: outputs.map(p => p.replace(ROOT + '/', '')), qa });
+}
+await browser.close();
+
+const mPath = join(outDir, 'manifest.json');
+if (existsSync(mPath)) { // keep formats rendered in earlier runs
+  const old = JSON.parse(readFileSync(mPath, 'utf8'));
+  const done = new Set(manifest.files.map(f => f.format));
+  manifest.files = [...old.files.filter(f => !done.has(f.format)), ...manifest.files];
+}
+writeFileSync(mPath, JSON.stringify(manifest, null, 2));
+// contact sheet to eyeball every size at once
+const thumbs = manifest.files.map(m => {
+  const png = m.outputs.find(o => o.endsWith('.png')).split('/').pop();
+  return `<figure><img src="${png}"><figcaption><b>${m.format}</b> — ${m.label}${m.qa.length ? `<br><span class=w>⚠ ${m.qa.join('<br>⚠ ')}</span>` : ''}</figcaption></figure>`;
+}).join('');
+writeFileSync(join(outDir, 'index.html'), `<!doctype html><meta charset=utf-8><title>${spec.id}</title>
+<style>body{font:14px system-ui;background:#eee;margin:24px}main{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+figure{background:#fff;padding:12px;border-radius:10px;max-width:420px}img{max-width:396px;max-height:520px;display:block;box-shadow:0 2px 10px #0003}.w{color:#b45309}</style>
+<h1>${spec.id}</h1><main>${thumbs}</main>`);
+console.log(`\n${manifest.files.length} formats → out/${spec.id}/  (contact sheet: out/${spec.id}/index.html)${problems ? `  — ${problems} QA note(s)` : ''}`);

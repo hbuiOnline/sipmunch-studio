@@ -1,0 +1,30 @@
+{
+  "id": "matcha-launch",
+  "template": "hero",
+  "theme": "light",
+  "image": "../assets/demo-matcha.jpg",
+  "eyebrow": "New · Matcha Series",
+  "headline": "Strawberry\nMatcha",
+  "sub": "Ceremonial-grade matcha over fresh strawberry milk.",
+  "cta": "Order at the counter",
+  "price": "6.99",
+  "formats": [
+    "social",
+    "tv"
+  ],
+  "focus": {
+    "portrait": "50% 80%",
+    "square": "50% 85%",
+    "landscape": "50% 75%"
+  },
+  "overrides": {
+    "story": {
+      "sub": "Ceremonial matcha + fresh strawberry."
+    },
+    "square": {
+      "photoTop": "38%"
+    }
+  },
+  "caption": "Meet Strawberry Matcha 🍓🍵 Ceremonial-grade matcha over fresh strawberry milk. North Austin, come thirsty. #sipmunch #austinboba #matcha",
+  "photoTop": "30%"
+}
