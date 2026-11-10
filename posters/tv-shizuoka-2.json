@@ -1,0 +1,13 @@
+{
+  "id": "tv-shizuoka-2",
+  "template": "hero",
+  "theme": "light",
+  "image": "../assets/aligned/amber-green-OLD.jpg",
+  "photoTop": "26%",
+  "focus": { "portrait": "50% 70%" },
+  "eyebrow": "Shizuoka Series · 2 of 3",
+  "headline": "Amber\nGreen",
+  "sub": "Roasted rice milk tea, matcha foam",
+  "cta": "New · Order at the counter",
+  "formats": ["tv-portrait"]
+}

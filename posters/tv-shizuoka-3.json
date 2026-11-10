@@ -1,0 +1,13 @@
+{
+  "id": "tv-shizuoka-3",
+  "template": "hero",
+  "theme": "light",
+  "image": "../assets/aligned/nana-shizuoka-OLD.jpg",
+  "photoTop": "26%",
+  "focus": { "portrait": "50% 70%" },
+  "eyebrow": "Shizuoka Series · 3 of 3",
+  "headline": "Nana\nShizuoka",
+  "sub": "Matcha latte, banana foam",
+  "cta": "New · Order at the counter",
+  "formats": ["tv-portrait"]
+}

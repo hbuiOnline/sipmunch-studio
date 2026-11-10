@@ -1,0 +1,13 @@
+{
+  "id": "tv-shizuoka-1",
+  "template": "hero",
+  "theme": "light",
+  "image": "../assets/aligned/island-shizuoka.jpg",
+  "photoTop": "26%",
+  "focus": { "portrait": "50% 70%" },
+  "eyebrow": "Shizuoka Series · 1 of 3",
+  "headline": "Island\nShizuoka",
+  "sub": "Lychee coconut water under a cloud of matcha foam",
+  "cta": "New · Order at the counter",
+  "formats": ["tv-portrait"]
+}
