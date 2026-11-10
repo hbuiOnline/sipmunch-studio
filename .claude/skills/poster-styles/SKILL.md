@@ -21,6 +21,17 @@ different styles, never within one.
 
 English only. No second language unless Han asks.
 
+## Where photos live (Google Drive)
+`Sip Munch/Products/<Series>/` with names `<series>_<drink>_<stage>_v<N>.jpg`, where stage is
+`raw` (Gemini download) → `approved` (Claude colour-fixed, Han signed off) → `hero` (flat paper backdrop,
+no props: the source for every text-behind-cup style) / `duo` (two-tone backdrop for colorblock).
+Never overwrite; bump the version. Full guide + Gemini prompts: `docs/drive-readme.md` (copy in Drive:
+"READ ME — naming + Gemini prompts" in the Products folder).
+
+**Cutout rule (learned 2026-11-10):** never cut a clear cup out of a busy studio photo and drop it on a
+different colour. The old backdrop shows through the plastic and it looks pasted. Use `hero`/`duo` shots
+whose backdrop already matches the poster, and match the poster colour to the measured backdrop.
+
 ## Pipeline (run in order; each step re-runnable)
 
 1. **Photos approved.** Colour fixes are saved per photo as recipes (`assets/*-recolor-final.json`, `tools/recolor.py`, `tools/match_foam.py`). Re-apply them when a full-size version of the same photo arrives.
