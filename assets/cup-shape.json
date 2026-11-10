@@ -1,0 +1,6 @@
+{ "_note": "Outline of the Sip Munch clear cup in ALIGNED coordinates (rim width 600, base line ~1397). Measured 2026-11-10 on the Shizuoka set. Re-trace if align target changes.",
+  "files": ["island-shizuoka.jpg", "amber-green-v2.jpg", "nana-shizuoka-v2.jpg"],
+  "dome": { "cx": 607, "cy": 660, "rx": 305, "ry": 132 },
+  "body": [[302,660],[912,660],[900,700],[866,722],[777,1384],[427,1384],[341,722],[314,700]],
+  "base": { "cx": 602, "cy": 1382, "rx": 175, "ry": 14 },
+  "feather": 1.2 }

@@ -1,0 +1,15 @@
+{
+ "image": "amber-green-v2.jpg",
+ "cutout": "amber-green-v2_cup.png",
+ "size": [
+  1211,
+  1844
+ ],
+ "bg": "#ede5db",
+ "cup_bbox": [
+  302,
+  528,
+  912,
+  1396
+ ]
+}

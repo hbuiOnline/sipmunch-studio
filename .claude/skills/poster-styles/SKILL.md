@@ -1,0 +1,50 @@
+---
+name: poster-styles
+description: Sip Munch poster style library: turns approved drink photos into designed posters (text overlay, layout, colour) for TVs and social in a consistent batch. Use when asked to "add text to the posters", "design the posters", "use this Pinterest reference", "make it look like this", "new style", "make a batch/series", or after photos are approved and aligned. Also use to add a new style from reference images.
+---
+
+# Poster Styles
+
+One **series file** = one batch. Every poster in a batch uses the same style per placement
+(same fonts, layout, sizes); each drink brings only its own name, copy and flavour colour.
+That is what makes a batch look like a set. Variety comes **between** batches, by choosing
+different styles, never within one.
+
+## The library (`templates/styles/`)
+
+| Style | Idea (from Pinterest refs, rebuilt in our brand, not copied) | Best placement |
+|---|---|---|
+| `bold` | Huge condensed name (Anton), ingredients top-left, taste notes top-right, ✦ divider, angled flavour-colour slab behind the cup | Order-corner portrait TVs (reads across the room), stories |
+| `echo` | Name repeated in big serif rows (Fraunces); full name readable on top, repeat slides **behind** the cup; script eyebrow (Allura) | Feed 4:5, square, Pinterest |
+| `colorblock` | Flavour colour on top, matcha green below, cup floats across the seam; one colour in `blocks` = mono version | Stories, Reels/TikTok covers |
+| `editorial` | Oversized thin type (Be Vietnam Pro 200), (parenthesis) mood tags, airy. Landscape: text column left, cup right | Landscape side TVs, calm feed posts |
+
+English only. No second language unless Han asks.
+
+## Pipeline (run in order; each step re-runnable)
+
+1. **Photos approved.** Colour fixes are saved per photo as recipes (`assets/*-recolor-final.json`, `tools/recolor.py`, `tools/match_foam.py`). Re-apply them when a full-size version of the same photo arrives.
+2. **Align:** `python3 -I tools/align.py assets/align.json` gives every cup the same rim width, centre and table line. Measure `rim_l`, `rim_r`, `base_y` on the original photo; check with `--guides`.
+3. **Cut out:** `python3 -I tools/cutout.py assets/cup-shape.json` uses one traced cup outline for the whole series (aligned photos share it). It writes `<name>_cup.png` plus `<name>.json` (bbox, background colour). Check every cutout on a magenta background: no background slivers, no props.
+4. **Series file:** `posters/series/<batch>.json`. `shared` holds the copy that is the same for all; `placements` pairs each style with its formats; `items` holds the per-drink data (`name` as 2 words, `desc`, `ingredients`, `tags`, `ink`, `accent`, `blocks`, `topInk`, `price`).
+5. **Render:** `node tools/series.mjs posters/series/<batch>.json [--only echo] [--item amber]`.
+6. **Look at every output** (montage per style; read the image). Fix collisions in the template, not with one-off hacks, so every future batch benefits. Typical checks:
+   - text vs cup, text vs props, logo vs header,
+   - the same layout across all items (the cup must sit at the same spot in every poster),
+   - nothing outside the safe zones (the QA line must be ✓).
+7. **Review gate:** send Han one contact sheet per style. Nothing is scheduled or exported to TVs before he approves.
+
+## Colour rules per drink
+- `ink`: deep flavour colour used for type (must read on warm paper; aim for ≥3:1 contrast).
+- `accent`: lighter flavour colour for slabs. `blocks`: [flavour, matcha green `#6F9A3A`].
+- Matcha foam colour is locked to the approved Shizuoka look; never recolour foam per style.
+- Prices only on TV/print formats (the renderer enforces this). Fill `price` in items for TVs.
+
+## Adding a new style from references
+1. Name the transferable idea in one line (layout + type + colour move). Never reuse the reference's photo, logo, words or exact composition.
+2. Copy the closest style file, keep the `placeCup()` + `cutout()` layering (photo → text → cup → copy), and use only brand fonts (Fraunces, Plus Jakarta Sans, Anton, Be Vietnam Pro, Allura) or add one in `render.mjs` `FONTS`.
+3. Render all items of the current series in it, review, then add a row to the table above with "Best placement".
+
+## Known limits
+- The photos are ~1200 px wide after alignment; TV renders flag "low-res". Get full-size downloads from Gemini or upscale 4× (Upscayl) before final TV export.
+- Cutouts assume the standard Sip Munch clear cup at the aligned scale. New cup sizes need a re-traced `cup-shape.json`.

@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Shizuoka Series",
+  "script": "Shizuoka Series",
+  "badge": "New",
+  "cta": "New at Sip Munch",
+  "footer": [
+    "Shizuoka",
+    "Series"
+  ],
+  "key": "nana",
+  "aligned": "../../assets/aligned/nana-shizuoka-v2.jpg",
+  "name": [
+    "Nana",
+    "Shizuoka"
+  ],
+  "desc": "Matcha latte crowned with silky banana foam",
+  "tags": [
+    "silky",
+    "sweet",
+    "comforting"
+  ],
+  "ink": "#A87A06",
+  "accent": "#EFC64E",
+  "blocks": [
+    "#F3D27A",
+    "#6F9A3A"
+  ],
+  "topInk": "#6B4A00",
+  "price": "",
+  "ingredients": [
+    "Matcha",
+    "Milk",
+    "Banana foam"
+  ],
+  "id": "shizuoka_nana_editorial",
+  "template": "styles/editorial",
+  "formats": [
+    "tv-landscape"
+  ],
+  "cup": {
+    "image": "file:///home/user/poster-studio/assets/aligned/nana-shizuoka-v2.jpg",
+    "cutout": "file:///home/user/poster-studio/assets/aligned/nana-shizuoka-v2_cup.png",
+    "size": [
+      1211,
+      1844
+    ],
+    "bbox": [
+      302,
+      528,
+      912,
+      1396
+    ],
+    "bg": "#eae5da"
+  }
+}

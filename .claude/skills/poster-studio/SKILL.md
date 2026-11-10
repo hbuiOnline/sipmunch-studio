@@ -24,6 +24,9 @@ Run the `poster-scout` skill. Carry its Design decisions into the spec.
   Photoroom free tier). No text in the photo — text is added here.
 - Save into `assets/`. The renderer warns if a photo is too low-res for a format.
 
+## 3b. Designed posters (styles)
+For launches and batches, use the `poster-styles` skill (series file → `tools/series.mjs`). The single-spec flow below stays for quick one-offs.
+
 ## 4. Spec → `posters/<id>.json`
 ```json
 {

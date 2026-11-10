@@ -38,14 +38,17 @@ for (const f of wanted) if (!FORMATS[f]) { console.error(`unknown format "${f}" 
 const asset = (p) => !p ? p : /^(https?:|data:|file:)/.test(p) ? p : pathToFileURL(resolve(specDir, p)).href;
 const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo) };
 
-const font = (pkg, file) => pathToFileURL(join(ROOT, 'node_modules/@fontsource', pkg, 'files', file)).href;
-const fontCss = `
-@font-face{font-family:'Fraunces';font-weight:700;src:url(${font('fraunces', 'fraunces-latin-700-normal.woff2')})}
-@font-face{font-family:'Fraunces';font-weight:900;src:url(${font('fraunces', 'fraunces-latin-900-normal.woff2')})}
-@font-face{font-family:'Plus Jakarta Sans';font-weight:400;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-400-normal.woff2')})}
-@font-face{font-family:'Plus Jakarta Sans';font-weight:500;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-500-normal.woff2')})}
-@font-face{font-family:'Plus Jakarta Sans';font-weight:600;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-600-normal.woff2')})}
-@font-face{font-family:'Plus Jakarta Sans';font-weight:700;src:url(${font('plus-jakarta-sans', 'plus-jakarta-sans-latin-700-normal.woff2')})}`;
+// Fontsource CSS files carry every subset (latin, latin-ext, vietnamese) with unicode-range,
+// so Vietnamese diacritics render correctly. Add a weight here before using it in a template.
+const FONTS = {
+  'fraunces': [400, 600, 700, 900, '400-italic'],
+  'plus-jakarta-sans': [400, 500, 600, 700, 800],
+  'anton': [400],
+  'be-vietnam-pro': [200, 300, 400, 600, 800],
+  'allura': [400],
+};
+const fontLinks = Object.entries(FONTS).flatMap(([pkg, ws]) => ws.map(w =>
+  `<link rel="stylesheet" href="${pathToFileURL(join(ROOT, 'node_modules/@fontsource', pkg, `${w}.css`)).href}">`)).join('');
 const baseCss = readFileSync(join(ROOT, 'templates/base.css'), 'utf8');
 
 const template = (await import(pathToFileURL(join(ROOT, 'templates', `${spec.template || 'hero'}.mjs`)).href)).default;
@@ -67,7 +70,7 @@ for (const key of wanted) {
   const vars = `--W:${f.w}px;--H:${f.h}px;--u:${u}px;` +
     Object.entries(f.safe).map(([k, v]) => `--s-${k}:${v}px`).join(';');
 
-  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss}${baseCss}:root{${vars}}</style></head>
+  const html = `<!doctype html><html><head><meta charset="utf-8">${fontLinks}<style>${baseCss}:root{${vars}}</style></head>
 <body class="${flag('debug') ? 'debug' : ''}">${template(s, fmt)}</body></html>`;
 
   const ctx = await browser.newContext({ viewport: { width: f.w, height: f.h } });
@@ -88,6 +91,14 @@ for (const key of wanted) {
       if (over(el)) notes.push(`headline still overflows — shorten it`);
       else if (size < start * 0.6) notes.push(`headline shrunk to ${Math.round(size / start * 100)}% to fit — consider shorter copy for this size`);
     }
+    // rows that must share ONE size (echo rows, split names): shrink together until all fit the width
+    for (const box of document.querySelectorAll('[data-fit-rows]')) {
+      const rows = [...box.children]; let size = parseFloat(getComputedStyle(rows[0]).fontSize);
+      const tooWide = () => rows.some(r => r.scrollWidth > r.clientWidth + 2);
+      const grow = parseFloat(box.dataset.fitRows || '0');
+      if (grow) { while (!tooWide() && size < grow) { size *= 1.03; rows.forEach(r => r.style.fontSize = size + 'px'); } }
+      while (tooWide() && size > 8) { size *= 0.97; rows.forEach(r => r.style.fontSize = size + 'px'); }
+    }
     for (const el of document.querySelectorAll('[data-fit-list]')) {
       let z = 1;
       // grow to fill big screens (TV), then step back once it overflows
@@ -104,7 +115,7 @@ for (const key of wanted) {
       if (r.left < box.l - 1 || r.top < box.t - 1 || r.right > box.r + 1 || r.bottom > box.b + 1)
         notes.push(`.${el.className.split(' ')[0]} pokes outside the safe zone`);
     }
-    const img = document.querySelector('img.photo');
+    const img = document.querySelector('img.photo, img.qa-photo');
     if (img && img.naturalWidth && img.naturalWidth < img.getBoundingClientRect().width * 0.75)
       notes.push(`photo is low-res for this size (${img.naturalWidth}px wide, shown at ${Math.round(img.getBoundingClientRect().width)}px)`);
     if (img && !img.naturalWidth) notes.push('photo failed to load — check the image path');

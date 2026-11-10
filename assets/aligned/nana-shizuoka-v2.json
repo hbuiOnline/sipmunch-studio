@@ -1,0 +1,15 @@
+{
+ "image": "nana-shizuoka-v2.jpg",
+ "cutout": "nana-shizuoka-v2_cup.png",
+ "size": [
+  1211,
+  1844
+ ],
+ "bg": "#eae5da",
+ "cup_bbox": [
+  302,
+  528,
+  912,
+  1396
+ ]
+}

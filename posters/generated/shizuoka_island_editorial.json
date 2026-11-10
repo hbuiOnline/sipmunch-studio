@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Shizuoka Series",
+  "script": "Shizuoka Series",
+  "badge": "New",
+  "cta": "New at Sip Munch",
+  "footer": [
+    "Shizuoka",
+    "Series"
+  ],
+  "key": "island",
+  "aligned": "../../assets/aligned/island-shizuoka.jpg",
+  "name": [
+    "Island",
+    "Shizuoka"
+  ],
+  "desc": "Lychee coconut water under a cloud of Shizuoka matcha foam",
+  "tags": [
+    "fresh",
+    "tropical",
+    "light"
+  ],
+  "ink": "#B83A5E",
+  "accent": "#E8899F",
+  "blocks": [
+    "#F2B6C3",
+    "#6F9A3A"
+  ],
+  "topInk": "#7A1F3A",
+  "price": "",
+  "ingredients": [
+    "Lychee",
+    "Coconut water",
+    "Matcha foam"
+  ],
+  "id": "shizuoka_island_editorial",
+  "template": "styles/editorial",
+  "formats": [
+    "tv-landscape"
+  ],
+  "cup": {
+    "image": "file:///home/user/poster-studio/assets/aligned/island-shizuoka.jpg",
+    "cutout": "file:///home/user/poster-studio/assets/aligned/island-shizuoka_cup.png",
+    "size": [
+      1211,
+      1844
+    ],
+    "bbox": [
+      302,
+      528,
+      912,
+      1396
+    ],
+    "bg": "#ebe6dd"
+  }
+}
