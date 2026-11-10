@@ -46,7 +46,7 @@ STYLE: Warm paper background in the colour of the photo's backdrop. The drink na
 
 **STACK**: giant words filling the poster (TV portrait, feed)
 ```
-STYLE: Warm cream paper background with a subtle printed, slightly grainy texture. Three giant, ultra-condensed, heavy uppercase words in the drink's INK colour fill the whole poster from left edge to right edge, stacked tight with almost no line spacing: the three STACK WORDS below. The letters have a slightly worn, risograph/letterpress print texture. The cup is large and placed lower-centre/right, standing IN FRONT of the bottom two words and covering at most a third of each, so every big word stays readable. Below the big words, on a clean band of paper: the drink NAME in a bold condensed uppercase in Jewel Green, then the SHORT LINE in small uppercase in the INK colour. Small SERIES words at the very top. Price (TV only) in a rounded INK-coloured box bottom-right with white numbers. Bottom-left: the Sip Munch wordmark in Jewel Green, styled like the logo on the cup (rounded bold "Sip Munch" with "COFFEE TEA & MORE" underneath). Bold, confident, poster-like.
+STYLE: Warm cream paper background with a subtle printed, slightly grainy texture. Three giant, ultra-condensed, heavy uppercase words in the drink's INK colour fill the whole poster from left edge to right edge, stacked tight with almost no line spacing: the three STACK WORDS below, in that order. They describe the drink from the top down: the first word is the top layer (the foam), "OVER", then what is underneath. Never swap them. The letters have a slightly worn, risograph/letterpress print texture. The cup is large and placed lower-centre/right, standing IN FRONT of the bottom two words and covering at most a third of each, so every big word stays readable. Below the big words, on a clean band of paper: the drink NAME in a bold condensed uppercase in Jewel Green, then the SHORT LINE in small uppercase in the INK colour. Small SERIES words at the very top. Price (TV only) in a rounded INK-coloured box bottom-right with white numbers. Bottom-left: the Sip Munch wordmark in Jewel Green, styled like the logo on the cup (rounded bold "Sip Munch" with "COFFEE TEA & MORE" underneath). Bold, confident, poster-like.
 ```
 
 **VERTICAL**: rotated giant word, split panel (side TVs, stories)
@@ -105,7 +105,7 @@ NAME: Island Shizuoka
 SHORT LINE: Lychee coconut water under a cloud of Shizuoka matcha foam
 INGREDIENTS: Lychee · Coconut water · Matcha foam
 TASTE NOTES: fresh · tropical · light
-STACK WORDS: LYCHEE / COCONUT / MATCHA
+STACK WORDS: MATCHA / OVER / LYCHEE
 VERTICAL WORD: ISLAND
 PROPS: 2 fresh lychees (one peeled), 2 camellia leaves, a few toasted coconut flakes
 SERIES: Shizuoka Series
@@ -121,7 +121,7 @@ NAME: Amber Green
 SHORT LINE: Roasted rice jasmine milk tea topped with matcha foam
 INGREDIENTS: Roasted rice · Jasmine green tea · Matcha foam
 TASTE NOTES: toasty · creamy · cozy
-STACK WORDS: ROASTED / RICE / MATCHA
+STACK WORDS: MATCHA / OVER / RICE
 VERTICAL WORD: AMBER
 PROPS: a small pile of roasted rice grains, a small mound of matcha powder, 2 camellia leaves
 SERIES: Shizuoka Series
@@ -137,7 +137,7 @@ NAME: Nana Shizuoka
 SHORT LINE: Matcha latte crowned with silky banana foam
 INGREDIENTS: Matcha · Milk · Banana foam
 TASTE NOTES: silky · sweet · comforting
-STACK WORDS: MATCHA / OVER / BANANA
+STACK WORDS: BANANA / OVER / MATCHA
 VERTICAL WORD: NANA
 PROPS: 3 banana slices, 1 short peeled banana piece, a small mound of matcha powder, 2 camellia leaves
 SERIES: Shizuoka Series
@@ -153,7 +153,7 @@ NAME:
 SHORT LINE:
 INGREDIENTS: · ·
 TASTE NOTES: · ·
-STACK WORDS: / /
+STACK WORDS: <TOP LAYER> / OVER / <LAYER UNDERNEATH>
 VERTICAL WORD:
 PROPS: (max 4 of the drink's own ingredients)
 SERIES:
@@ -168,6 +168,7 @@ COLOURS: INK # (deep flavour colour, readable on paper) · ACCENT # (lighter fla
 BASE + STACK + TV portrait + Amber Green, pasted together in one message, with `shizuoka_amber-green_hero_v1.jpg` attached from Drive.
 
 ## Check every result before saving (regenerate if any fail)
+0. The drink NAME is on the poster (e.g. "Nana Shizuoka"), and the STACK WORDS are top layer first ("BANANA OVER MATCHA", not "MATCHA OVER BANANA").
 1. Every word spelled exactly as given, and no extra words (AI often adds fake addresses, handles or gibberish).
 2. The cup logo is the real one, not redrawn, and readable.
 3. The cup looks photographed in place (backdrop showing through the plastic, real shadow), not pasted.
