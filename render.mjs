@@ -99,6 +99,14 @@ for (const key of wanted) {
       if (grow) { while (!tooWide() && size < grow) { size *= 1.03; rows.forEach(r => r.style.fontSize = size + 'px'); } }
       while (tooWide() && size > 8) { size *= 0.97; rows.forEach(r => r.style.fontSize = size + 'px'); }
     }
+    // justified stacks: stretch each row horizontally so every word spans the full width (poster-stack look)
+    for (const box of document.querySelectorAll('[data-justify-rows]')) {
+      const maxStretch = parseFloat(box.dataset.justifyRows || '1.7');
+      for (const span of box.querySelectorAll(':scope > div > span')) {
+        const k = Math.min(maxStretch, box.clientWidth / span.getBoundingClientRect().width);
+        span.style.transform = `scaleX(${k})`;
+      }
+    }
     for (const el of document.querySelectorAll('[data-fit-list]')) {
       let z = 1;
       // grow to fill big screens (TV), then step back once it overflows

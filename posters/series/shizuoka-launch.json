@@ -39,6 +39,15 @@
         "tv-landscape"
       ],
       "why": "side TVs: calm, airy, brand mood"
+    },
+    {
+      "style": "stack",
+      "formats": [
+        "ig-feed",
+        "story",
+        "tv-portrait"
+      ],
+      "why": "hook as tinted texture, name solid — strongest hierarchy"
     }
   ],
   "items": [
@@ -67,6 +76,11 @@
         "Lychee",
         "Coconut water",
         "Matcha foam"
+      ],
+      "hook": [
+        "Matcha",
+        "Over",
+        "Lychee"
       ]
     },
     {
@@ -94,6 +108,11 @@
         "Roasted rice",
         "Jasmine green tea",
         "Matcha foam"
+      ],
+      "hook": [
+        "Matcha",
+        "Over",
+        "Rice"
       ]
     },
     {
@@ -121,6 +140,11 @@
         "Matcha",
         "Milk",
         "Banana foam"
+      ],
+      "hook": [
+        "Banana",
+        "Over",
+        "Matcha"
       ]
     }
   ]

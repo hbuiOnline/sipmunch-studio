@@ -32,6 +32,11 @@
     "Coconut water",
     "Matcha foam"
   ],
+  "hook": [
+    "Matcha",
+    "Over",
+    "Lychee"
+  ],
   "id": "shizuoka_island_echo",
   "template": "styles/echo",
   "formats": [

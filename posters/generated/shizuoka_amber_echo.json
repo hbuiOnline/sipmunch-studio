@@ -32,6 +32,11 @@
     "Jasmine green tea",
     "Matcha foam"
   ],
+  "hook": [
+    "Matcha",
+    "Over",
+    "Rice"
+  ],
   "id": "shizuoka_amber_echo",
   "template": "styles/echo",
   "formats": [

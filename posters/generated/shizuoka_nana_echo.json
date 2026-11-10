@@ -32,6 +32,11 @@
     "Milk",
     "Banana foam"
   ],
+  "hook": [
+    "Banana",
+    "Over",
+    "Matcha"
+  ],
   "id": "shizuoka_nana_echo",
   "template": "styles/echo",
   "formats": [

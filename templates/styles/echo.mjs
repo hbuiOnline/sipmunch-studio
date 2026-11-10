@@ -1,6 +1,6 @@
 // ECHO — the drink name repeats in big serif rows; the cup stands in front of the lower rows.
 // Inspired by typographic "repeat" posters. Best: feed 4:5, square, Pinterest, portrait TV.
-import { placeCup, brandMark, esc, price } from './_cup.mjs';
+import { placeCup, brandMark, brandIcon, ghost, esc, price } from './_cup.mjs';
 
 export default function echo(spec, fmt) {
   const { W, H, u, safe } = dims(fmt);
@@ -23,18 +23,18 @@ export default function echo(spec, fmt) {
   return `
 <div class="canvas" style="background:${spec.cup.bg}">
   ${c.photo()}
-  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;top:${safe.top}px;text-align:center;font-family:Allura,cursive;font-size:${u * 7}px;color:${spec.ink};line-height:1">${esc(spec.script || 'Shizuoka Series')}</div>
+  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;top:${safe.top}px;text-align:center;font-family:Allura,cursive;font-size:${u * 7}px;color:${spec.ink};line-height:1">${esc(spec.script || spec.eyebrow || '')}</div>
   <div data-fit-rows="0" style="position:absolute;left:${safe.left}px;right:${safe.right}px;top:${rowsTop}px">
-    ${rows.map(w => `<div style="font-family:Fraunces,serif;font-weight:700;letter-spacing:-.02em;line-height:.98;color:${spec.ink};text-align:center;white-space:nowrap;overflow:hidden;font-size:${size}px">${esc(w)}</div>`).join('')}
+    ${rows.map((w, i) => `<div style="font-family:Fraunces,serif;font-weight:700;letter-spacing:-.02em;line-height:.98;color:${i < words.length ? spec.ink : ghost(spec.ink, spec.cup.bg, spec.ghostPct || 22)};text-align:center;white-space:nowrap;overflow:hidden;font-size:${size}px">${esc(w)}</div>`).join('')}
   </div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:${safe.bottom + u * 16}px;background:linear-gradient(180deg,transparent 0,${spec.cup.bg} ${u * 8}px)"></div>
   ${c.cutout('0 2px 6px rgba(0,0,0,.08)')}
-  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;bottom:${safe.bottom}px;display:flex;align-items:center;justify-content:space-between;gap:${u * 2}px">
-    <div style="display:flex;align-items:center;gap:${u * 2}px">
-      ${spec.cta ? `<div class="cta" style="background:${spec.ink}">${esc(spec.cta)}</div>` : ''}
-      ${price(spec, fmt, `font-size:${u * 6}px;color:${spec.ink};line-height:1`)}
+  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;bottom:${safe.bottom}px;display:flex;align-items:flex-end;justify-content:space-between;gap:${u * 3}px">
+    <div style="display:flex;flex-direction:column;gap:${u * 0.8}px;max-width:70%">
+      <div style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:${u * 2.1}px;color:${spec.ink}">${esc(spec.badge || 'New')}</div>
+      <div style="font-weight:500;font-size:${u * 2.9}px;line-height:1.3;color:var(--ink)">${esc(spec.desc)}</div>
     </div>
-    ${brandMark()}
+    <div style="display:flex;align-items:center;gap:${u * 2}px">${price(spec, fmt, `font-size:${u * 6}px;color:${spec.ink};line-height:1`)}${brandIcon(spec, u * 7)}</div>
   </div>
 </div>`;
 }

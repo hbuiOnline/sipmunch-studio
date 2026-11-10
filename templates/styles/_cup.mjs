@@ -27,3 +27,12 @@ export const brandMark = (color = 'var(--jewel-green)', mono = 'var(--munch-gree
 
 export const price = (spec, fmt, style = '') =>
   fmt.showPrice && spec.price ? `<div style="font-family:Anton,sans-serif;${style}">$${esc(spec.price)}</div>` : '';
+
+// Icon-only brand mark (no wordmark) — keeps posters quiet. Uses spec.logoIcon (transparent PNG) when
+// provided, otherwise the SM monogram as a stand-in.
+export const brandIcon = (spec, size, bg = 'var(--munch-green)', fg = '#fff') => spec.logoIcon
+  ? `<img src="${spec.logoIcon}" style="height:${size}px;width:auto">`
+  : `<div style="width:${size}px;height:${size}px;border-radius:50%;background:${bg};color:${fg};display:grid;place-items:center;font-family:Fraunces,serif;font-weight:900;font-size:${size * 0.42}px">SM</div>`;
+
+// A quiet tint of a colour on the paper: used for "texture" type that sits behind the cup.
+export const ghost = (ink, bg, pct = 22) => `color-mix(in srgb, ${ink} ${pct}%, ${bg})`;
