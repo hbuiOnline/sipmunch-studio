@@ -1,0 +1,8 @@
+{ "in": "amber-green-v2-raw.png", "out": "amber-green-v2.jpg",
+  "cup": [[163,298],[502,298],[452,792],[216,792]],
+  "hue": [40, 75], "sat_min": 0.22,
+  "ref": { "file": "island-shizuoka.jpg", "cup": [[300,600],[1000,600],[960,880],[340,880]], "y": [600, 880] },
+  "layers": [
+    { "name": "matcha foam -> Island Shizuoka foam", "match_ref": true, "hue": [42, 70], "sat_min": 0.22, "y": [295, 520], "feather": 3 },
+    { "name": "jasmine milk tea, warmer", "hue": [24, 46], "sat_min": 0.12, "y": [455, 792], "hue_shift": 5, "sat_target": 0.34, "sat_pull": 0.75, "val_mul": 1.10, "feather": 5 }
+  ] }
