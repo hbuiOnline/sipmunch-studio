@@ -7,6 +7,7 @@
     "Shizuoka",
     "Series"
   ],
+  "logoIcon": "file:///home/user/poster-studio/assets/brand/logo-icon.png",
   "key": "island",
   "aligned": "../../assets/aligned/island-shizuoka.jpg",
   "name": [
@@ -40,9 +41,11 @@
   "id": "shizuoka_island_stack",
   "template": "styles/stack",
   "formats": [
+    "tv-portrait",
     "ig-feed",
     "story",
-    "tv-portrait"
+    "square",
+    "tv-landscape"
   ],
   "cup": {
     "image": "file:///home/user/poster-studio/assets/aligned/island-shizuoka.jpg",

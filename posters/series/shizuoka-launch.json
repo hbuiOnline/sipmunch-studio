@@ -9,7 +9,8 @@
     "footer": [
       "Shizuoka",
       "Series"
-    ]
+    ],
+    "logoIcon": "../../assets/brand/logo-icon.png"
   },
   "placements": [
     {
@@ -43,11 +44,13 @@
     {
       "style": "stack",
       "formats": [
+        "tv-portrait",
         "ig-feed",
         "story",
-        "tv-portrait"
+        "square",
+        "tv-landscape"
       ],
-      "why": "hook as tinted texture, name solid — strongest hierarchy"
+      "why": "approved hero style: full-bleed hook, name solid, price on TV"
     }
   ],
   "items": [
@@ -135,7 +138,7 @@
         "#6F9A3A"
       ],
       "topInk": "#6B4A00",
-      "price": "",
+      "price": "7.99",
       "ingredients": [
         "Matcha",
         "Milk",

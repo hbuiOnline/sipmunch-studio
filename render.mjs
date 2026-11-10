@@ -103,7 +103,11 @@ for (const key of wanted) {
     for (const box of document.querySelectorAll('[data-justify-rows]')) {
       const maxStretch = parseFloat(box.dataset.justifyRows || '1.7');
       for (const span of box.querySelectorAll(':scope > div > span')) {
-        const k = Math.min(maxStretch, box.clientWidth / span.getBoundingClientRect().width);
+        const w0 = span.getBoundingClientRect().width;
+        const k = Math.min(maxStretch, box.clientWidth / w0);
+        const extra = box.clientWidth - w0 * k;                 // still short? open the letter spacing
+        const n = span.textContent.length;
+        // whatever is left stays as even space on both sides (rows are centred)
         span.style.transform = `scaleX(${k})`;
       }
     }

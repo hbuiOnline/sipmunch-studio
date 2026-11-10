@@ -7,6 +7,7 @@
     "Shizuoka",
     "Series"
   ],
+  "logoIcon": "file:///home/user/poster-studio/assets/brand/logo-icon.png",
   "key": "nana",
   "aligned": "../../assets/aligned/nana-shizuoka-v2.jpg",
   "name": [
@@ -26,7 +27,7 @@
     "#6F9A3A"
   ],
   "topInk": "#6B4A00",
-  "price": "",
+  "price": "7.99",
   "ingredients": [
     "Matcha",
     "Milk",
@@ -40,9 +41,11 @@
   "id": "shizuoka_nana_stack",
   "template": "styles/stack",
   "formats": [
+    "tv-portrait",
     "ig-feed",
     "story",
-    "tv-portrait"
+    "square",
+    "tv-landscape"
   ],
   "cup": {
     "image": "file:///home/user/poster-studio/assets/aligned/nana-shizuoka-v2.jpg",

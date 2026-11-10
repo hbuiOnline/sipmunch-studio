@@ -26,6 +26,7 @@ for (const item of series.items) {
     if (opt('only') && !opt('only').includes(pl.style)) continue;
     const id = `${series.id}_${item.key}_${pl.style}`;
     const spec = { ...series.shared, ...item, ...(pl.overrides || {}), id, template: `styles/${pl.style}`, formats: pl.formats, cup };
+    if (spec.logoIcon && !/^(file|https?):/.test(spec.logoIcon)) spec.logoIcon = pathToFileURL(resolve(base, spec.logoIcon)).href;
     const p = join(outSpecs, `${id}.json`);
     writeFileSync(p, JSON.stringify(spec, null, 2));
     process.stdout.write(`\n▸ ${id}\n`);
