@@ -32,6 +32,11 @@ Never overwrite; bump the version. Full guide + Gemini prompts: `docs/drive-read
 different colour. The old backdrop shows through the plastic and it looks pasted. Use `hero`/`duo` shots
 whose backdrop already matches the poster, and match the poster colour to the measured backdrop.
 
+**Copy rules (learned 2026-11-10 from Han's review):**
+- The drink NAME must appear on every poster, whatever the big headline words are.
+- "X over Y" headlines describe the drink top-down: the top layer (foam) first. Nana Shizuoka = "BANANA OVER MATCHA", never "MATCHA OVER BANANA".
+- Gemini prompt kit lives in `docs/gemini-poster-kit.md` (Drive: Products / "Gemini Poster Kit v3"). Keep both in sync and bump the version in the title.
+
 ## Pipeline (run in order; each step re-runnable)
 
 1. **Photos approved.** Colour fixes are saved per photo as recipes (`assets/*-recolor-final.json`, `tools/recolor.py`, `tools/match_foam.py`). Re-apply them when a full-size version of the same photo arrives.
