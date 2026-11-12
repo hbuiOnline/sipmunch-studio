@@ -17,11 +17,13 @@ const outSpecs = join(ROOT, 'posters', 'generated'); mkdirSync(outSpecs, { recur
 
 for (const item of series.items) {
   if (opt('item') && !opt('item').includes(item.key)) continue;
-  const metaPath = resolve(base, item.aligned.replace(/\.jpg$/, '.json'));
+  // series.source = 'bleed' uses the original photo full-bleed with an extended studio backdrop (tools/extend.py)
+  const src = series.source === 'bleed' ? item.aligned.replace('/aligned/', '/bleed/') : item.aligned;
+  const metaPath = resolve(base, src.replace(/\.jpg$/, '.json'));
   const meta = JSON.parse(readFileSync(metaPath, 'utf8'));
   const dir = dirname(metaPath);
   const cup = { image: pathToFileURL(join(dir, meta.image)).href, cutout: pathToFileURL(join(dir, meta.cutout)).href,
-                size: meta.size, bbox: meta.cup_bbox, bg: item.bg || meta.bg };
+                size: meta.size, bbox: meta.cup_bbox, bg: item.bg || meta.bg, bleed: !!meta.bleed };
   for (const pl of series.placements) {
     if (opt('only') && !opt('only').includes(pl.style)) continue;
     const id = `${series.id}_${item.key}_${pl.style}`;

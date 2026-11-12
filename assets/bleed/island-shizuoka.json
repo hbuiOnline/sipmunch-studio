@@ -1,0 +1,16 @@
+{
+ "image": "island-shizuoka.jpg",
+ "cutout": "island-shizuoka_cup.png",
+ "size": [
+  2057,
+  3779
+ ],
+ "bg": "#ece4dc",
+ "cup_bbox": [
+  733,
+  1826,
+  1327,
+  2686
+ ],
+ "bleed": true
+}

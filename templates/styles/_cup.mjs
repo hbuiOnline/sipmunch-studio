@@ -16,7 +16,7 @@ export function placeCup(cup, fmt, { cupW, cx, bottom }) {
     cupH: (y1 - y0) * s,
     cupTop: top + y0 * s,
     // full photo (props + backdrop), edges faded into the canvas colour
-    photo: (fade = true) => `<img class="qa-photo" src="${cup.image}" style="${box};${fade ? 'mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 58%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 58%,transparent 100%)' : ''}">`,
+    photo: (fade = true) => `<img class="qa-photo" src="${cup.image}" style="${box};${fade && !cup.bleed ? 'mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 58%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 58%,transparent 100%)' : ''}">`,
     // cup only, for the layer that sits in front of text
     cutout: (shadow = '') => `<img src="${cup.cutout}" style="${box};${shadow ? `filter:drop-shadow(${shadow})` : ''}">`,
   };

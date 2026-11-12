@@ -70,18 +70,19 @@
     "story"
   ],
   "cup": {
-    "image": "file:///home/user/poster-studio/assets/aligned/island-shizuoka.jpg",
-    "cutout": "file:///home/user/poster-studio/assets/aligned/island-shizuoka_cup.png",
+    "image": "file:///home/user/poster-studio/assets/bleed/island-shizuoka.jpg",
+    "cutout": "file:///home/user/poster-studio/assets/bleed/island-shizuoka_cup.png",
     "size": [
-      1211,
-      1844
+      2057,
+      3779
     ],
     "bbox": [
-      302,
-      528,
-      912,
-      1396
+      733,
+      1826,
+      1327,
+      2686
     ],
-    "bg": "#ebe6dd"
+    "bg": "#ece4dc",
+    "bleed": true
   }
 }

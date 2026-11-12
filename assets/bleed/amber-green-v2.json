@@ -1,0 +1,16 @@
+{
+ "image": "amber-green-v2.jpg",
+ "cutout": "amber-green-v2_cup.png",
+ "size": [
+  2057,
+  3779
+ ],
+ "bg": "#eee5dc",
+ "cup_bbox": [
+  733,
+  1826,
+  1327,
+  2686
+ ],
+ "bleed": true
+}

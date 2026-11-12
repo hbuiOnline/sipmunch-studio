@@ -20,6 +20,24 @@ for f in cfg['files']:
     d.polygon(sc(cfg['body']), fill=255)
     b = cfg['base']; d.ellipse(sc([(b['cx'] - b['rx'], b['cy'] - b['ry']), (b['cx'] + b['rx'], b['cy'] + b['ry'])]), fill=255)
     m = m.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(cfg.get('feather', 1.5)))
+    # Auto-trim above the rim: the traced dome is generic, real foam heights differ per drink. Any pixel
+    # there that matches the studio wall beside the cup (same row) is wall, not foam -> transparent.
+    import numpy as np
+    px = np.asarray(im).astype(np.float32)
+    ma = np.asarray(m).astype(np.float32)
+    rim_y = int(cfg['dome']['cy'])
+    top_y = int(cfg['dome']['cy'] - cfg['dome']['ry']) - 4
+    xl, xr = int(cfg['dome']['cx'] - cfg['dome']['rx']), int(cfg['dome']['cx'] + cfg['dome']['rx'])
+    for y in range(max(top_y, 0), rim_y):
+        wall = np.concatenate([px[y, max(xl - 70, 0):max(xl - 20, 1)], px[y, xr + 20:xr + 70]])
+        if len(wall) < 10: continue
+        ref = np.median(wall, 0)
+        d = np.abs(px[y, xl:xr] - ref).max(1)              # colour distance to the wall on this row
+        tol = cfg.get('wall_tol_per_file', {}).get(f, cfg.get('wall_tol', 10))
+        if tol <= 0: break                                   # trimming disabled for this photo
+        keep = np.clip((d - tol) / 6, 0, 1)
+        ma[y, xl:xr] *= keep
+    m = Image.fromarray(ma.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     # background colour = median of the top band (used to blend photo edges into the canvas)
     import statistics as st
     band = list(im.crop((0, 0, W, int(H * 0.12))).getdata())
