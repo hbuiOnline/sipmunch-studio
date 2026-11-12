@@ -89,7 +89,7 @@ Each stage can be re-run on its own.
   - Scheduling in Metricool needs **batch approval** (stage 4).
   - Uploading to Han's own Drive is allowed without asking each time.
   - Never publish immediately, never boost or pay for ads, never delete existing Metricool posts.
-- Declare AI editing: set `isAiGenerated` (Instagram) / `isAigc` (TikTok) when a photo was AI-edited.
+- AI label: not required for still images on Instagram/Facebook; Han's choice (2026-11-12) is to leave it off. TikTok video that is realistic AI content does need its AI label. Always make sure posters match the real drink.
 - Never use scouted reference images inside posters. References are for inspiration only.
 - Never put Chowbus, Square or other passwords in chat, code or Drive.
 - Stop and ask instead of guessing when:

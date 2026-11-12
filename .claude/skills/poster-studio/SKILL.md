@@ -77,4 +77,4 @@ Connected: Instagram, Facebook, TikTok, Google Business Profile.
 - No time given → `getBestTimeToPostByNetwork`.
 - **Always show the full post plan (network, type, file, caption, date) and get an explicit
   yes before `createScheduledPost`.** Use `draft: true` if the user wants to review in Metricool.
-- Prices never appear in social captions or images. Set `isAiGenerated` if the photo was AI-edited.
+- Prices never appear in social captions or images. AI label: off by default for still images (Han's choice, not required by Meta for photos); confirm the real drink matches the poster.

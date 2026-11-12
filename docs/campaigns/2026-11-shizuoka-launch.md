@@ -1,7 +1,7 @@
 # READ ME — 2026-11 Shizuoka Launch (social)
 
 Style: **Marquee** (movie-poster trilogy: Part I Island · Part II Genmai · Part III Nana). No prices on any file.
-Photos are AI-edited (Gemini) → when scheduling, tick "AI-generated/edited" (Instagram `isAiGenerated`, TikTok `isAigc`).
+AI label: not required for still images on Instagram/Facebook; Han chose to leave it off (2026-11-12). Exported files carry no AI metadata. Before posting, check each real drink matches its poster (foam colour, layers, toppings).
 
 ## Which folder goes where
 | Folder | Size | Use for |
