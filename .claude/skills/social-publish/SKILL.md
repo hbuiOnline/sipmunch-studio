@@ -1,0 +1,61 @@
+---
+name: social-publish
+description: Write platform-optimized captions, alt text and Google Business posts for Sip Munch, then schedule them in Metricool from Drive files. Use when asked to "schedule", "post this", "write captions", "set up Metricool", "optimize for SEO", or after a poster batch is approved and exported to Drive.
+---
+
+# Social Publish — captions, local SEO, Metricool
+
+Rules verified 2026-11-12 (Instagram Help Center, Google Business Profile guidelines, Metricool Help Center).
+Platforms change: re-check the **Platform rules** table every ~6 months or when a post is rejected.
+
+## Platform rules
+
+| Platform | Do | Don't |
+|---|---|---|
+| **Instagram feed** | Hook + keywords in the first ~125 characters (the part shown before "more"). Keywords people search: drink name, "matcha", "boba", "North Austin". A clear CTA (save / tag a friend / which one first?). `📍 Sip Munch Cafe, North Austin` line. **Max 5 hashtags** (Instagram hard limit), specific + local. Alt text on every image. | More than 5 hashtags (post fails or gets limited). Prices (brand rule). Links (not clickable). |
+| **Instagram / Facebook Story** | Image only. No caption (Metricool can't publish story text; when every network is a Story, send no text). | Text in the `text` field. Important info in the top 13% / bottom 21% of the image. |
+| **Facebook post** | Conversational, keyword-rich natural sentences, local mention, CTA, 1–2 hashtags. Mention what's coming next (series teasers). | Hashtag blocks. Prices. |
+| **Google Business Profile** | Use `gmbData.type: "publication"` (an update post with text + image) for local SEO, not a bare `photo`. 80–100 words; keywords + main message first; business name + neighborhood; what it is + why visit. Plain, factual tone. | Phone numbers, emails, URLs or hashtags in the text (posts get rejected). Unprovable claims ("best", "#1", "top-rated"). Prices are fine on GBP but we keep them off unless Han asks. |
+| **TikTok** | Realistic AI-generated video must carry TikTok's AI label. | n/a for still posters. |
+
+**AI label:** off by default for still images on Instagram/Facebook (not required by Meta for photos; Han's
+decision 2026-11-12). Always confirm the real drink matches the poster before posting.
+
+## Caption formulas (Sip Munch voice: warm, playful, local, no prices)
+
+**Instagram**
+```
+<Hook with keyword + drink name, ≤125 chars> 🎬
+<1–2 sentences: what's in it, sensory words>
+<Series / next drop teaser if any>
+<CTA question or "save this">
+📍 Sip Munch Cafe, North Austin
+#<3–5 hashtags: 1 brand + 1 drink/category + 1–2 local + 1 niche>
+```
+**Facebook**: 2–4 short sentences, same facts, local + CTA + 1–2 hashtags.
+**Google Business**: 80–100 words, starts with "New <category> at Sip Munch Cafe in North Austin: <Drink>.", no hashtags/phone/links.
+**Alt text**: what is literally visible: drink, layers, colours, cup with Sip Munch logo, props. Natural keywords, ≤ 2 sentences.
+
+Hashtag bank: brand `#sipmunch` · local `#austinboba #northaustin #austinfood #austincoffee #atxeats` ·
+category `#matcha #matchalatte #bubbletea #vietnamesecoffee` · series `#shizuokaseries`.
+
+## Metricool mechanics (Free plan)
+- **20 published posts / calendar month**, counted **per network** (IG + FB = 2). Drafts/scheduled don't count until published. Count every plan before scheduling.
+- **Free plan has no Google Drive integration.** Use a public direct link instead: share the single file
+  "anyone with the link → viewer" (Drive `share_file`, `permissionId: anyoneWithLink`), then pass
+  `https://drive.google.com/uc?export=download&id=<FILE_ID>` in `media`. Metricool copies it to its own storage
+  (verified 2026-11-12). Share only the files being posted.
+- File IDs live in `posters/series/<batch>.drive.json`. The schedule lives in `posters/series/<batch>.schedule.json`.
+- Brand: blogId `7913129`, timezone `America/Chicago`. Use `getBestTimeToPostByNetwork` per network per week;
+  post each network at its own peak (Han's data 2026-11: Instagram ~7 pm, Facebook ~10 am / noon Wed).
+- One Metricool post per network when times differ. Stories: `instagramData.type: "STORY"`, `facebookData.type: "STORY"`, empty text.
+- **Approval gate:** show Han the full schedule (date, time, network, file, caption) and get an explicit yes before `createScheduledPost`. Report every `plannerUrl` after.
+
+## Checklist before scheduling (all must pass)
+- [ ] Post count fits the month's remaining Free quota (or Han approved going over).
+- [ ] Instagram: ≤5 hashtags, keyword hook in first line, CTA, location line, alt text.
+- [ ] Facebook: ≤2 hashtags, natural keywords, CTA.
+- [ ] Google Business: publication type, 80–100 words, no phone/email/URL/hashtag/"best".
+- [ ] Stories: no text.
+- [ ] No prices on social. Drink names spelled as approved.
+- [ ] Media links open publicly (curl the uc link → `200 image/jpeg`).
