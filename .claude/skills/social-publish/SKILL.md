@@ -21,6 +21,13 @@ Platforms change: re-check the **Platform rules** table every ~6 months or when 
 **AI label:** off by default for still images on Instagram/Facebook (not required by Meta for photos; Han's
 decision 2026-11-12). Always confirm the real drink matches the poster before posting.
 
+## Brand context to get right
+- **Shizuoka Series** started April 2026 (Double Shizuoka, Coco Cloud, Osmanthus; "Shizuoka Matcha 2.0").
+  Island, Genmai and Nana Shizuoka (Nov 2026) are **new flavors joining it**, not a new series.
+- "Shizuoka" = the matcha's origin (Shizuoka, Japan), Han's **credibility point**: say "matcha from Shizuoka, Japan"
+  in every matcha post and Google update. Never invent other sourcing claims (grade, farm, "ceremonial") unless Han confirms.
+- Before writing captions, check past posts for running series, hashtags and names so new posts continue the story.
+
 ## Caption formulas (Sip Munch voice: warm, playful, local, no prices)
 
 **Instagram**
@@ -36,7 +43,7 @@ decision 2026-11-12). Always confirm the real drink matches the poster before po
 **Google Business**: 80–100 words, starts with "New <category> at Sip Munch Cafe in North Austin: <Drink>.", no hashtags/phone/links.
 **Alt text**: what is literally visible: drink, layers, colours, cup with Sip Munch logo, props. Natural keywords, ≤ 2 sentences.
 
-Hashtag bank: brand `#sipmunch` · local `#austinboba #northaustin #austinfood #austincoffee #atxeats` ·
+Hashtag bank: brand `#sipmunchcafe` (used since April 2026, keep consistent) · origin `#shizuokamatcha` · local `#austinboba #northaustin #austinfood #austincoffee #atxeats` ·
 category `#matcha #matchalatte #bubbletea #vietnamesecoffee` · series `#shizuokaseries`.
 
 ## Metricool mechanics (Free plan)
