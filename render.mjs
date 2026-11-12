@@ -36,7 +36,7 @@ for (const f of wanted) if (!FORMATS[f]) { console.error(`unknown format "${f}" 
 
 // resolve local asset paths relative to the spec file
 const asset = (p) => !p ? p : /^(https?:|data:|file:)/.test(p) ? p : pathToFileURL(resolve(specDir, p)).href;
-const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo) };
+const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo), logoIcon: asset(spec.logoIcon) };
 
 // Fontsource CSS files carry every subset (latin, latin-ext, vietnamese) with unicode-range,
 // so Vietnamese diacritics render correctly. Add a weight here before using it in a template.

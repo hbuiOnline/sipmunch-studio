@@ -1,0 +1,20 @@
+{
+  "id": "giftcard-holiday-2026",
+  "template": "styles/giftcard",
+  "logoIcon": "../assets/brand/logo-icon.png",
+  "gift": {
+    "eyebrow": "Holiday gift cards",
+    "headline": "Give the gift\nof Sip Munch",
+    "sub": "Buy a gift card for someone you love and get a bonus card for yourself.",
+    "highlight": 1,
+    "tiers": [
+      { "pay": "25", "bonus": "5" },
+      { "pay": "50", "bonus": "12", "tag": "Best value" },
+      { "pay": "100", "bonus": "25" }
+    ],
+    "cta": "Ask at the counter",
+    "dates": "Nov 23 – Dec 31 · In store only",
+    "terms": ["Bonus card valid through Mar 31, 2027", "Bonus not redeemable for cash", "While supplies last"]
+  },
+  "formats": ["tv-landscape", "tv-portrait", "ig-feed", "story", "square", "gbp"]
+}
