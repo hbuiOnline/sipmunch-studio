@@ -1,0 +1,14 @@
+{
+  "campaign": "2026-11 Holiday Gift Cards",
+  "offer": "$25->+$5, $50->+$12 (Perfect gift), $100->+$25 (Best value); in store only; Nov 23 - Dec 31; bonus valid through Mar 31, 2027; separate bonus card by default, combine only on request",
+  "folders": {"ready_to_post": "1L-6kf13cJmOaVpL_oJ-r7FQ4P1euNKHs", "tv": "1TZHoR6v3bLjnhCLJKujxAW0qcaOjEh_a"},
+  "files": {"feed-4x5": "14sFeWuo63YzqHzTVo3_VTM2qqgFDGzLq", "story-9x16": "1x3fXUp0eAhitvmsW_E2DQb6NvYugwR17", "square-1x1": "141MVZat7cPipPM6b0qjIGmpcBM1M726Y",
+            "google-4x3": "15CfnSCKqHAUkTe8S1Ngkakt3kFd6CB1d", "tv-landscape-37x21": "1KLqFevqAJThrHl6T5bVEc_rPTPeMXXV1", "tv-portrait-21x37": "1MTjt7tgwfzWSgwE5WQ6Sff5S7GQJMYts"},
+  "metricool": [
+    {"when": "2026-11-23T10:00", "network": "facebook", "id": "425292812"},
+    {"when": "2026-11-23T19:00", "network": "instagram", "id": "425292846"},
+    {"when": "2026-11-27T12:30", "network": "instagram+facebook story", "id": "425292861"},
+    {"when": "2026-11-28T09:00", "network": "gmb", "id": "425292890"}
+  ],
+  "november_quota": "20/20 used (15 Shizuoka + 5 gift card)"
+}
