@@ -1,0 +1,87 @@
+{
+  "eyebrow": "Shizuoka Series",
+  "script": "Shizuoka Series",
+  "badge": "New",
+  "cta": "New at Sip Munch",
+  "footer": [
+    "Shizuoka",
+    "Series"
+  ],
+  "logoIcon": "file:///home/user/poster-studio/assets/brand/logo-icon.png",
+  "key": "nana",
+  "aligned": "../../assets/aligned/nana-shizuoka-v2.jpg",
+  "name": [
+    "Nana",
+    "Shizuoka"
+  ],
+  "desc": "Matcha latte crowned with silky banana foam",
+  "tags": [
+    "silky",
+    "sweet",
+    "comforting"
+  ],
+  "ink": "#A87A06",
+  "accent": "#EFC64E",
+  "blocks": [
+    "#F3D27A",
+    "#6F9A3A"
+  ],
+  "topInk": "#6B4A00",
+  "price": "7.99",
+  "ingredients": [
+    "Matcha",
+    "Milk",
+    "Banana foam"
+  ],
+  "hook": [
+    "Banana",
+    "Over",
+    "Matcha"
+  ],
+  "marquee": {
+    "top": [
+      "The",
+      "Nana"
+    ],
+    "bottom": "Shizuoka",
+    "sub": "Banana foam matcha latte",
+    "tagline": "Silky banana foam, matcha all the way down.",
+    "part": "III",
+    "credits": [
+      [
+        "Silky",
+        "Banana foam"
+      ],
+      [
+        "Shizuoka",
+        "Matcha"
+      ],
+      [
+        "Fresh",
+        "Milk"
+      ]
+    ]
+  },
+  "id": "shizuoka_nana_marquee",
+  "template": "styles/marquee",
+  "formats": [
+    "tv-portrait",
+    "ig-feed",
+    "story"
+  ],
+  "cup": {
+    "image": "file:///home/user/poster-studio/assets/aligned/nana-shizuoka-v2.jpg",
+    "cutout": "file:///home/user/poster-studio/assets/aligned/nana-shizuoka-v2_cup.png",
+    "size": [
+      1211,
+      1844
+    ],
+    "bbox": [
+      302,
+      528,
+      912,
+      1396
+    ],
+    "bg": "#eae5da"
+  }
+}

@@ -114,15 +114,15 @@ PRICE: $__.__
 COLOURS: INK #B83A5E (deep lychee rose) · ACCENT #E8899F (lychee pink) · pastel #F2B6C3
 ```
 
-**Amber Green**
+**Genmai Shizuoka** (formerly Amber Green)
 ```
 DRINK WORDS (use exactly):
-NAME: Amber Green
+NAME: Genmai Shizuoka
 SHORT LINE: Roasted rice jasmine milk tea topped with matcha foam
 INGREDIENTS: Roasted rice · Jasmine green tea · Matcha foam
 TASTE NOTES: toasty · creamy · cozy
-STACK WORDS: MATCHA / OVER / RICE
-VERTICAL WORD: AMBER
+STACK WORDS: MATCHA / OVER / GENMAI
+VERTICAL WORD: GENMAI
 PROPS: a small pile of roasted rice grains, a small mound of matcha powder, 2 camellia leaves
 SERIES: Shizuoka Series
 CTA: New at Sip Munch

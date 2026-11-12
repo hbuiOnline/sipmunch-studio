@@ -18,8 +18,14 @@ different styles, never within one.
 | `echo` | Name repeated in big serif rows (Fraunces); full name readable on top, repeat slides **behind** the cup; script eyebrow (Allura) | Feed 4:5, square, Pinterest |
 | `colorblock` | Flavour colour on top, matcha green below, cup floats across the seam; one colour in `blocks` = mono version | Stories, Reels/TikTok covers |
 | `editorial` | Oversized thin type (Be Vietnam Pro 200), (parenthesis) mood tags, airy. Landscape: text column left, cup right | Landscape side TVs, calm feed posts |
+| `stack` | 3-word hook ("BANANA / OVER / MATCHA", top layer first) fills the poster as big tinted condensed type; cup overlaps only the lower part of the last word; name solid below; price box on TV | Launch posts, stories, side TVs (landscape) |
+| `marquee` | Movie poster: ingredient "credits" on top, "THE ISLAND" over the cup, big "SHIZUOKA" in front of the cup, italic tagline, "Now showing at Sip Munch", "Rated S · Sip approved" badge, "Part I/II/III" laurel. Tall TVs get 2-line title; feed/story switch to a 1-line title automatically | **Trilogies on P1–P3** (chosen for the Shizuoka launch), feed + stories |
 
 English only. No second language unless Han asks.
+No fake reviews or star ratings ("Critics say ★★★★★"): write taglines in our own voice.
+Use the brand icon only (`assets/brand/logo-icon.png`, from Drive Brand/Logo_Green_Logo_only.png), never the wordmark, so posters stay quiet.
+
+Shizuoka Series names: Island Shizuoka · **Genmai Shizuoka** (was Amber Green, renamed 2026-11-12) · Nana Shizuoka.
 
 ## Where photos live (Google Drive)
 `Sip Munch/Products/<Series>/` with names `<series>_<drink>_<stage>_v<N>.jpg`, where stage is

@@ -51,6 +51,15 @@
         "tv-landscape"
       ],
       "why": "approved hero style: full-bleed hook, name solid, price on TV"
+    },
+    {
+      "style": "marquee",
+      "formats": [
+        "tv-portrait",
+        "ig-feed",
+        "story"
+      ],
+      "why": "movie-poster trilogy for P1-P3; feed + story versions"
     }
   ],
   "items": [
@@ -84,16 +93,40 @@
         "Matcha",
         "Over",
         "Lychee"
-      ]
+      ],
+      "marquee": {
+        "top": [
+          "The",
+          "Island"
+        ],
+        "bottom": "Shizuoka",
+        "sub": "Lychee coconut matcha",
+        "tagline": "A tropical escape in every sip.",
+        "part": "I",
+        "credits": [
+          [
+            "Fresh",
+            "Lychee"
+          ],
+          [
+            "Shizuoka",
+            "Matcha"
+          ],
+          [
+            "Coconut",
+            "Water"
+          ]
+        ]
+      }
     },
     {
       "key": "amber",
       "aligned": "../../assets/aligned/amber-green-v2.jpg",
       "name": [
-        "Amber",
-        "Green"
+        "Genmai",
+        "Shizuoka"
       ],
-      "desc": "Roasted rice jasmine milk tea topped with matcha foam",
+      "desc": "Roasted rice jasmine milk tea topped with Shizuoka matcha foam",
       "tags": [
         "toasty",
         "creamy",
@@ -115,8 +148,32 @@
       "hook": [
         "Matcha",
         "Over",
-        "Rice"
-      ]
+        "Genmai"
+      ],
+      "marquee": {
+        "top": [
+          "The",
+          "Genmai"
+        ],
+        "bottom": "Shizuoka",
+        "sub": "Roasted rice milk tea",
+        "tagline": "Toasty, creamy, cozy in every sip.",
+        "part": "II",
+        "credits": [
+          [
+            "Roasted",
+            "Rice"
+          ],
+          [
+            "Shizuoka",
+            "Matcha"
+          ],
+          [
+            "Jasmine",
+            "Milk tea"
+          ]
+        ]
+      }
     },
     {
       "key": "nana",
@@ -148,7 +205,31 @@
         "Banana",
         "Over",
         "Matcha"
-      ]
+      ],
+      "marquee": {
+        "top": [
+          "The",
+          "Nana"
+        ],
+        "bottom": "Shizuoka",
+        "sub": "Banana foam matcha latte",
+        "tagline": "Silky banana foam, matcha all the way down.",
+        "part": "III",
+        "credits": [
+          [
+            "Silky",
+            "Banana foam"
+          ],
+          [
+            "Shizuoka",
+            "Matcha"
+          ],
+          [
+            "Fresh",
+            "Milk"
+          ]
+        ]
+      }
     }
   ]
 }
