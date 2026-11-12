@@ -121,7 +121,8 @@
             "Coconut",
             "Water"
           ]
-        ]
+        ],
+        "badge": "New Flavor"
       }
     },
     {
@@ -177,7 +178,8 @@
             "Jasmine",
             "Milk tea"
           ]
-        ]
+        ],
+        "badge": "New Flavor"
       }
     },
     {
@@ -233,7 +235,8 @@
             "Fresh",
             "Milk"
           ]
-        ]
+        ],
+        "badge": "New Flavor"
       }
     }
   ],

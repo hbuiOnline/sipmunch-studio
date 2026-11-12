@@ -60,7 +60,8 @@
         "Jasmine",
         "Milk tea"
       ]
-    ]
+    ],
+    "badge": "New Flavor"
   },
   "id": "shizuoka_amber_marquee",
   "template": "styles/marquee",

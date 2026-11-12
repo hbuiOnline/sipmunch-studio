@@ -60,7 +60,8 @@
         "Fresh",
         "Milk"
       ]
-    ]
+    ],
+    "badge": "New Flavor"
   },
   "id": "shizuoka_nana_marquee",
   "template": "styles/marquee",

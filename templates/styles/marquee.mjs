@@ -61,17 +61,17 @@ export default function marquee(spec, fmt) {
     <div style="font-family:Anton,sans-serif;text-transform:uppercase;line-height:1;font-size:${subSize}px;color:${ink};margin-top:${u * 0.6}px">${esc(m.sub)}</div>
     <div style="font-family:Fraunces,serif;font-style:italic;font-size:${u * 3.8}px;line-height:1.2;color:${ink};margin-top:${u * 1.8}px">“${esc(m.tagline)}”</div>
   </div>
-  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;bottom:${safe.bottom}px;display:flex;justify-content:space-between;align-items:center;color:${ink}">
+  <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;bottom:${safe.bottom}px;display:flex;justify-content:space-between;align-items:center;gap:${u * 2.5}px;color:${ink}">
     <div style="display:flex;align-items:center;gap:${u}px;flex:none;white-space:nowrap;border:${u * 0.25}px solid ${ink};padding:${u * 0.5}px ${u}px;font-weight:800;font-size:${u * 2}px;text-transform:uppercase;letter-spacing:.06em">
       <span style="font-family:Anton,sans-serif;font-size:${u * 3.6}px;line-height:1">S</span><span style="line-height:1.15">Rated S<br><span style="font-weight:500">Sip approved</span></span>
     </div>
     <div style="text-align:center;flex:1">
-      <div style="font-weight:800;font-size:${u * 2.3}px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap">Now showing at Sip Munch</div>
+      <div style="font-weight:800;font-size:${u * 2.1}px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap">Now showing at Sip Munch</div>
       ${hasPrice ? `<div style="font-family:Anton,sans-serif;font-size:${u * 6}px;line-height:1;margin-top:${u * 0.8}px">$${esc(spec.price)}</div>` : ''}
     </div>
     <div style="display:flex;align-items:center;gap:${u * 1.5}px;flex:none">
       <div style="display:${compact ? 'none' : 'block'};text-align:center;font-family:Fraunces,serif;line-height:1.05;font-size:${u * 1.8}px;text-transform:uppercase;letter-spacing:.08em">
-        <span style="font-size:${u * 3}px">❦</span><br>Shizuoka<br>Series<br><b style="font-size:${u * 2.4}px">Part ${esc(m.part)}</b>
+        Shizuoka<br>Series<br><b style="font-size:${u * 2}px;white-space:nowrap">${esc(m.badge || ("Part " + m.part))}</b>
       </div>
       ${brandIcon(spec, u * 8)}
     </div>
@@ -111,7 +111,7 @@ function marqueeWide(spec, fmt) {
         <span style="font-family:Anton,sans-serif;font-size:${u * 3.2}px;line-height:1">S</span><span style="line-height:1.15;text-align:left">Rated S<br><span style="font-weight:500">Sip approved</span></span></div>
       <div style="font-weight:800;font-size:${u * 2}px;letter-spacing:.12em;text-transform:uppercase">Now showing</div>
       <div style="display:flex;align-items:center;gap:${u * 1.2}px">
-        <div style="font-family:Fraunces,serif;line-height:1.05;font-size:${u * 1.6}px;text-transform:uppercase;letter-spacing:.08em">Shizuoka<br>Series<br><b>Part ${esc(m.part)}</b></div>
+        <div style="font-family:Fraunces,serif;line-height:1.05;font-size:${u * 1.6}px;text-transform:uppercase;letter-spacing:.08em">Shizuoka<br>Series<br><b>${esc(m.badge || ("Part " + m.part))}</b></div>
         ${brandIcon(spec, u * 7)}
       </div>
     </div>

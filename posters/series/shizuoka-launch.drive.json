@@ -18,23 +18,40 @@
   },
   "files": {
     "island-shizuoka": {
-      "feed-4x5": "1S8bpipt-m76R1PQGAJIp0pwN-IcdwTrN", "story-9x16": "1vXcqTf9KrYJtOGspXte0IazB8KliiI3u",
-      "square-1x1": "13iQ986ouxqgTFTrYlVjsVjxAmeXS3_tZ", "pinterest-2x3": "1K2Nk-57jFWhJASRRH1kacR1COESMcGM-",
-      "google-4x3": "1YCPdQ83732FPSI-YXDUAwGLFnWCITDuD", "landscape-16x9": "1y-mueXnZodufNx70hOthWR5JGxaKXhRf",
-      "tv-portrait-21x37": "16QlO1v4SsW58Ifs780jIBIByFnFik6uf", "tv-landscape-37x21": "1G1T40U0p0sjZbnq951mUzdexWo4xoUsb"
+      "feed-4x5": "1S8bpipt-m76R1PQGAJIp0pwN-IcdwTrN",
+      "story-9x16": "1vXcqTf9KrYJtOGspXte0IazB8KliiI3u",
+      "square-1x1": "13iQ986ouxqgTFTrYlVjsVjxAmeXS3_tZ",
+      "pinterest-2x3": "1K2Nk-57jFWhJASRRH1kacR1COESMcGM-",
+      "google-4x3": "1ibPUsEYGXvzosRSUEL_Hd3xO13o2kVFX",
+      "landscape-16x9": "1zYdxUPv8nbQ10dtoP4lzdbOIk4CE72nX",
+      "tv-portrait-21x37": "1Gj1IBSpvHGiyEWFCelTpk58f30d1rlaB",
+      "tv-landscape-37x21": "1_vGoXCz_zoxuoIZq9186F8FYSrmKv-MK"
     },
     "genmai-shizuoka": {
-      "feed-4x5": "1LiDIltxwRH-MpAC1eoRaqgXOX6BEtmF6", "story-9x16": "1Lb41cZO-EnqQCkwvkns-ajnOoXsBRZzS",
-      "square-1x1": "1_Eibu6bHSjE1H0lX4pkX7cvFOBY7T4Km", "pinterest-2x3": "1yc_zXT6sGoSIwZFmjrWo3uXINv4hLWw-",
-      "google-4x3": "1kewKhUsTYz7umQ54PRNFkvG57PaJgVy-", "landscape-16x9": "1Acmj9xVCxAfMPWUsSziPkXOqE5uxUd-l",
-      "tv-portrait-21x37": "1w9Roplvc6u-h6byJLxAFWrJLBb7xEk-Y", "tv-landscape-37x21": "1pOZZBpiLUBql-RpUHAPknTwrG0gE2Tck"
+      "feed-4x5": "1LiDIltxwRH-MpAC1eoRaqgXOX6BEtmF6",
+      "story-9x16": "1Lb41cZO-EnqQCkwvkns-ajnOoXsBRZzS",
+      "square-1x1": "1_Eibu6bHSjE1H0lX4pkX7cvFOBY7T4Km",
+      "pinterest-2x3": "1yc_zXT6sGoSIwZFmjrWo3uXINv4hLWw-",
+      "google-4x3": "1EVramhKkYxaKL-oaAVYzv43v5cZGcYGn",
+      "landscape-16x9": "1_FF-gXgeaZsAvUwILMWZQ0KQgdMwgYbv",
+      "tv-portrait-21x37": "1_diI3mosRF37oFrIsRwQIYlTspx2aD8e",
+      "tv-landscape-37x21": "1H4IvjcdNshDlRVtEqgzBltUbg3Yy6FXD"
     },
     "nana-shizuoka": {
-      "feed-4x5": "1RoN6cDb38hwQTKhDrc5AU-bgHI7jpJzj", "story-9x16": "1bjJn7eqq81_iDPEXcT2XZx39sMyk3TSC",
-      "square-1x1": "1Cv7zF9z7RBMU0tl4UWNMYUp3LckW_1l5", "pinterest-2x3": "1b5_1eNT03gY0PqBrwN3KlnSPUCWxpWJP",
-      "google-4x3": "1gLUNbeHCyRkYVmqmH226dUlQpV-qFWyd", "landscape-16x9": "1CAXrm7Fnqxt2rN4n3zp2lB4IZNDS2W85",
-      "tv-portrait-21x37": "1gAokQiKMX9Aeps9D3m4mdL0OdjBYp7qK", "tv-landscape-37x21": "1HqNz5iypisBp4_XFxKU1tcVuLlPAF7-2"
+      "feed-4x5": "1RoN6cDb38hwQTKhDrc5AU-bgHI7jpJzj",
+      "story-9x16": "1bjJn7eqq81_iDPEXcT2XZx39sMyk3TSC",
+      "square-1x1": "1Cv7zF9z7RBMU0tl4UWNMYUp3LckW_1l5",
+      "pinterest-2x3": "1b5_1eNT03gY0PqBrwN3KlnSPUCWxpWJP",
+      "google-4x3": "1PO6SpetKosCRqjPwfMuwQcMetulf4vn6",
+      "landscape-16x9": "1zSr5cSpL46CJDPzsbgDdFsr-5nSGii4U",
+      "tv-portrait-21x37": "14OWC1_ehQbx4DPqr-QGe0W8Q1dmHoDoI",
+      "tv-landscape-37x21": "1_uvno71s3ArcergxlXM97fPu6hzYSXkM"
     }
   },
-  "metricool_media_url": "https://drive.google.com/file/d/<FILE_ID>/view (Metricool pulls Drive links if Drive is linked in Metricool)"
+  "metricool_media_url": "https://drive.google.com/file/d/<FILE_ID>/view (Metricool pulls Drive links if Drive is linked in Metricool)",
+  "versions": {
+    "v1": "feed, story, square, pinterest",
+    "v2 (2026-11-12, badge \"Shizuoka Series \u00b7 New Flavor\")": "tv-portrait, tv-landscape, google-4x3, landscape-16x9"
+  },
+  "public_link_files": "feed-4x5, story-9x16, google-4x3 of each drink are shared \"anyone with the link\" for Metricool"
 }

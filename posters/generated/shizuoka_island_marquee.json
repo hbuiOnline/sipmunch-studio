@@ -60,7 +60,8 @@
         "Coconut",
         "Water"
       ]
-    ]
+    ],
+    "badge": "New Flavor"
   },
   "id": "shizuoka_island_marquee",
   "template": "styles/marquee",
