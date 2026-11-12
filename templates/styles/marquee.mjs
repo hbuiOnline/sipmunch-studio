@@ -18,15 +18,15 @@ export default function marquee(spec, fmt) {
   const creditsH = u * (compact ? 8 : 9);
   const topTitleTop = safe.top + creditsH;
   const longestTop = Math.max(...topWords.map(w => w.length));
-  const topSize = Math.min(u * 26, colW / (longestTop * 0.50));
+  const topSize = Math.min(u * (compact ? 13 : 17), colW * 0.78 / (longestTop * 0.50));
   const topLines = topWords.length;
   const topBlockH = topSize * 0.88 * topLines;
 
   const hasPrice = fmt.showPrice && spec.price;
   const footerH = u * (hasPrice ? 12 : 8);
   const tagH = u * (compact ? 5.5 : 7);                                          // italic tagline line above the footer
-  const bottomSize = Math.min(u * (compact ? 20 : 30), colW / (m.bottom.length * 0.47));
-  const subSize = u * (compact ? 4.6 : 6.5);
+  const bottomSize = Math.min(u * (compact ? 15 : 20), colW * 0.82 / (m.bottom.length * 0.47));
+  const subSize = u * (compact ? 3.8 : 5);
   const bottomBlockH = bottomSize * 0.88 + subSize * 1.0;
   const bottomTitleTop = H - safe.bottom - footerH - tagH - bottomBlockH;
 
@@ -37,7 +37,7 @@ export default function marquee(spec, fmt) {
   const cupBottom = bottomTitleTop + bottomSize * 0.88 * 0.70;
   let cupH = cupBottom - cupTop;
   let cupW = cupH / ratio;
-  if (cupW > W * (compact ? 0.50 : 0.58)) { cupW = W * (compact ? 0.50 : 0.58); cupH = cupW * ratio; }
+  if (cupW > W * (compact ? 0.56 : 0.66)) { cupW = W * (compact ? 0.56 : 0.66); cupH = cupW * ratio; }
   const c = placeCup(spec.cup, fmt, { cupW, cx: W / 2, bottom: cupBottom });
 
   const credit = ([light, bold], align) => `<div style="text-align:${align};text-transform:uppercase;line-height:1.15;font-size:${u * 2.7}px;color:${ink};letter-spacing:.02em">
