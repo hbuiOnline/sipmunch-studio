@@ -66,21 +66,26 @@
   "template": "styles/marquee",
   "formats": [
     "tv-portrait",
+    "tv-landscape",
     "ig-feed",
-    "story"
+    "story",
+    "square",
+    "pinterest",
+    "gbp",
+    "landscape"
   ],
   "cup": {
     "image": "file:///home/user/poster-studio/assets/bleed/island-shizuoka.jpg",
     "cutout": "file:///home/user/poster-studio/assets/bleed/island-shizuoka_cup.png",
     "size": [
-      2057,
-      3779
+      4097,
+      3767
     ],
     "bbox": [
-      733,
-      1826,
-      1327,
-      2686
+      1753,
+      1819,
+      2347,
+      2679
     ],
     "bg": "#ece4dc",
     "bleed": true

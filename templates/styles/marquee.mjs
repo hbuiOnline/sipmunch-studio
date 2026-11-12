@@ -8,6 +8,7 @@ import { dims } from './echo.mjs';
 export default function marquee(spec, fmt) {
   const { W, H, u, safe } = dims(fmt);
   const m = spec.marquee;
+  if (fmt.orient === 'landscape') return marqueeWide(spec, fmt);
   const ink = spec.ink;
   const land = fmt.orient === 'landscape';
   const colW = W - safe.left - safe.right;
@@ -73,6 +74,46 @@ export default function marquee(spec, fmt) {
         <span style="font-size:${u * 3}px">❦</span><br>Shizuoka<br>Series<br><b style="font-size:${u * 2.4}px">Part ${esc(m.part)}</b>
       </div>
       ${brandIcon(spec, u * 8)}
+    </div>
+  </div>
+</div>`;
+}
+
+// Wide screens (side TVs, 16:9, Google Business 4:3): the movie-poster text block on the left, cup on the right.
+function marqueeWide(spec, fmt) {
+  const { W, H, u, safe } = dims(fmt);
+  const m = spec.marquee, ink = spec.ink;
+  const colL = safe.left, colW = W * 0.50 - safe.left;
+  const cx = colL + colW / 2;
+  const [bx0, by0, bx1, by1] = spec.cup.bbox;
+  const ratio = (by1 - by0) / (bx1 - bx0);
+  const cupH = (H - safe.top - safe.bottom) * 0.92;
+  const c = placeCup(spec.cup, fmt, { cupW: cupH / ratio, cx: W * 0.74, bottom: H - safe.bottom - u * 1 });
+  const credit = ([light, bold]) => `<div style="text-align:center;text-transform:uppercase;line-height:1.15;font-size:${u * 2.4}px;color:${ink}">
+      <div style="font-weight:400">${esc(light)}</div><div style="font-weight:800">${esc(bold)}</div></div>`;
+  const title = m.top.join(' ');
+  const topSize = Math.min(u * 12, colW * 0.92 / (title.length * 0.47));
+  const botSize = Math.min(u * 15, colW * 0.92 / (m.bottom.length * 0.47));
+  return `
+<div class="canvas" style="background:${spec.cup.bg}">
+  ${c.photo()}
+  ${c.cutout(`0 ${u * 0.5}px ${u}px rgba(0,0,0,.12)`)}
+  <div style="position:absolute;left:${colL}px;width:${colW}px;top:${safe.top}px;bottom:${safe.bottom}px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;color:${ink}">
+    <div style="display:flex;width:100%;justify-content:space-between">${m.credits.map(credit).join('')}</div>
+    <div>
+      <div style="font-family:Anton,sans-serif;text-transform:uppercase;line-height:.9;font-size:${topSize}px">${esc(title)}</div>
+      <div style="font-family:Anton,sans-serif;text-transform:uppercase;line-height:.9;font-size:${botSize}px;margin-top:${u * 1.2}px">${esc(m.bottom)}</div>
+      <div style="font-family:Anton,sans-serif;text-transform:uppercase;font-size:${u * 4.2}px;margin-top:${u * 1}px">${esc(m.sub)}</div>
+      <div style="font-family:Fraunces,serif;font-style:italic;font-size:${u * 3.4}px;margin-top:${u * 2}px">“${esc(m.tagline)}”</div>
+    </div>
+    <div style="display:flex;width:100%;justify-content:space-between;align-items:center">
+      <div style="display:flex;align-items:center;gap:${u}px;white-space:nowrap;border:${u * 0.22}px solid ${ink};padding:${u * 0.5}px ${u}px;font-weight:800;font-size:${u * 1.8}px;text-transform:uppercase;letter-spacing:.06em">
+        <span style="font-family:Anton,sans-serif;font-size:${u * 3.2}px;line-height:1">S</span><span style="line-height:1.15;text-align:left">Rated S<br><span style="font-weight:500">Sip approved</span></span></div>
+      <div style="font-weight:800;font-size:${u * 2}px;letter-spacing:.12em;text-transform:uppercase">Now showing</div>
+      <div style="display:flex;align-items:center;gap:${u * 1.2}px">
+        <div style="font-family:Fraunces,serif;line-height:1.05;font-size:${u * 1.6}px;text-transform:uppercase;letter-spacing:.08em">Shizuoka<br>Series<br><b>Part ${esc(m.part)}</b></div>
+        ${brandIcon(spec, u * 7)}
+      </div>
     </div>
   </div>
 </div>`;

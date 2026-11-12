@@ -56,8 +56,13 @@
       "style": "marquee",
       "formats": [
         "tv-portrait",
+        "tv-landscape",
         "ig-feed",
-        "story"
+        "story",
+        "square",
+        "pinterest",
+        "gbp",
+        "landscape"
       ],
       "why": "movie-poster trilogy for P1-P3; feed + story versions"
     }

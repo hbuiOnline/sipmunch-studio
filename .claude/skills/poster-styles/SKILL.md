@@ -43,6 +43,21 @@ whose backdrop already matches the poster, and match the poster colour to the me
 - "X over Y" headlines describe the drink top-down: the top layer (foam) first. Nana Shizuoka = "BANANA OVER MATCHA", never "MATCHA OVER BANANA".
 - Gemini prompt kit lives in `docs/gemini-poster-kit.md` (Drive: Products / "Gemini Poster Kit v3"). Keep both in sync and bump the version in the title.
 
+## Drive layout for finished work (approved 2026-11-12)
+```
+Sip Munch/
+  Ready to Post/<YYYY-MM Campaign>/
+    01 Feed 4x5 · 02 Story 9x16 · 03 Square 1x1 · 04 Pinterest 2x3 · 05 Google Business 4x3 · 06 Landscape 16x9
+    READ ME (where each file goes + captions + alt text)
+  TV/<YYYY-MM Campaign>/
+    P1 / P2 / P3 (order corner, portrait) · S1-S2 (side, landscape) · HOW TO SWAP
+  Products/<Series>/   (photos: raw → approved → hero)
+```
+File names: `<series>_<drink>_<format>_v<N>.jpg`. Export JPG q92 (TV 4K files stay < 1 MB).
+After uploading, write `posters/series/<batch>.drive.json` with every folder + file ID, so scheduling
+reads IDs instead of searching. Full-bleed photos: set `"source": "bleed"` in the series file and run
+`tools/extend.py` after `cutout.py`.
+
 ## Pipeline (run in order; each step re-runnable)
 
 1. **Photos approved.** Colour fixes are saved per photo as recipes (`assets/*-recolor-final.json`, `tools/recolor.py`, `tools/match_foam.py`). Re-apply them when a full-size version of the same photo arrives.

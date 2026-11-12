@@ -1,0 +1,40 @@
+{
+  "_what": "Where the approved Shizuoka Launch files live in Google Drive. Scheduling (Metricool) and future sessions read file IDs from here instead of searching.",
+  "approved": "2026-11-12 by Han",
+  "style": "marquee",
+  "folders": {
+    "ready_to_post": "1scaThfebri2XXxPacP93c0fK0__E9--i",
+    "feed-4x5": "1baeh9RibQStLw9Fjq97cEkAzmppunbRM",
+    "story-9x16": "1xfJ5yJ2gRQ2dQxgvh2iwzPpdY5EryDhA",
+    "square-1x1": "1LSF7Wrow24fMQe3S-SROOHuePes_0gcX",
+    "pinterest-2x3": "1fi8HNlCjTIBpRHAlJMrUmge0Gn8KqGcK",
+    "google-4x3": "1uc3w0Cu-2HZPCmvq2IQJeRPnuRY8t92u",
+    "landscape-16x9": "17paPhHsdd1qGqqckbw9xous22V-lWzgq",
+    "tv": "1kXHPtW0N4ylLPuLERbuIucyknpfNSrsU",
+    "tv-P1": "1CE0QVhzIsy0BP99I2M2tNUpbJfe137Uz",
+    "tv-P2": "1jbbkuLixv08dhFxIvOgb1NZr-dCG9YH8",
+    "tv-P3": "1Dld-_iuTcClOTsFck2AY-Ya-Tz79E9xl",
+    "tv-S1-S2": "1ltgSGUA8TOkaroEke1a88LqRu7BS1W_I"
+  },
+  "files": {
+    "island-shizuoka": {
+      "feed-4x5": "1S8bpipt-m76R1PQGAJIp0pwN-IcdwTrN", "story-9x16": "1vXcqTf9KrYJtOGspXte0IazB8KliiI3u",
+      "square-1x1": "13iQ986ouxqgTFTrYlVjsVjxAmeXS3_tZ", "pinterest-2x3": "1K2Nk-57jFWhJASRRH1kacR1COESMcGM-",
+      "google-4x3": "1YCPdQ83732FPSI-YXDUAwGLFnWCITDuD", "landscape-16x9": "1y-mueXnZodufNx70hOthWR5JGxaKXhRf",
+      "tv-portrait-21x37": "16QlO1v4SsW58Ifs780jIBIByFnFik6uf", "tv-landscape-37x21": "1G1T40U0p0sjZbnq951mUzdexWo4xoUsb"
+    },
+    "genmai-shizuoka": {
+      "feed-4x5": "1LiDIltxwRH-MpAC1eoRaqgXOX6BEtmF6", "story-9x16": "1Lb41cZO-EnqQCkwvkns-ajnOoXsBRZzS",
+      "square-1x1": "1_Eibu6bHSjE1H0lX4pkX7cvFOBY7T4Km", "pinterest-2x3": "1yc_zXT6sGoSIwZFmjrWo3uXINv4hLWw-",
+      "google-4x3": "1kewKhUsTYz7umQ54PRNFkvG57PaJgVy-", "landscape-16x9": "1Acmj9xVCxAfMPWUsSziPkXOqE5uxUd-l",
+      "tv-portrait-21x37": "1w9Roplvc6u-h6byJLxAFWrJLBb7xEk-Y", "tv-landscape-37x21": "1pOZZBpiLUBql-RpUHAPknTwrG0gE2Tck"
+    },
+    "nana-shizuoka": {
+      "feed-4x5": "1RoN6cDb38hwQTKhDrc5AU-bgHI7jpJzj", "story-9x16": "1bjJn7eqq81_iDPEXcT2XZx39sMyk3TSC",
+      "square-1x1": "1Cv7zF9z7RBMU0tl4UWNMYUp3LckW_1l5", "pinterest-2x3": "1b5_1eNT03gY0PqBrwN3KlnSPUCWxpWJP",
+      "google-4x3": "1gLUNbeHCyRkYVmqmH226dUlQpV-qFWyd", "landscape-16x9": "1CAXrm7Fnqxt2rN4n3zp2lB4IZNDS2W85",
+      "tv-portrait-21x37": "1gAokQiKMX9Aeps9D3m4mdL0OdjBYp7qK", "tv-landscape-37x21": "1HqNz5iypisBp4_XFxKU1tcVuLlPAF7-2"
+    }
+  },
+  "metricool_media_url": "https://drive.google.com/file/d/<FILE_ID>/view (Metricool pulls Drive links if Drive is linked in Metricool)"
+}
