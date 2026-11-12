@@ -195,7 +195,7 @@
         "#6F9A3A"
       ],
       "topInk": "#6B4A00",
-      "price": "7.99",
+      "price": "",
       "ingredients": [
         "Matcha",
         "Milk",
@@ -232,5 +232,6 @@
       }
     }
   ],
-  "source": "bleed"
+  "source": "bleed",
+  "_prices": "Removed from all Shizuoka posters on 2026-11-12 at Han's request (TV and social)."
 }
