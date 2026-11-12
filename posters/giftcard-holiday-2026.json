@@ -8,13 +8,35 @@
     "sub": "Buy a gift card for someone you love and get a bonus card for yourself.",
     "highlight": 1,
     "tiers": [
-      { "pay": "25", "bonus": "5" },
-      { "pay": "50", "bonus": "12", "tag": "Best value" },
-      { "pay": "100", "bonus": "25" }
+      {
+        "pay": "25",
+        "bonus": "5"
+      },
+      {
+        "pay": "50",
+        "bonus": "12",
+        "tag": "Perfect gift"
+      },
+      {
+        "pay": "100",
+        "bonus": "25",
+        "tag": "Best value"
+      }
     ],
     "cta": "Ask at the counter",
     "dates": "Nov 23 – Dec 31 · In store only",
-    "terms": ["Bonus card valid through Mar 31, 2027", "Bonus not redeemable for cash", "While supplies last"]
+    "terms": [
+      "Bonus card valid through Mar 31, 2027",
+      "Bonus not redeemable for cash",
+      "While supplies last"
+    ]
   },
-  "formats": ["tv-landscape", "tv-portrait", "ig-feed", "story", "square", "gbp"]
+  "formats": [
+    "tv-landscape",
+    "tv-portrait",
+    "ig-feed",
+    "story",
+    "square",
+    "gbp"
+  ]
 }
