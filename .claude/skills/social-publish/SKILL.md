@@ -58,6 +58,13 @@ category `#matcha #matchalatte #bubbletea #vietnamesecoffee` · series `#shizuok
 - One Metricool post per network when times differ. Stories: `instagramData.type: "STORY"`, `facebookData.type: "STORY"`, empty text.
 - **Approval gate:** show Han the full schedule (date, time, network, file, caption) and get an explicit yes before `createScheduledPost`. Report every `plannerUrl` after.
 
+## Quota strategy (decided 2026-11-13)
+- November 2026: keep as scheduled (20/20: separate IG + FB posts at each network's best time).
+- **From December 2026: Instagram only via Metricool, auto-shared to Facebook** (Han turns on Accounts Center →
+  Sharing across profiles for posts + stories) + Google Business via Metricool. ≈2 Metricool posts per drop.
+  Before the first December schedule, confirm Han has enabled auto-sharing; otherwise FB gets nothing.
+- Posts made manually in the IG/FB apps or Meta Business Suite do not count toward Metricool's 20.
+
 ## Checklist before scheduling (all must pass)
 - [ ] Post count fits the month's remaining Free quota (or Han approved going over).
 - [ ] Instagram: ≤5 hashtags, keyword hook in first line, CTA, location line, alt text.
