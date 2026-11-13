@@ -1,0 +1,11 @@
+{
+  "product": "Egg Coffee (iced, plain egg foam, Vietnamese coffee). Name: Egg Coffee. No price on posters.",
+  "status": "Photo approved 2026-11-13; launch date not planned yet. Poster style TBD (Marquee or Stack suggested).",
+  "photo": {"approved_v2": "1mGT1dwoiYyqqOVmSSMKHDXVrHv_Oykgf", "gemini_source": "1lp47gdHz7rutmf0M26yak1E9p-rBpaO0",
+            "note": "Cup print = new logo Brand/Logo-Letters-v3.png, relit with tools/relight_print.py"},
+  "folders": {"product": "18-wGF6lDU0fWfbbNNR2RxJRmnRVvdUYO", "formats": "1bMkdKhBVbD8OnE0rBmoz1PXw7-zBezaz"},
+  "formats_no_text": {"feed-4x5": "1LAQevRxRW_ewI6pGzTpk-X4EvzzWLYgO", "story-9x16": "1Yiw3aCKH0iVoJmCZegXUieQEWCXPoCnE",
+    "square-1x1": "1rTbhI-bYEfZIAq5bjVDG-o_hL_MyrIuy", "pinterest-2x3": "1W2ttXqk7dCXoVSSh7wKBru8uSx6xCPUa",
+    "google-4x3": "1QyLF2R1Ug_3NvonGnkiwZIamI1Y7bbjg", "landscape-16x9": "1mVz8hz5Dcnu4j6qZ7V-tE-lFpLEeY6NP",
+    "tv-portrait-21x37": "1PZveJEjN_y69NF6wk0PppTJ1FbvZzdNh", "tv-landscape-37x21": "1UtZk-hjo3eMRWDGnsw2WMRTWjUGoFRHy"}
+}
