@@ -1,0 +1,6 @@
+{ "id": "wk1130v2-wed-pop-strawberrymatcha", "template": "styles/pop", "formats": ["story"], "animSeconds": 7.6,
+  "pop": { "drink": "strawberry-matcha", "ratio": 0.707, "short": "Strawberry Matcha", "eyebrow": "Top 10 drinks",
+    "hook": "Red + green.\nHoliday mode on.", "layersTitle": "What's inside",
+    "layers": [ {"label": "Shizuoka matcha", "at": 0.22}, {"label": "Milk", "at": 0.62}, {"label": "Strawberry purée", "at": 0.88} ],
+    "name": "Strawberry Matcha", "nameLines": "Strawberry\nmatcha", "line": "Shizuoka matcha, milk and strawberry purée.",
+    "endTitle": "One of our Top 10", "cta": "Sip Munch · North Austin" } }

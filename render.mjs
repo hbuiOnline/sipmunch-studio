@@ -45,6 +45,9 @@ if (spec.slide) baseSpec.slide = { ...spec.slide, bg: asset(spec.slide.bg), phot
 if (spec.reel) baseSpec.reel = { ...spec.reel, scenes: spec.reel.scenes.map(sc => ({ ...sc, image: asset(sc.image) })) };
 // pop: cut-out cup motion. cup defaults to assets/cutouts/<drink>.png (made by tools/cutout.py)
 if (spec.pop) baseSpec.pop = { ...spec.pop, cup: spec.pop.cup ? asset(spec.pop.cup) : pathToFileURL(join(ROOT, 'assets/cutouts', `${spec.pop.drink}.png`)).href };
+// versus: two cut-out cups (default assets/cutouts/<drink>.png) + optional mascot sticker
+if (spec.versus) for (const k of ['a', 'b']) baseSpec.versus = { ...baseSpec.versus || spec.versus, [k]: { ...spec.versus[k], cup: spec.versus[k].cup ? asset(spec.versus[k].cup) : pathToFileURL(join(ROOT, 'assets/cutouts', `${spec.versus[k].drink}.png`)).href } };
+if (spec.mascot) baseSpec.mascot = pathToFileURL(join(ROOT, 'assets/mascot', `${spec.mascot}.png`)).href;
 if (spec.board) baseSpec.board = { ...spec.board, bg: asset(spec.board.bg) };
 if (spec.top10) baseSpec.top10 = { ...spec.top10, items: spec.top10.items.map(it => ({ ...it, image: asset(it.image), cutout: asset(it.cutout) })) };
 
