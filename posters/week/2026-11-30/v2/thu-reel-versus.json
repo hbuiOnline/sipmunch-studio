@@ -1,2 +1,22 @@
-{ "id": "wk1130v2-thu-versus", "template": "styles/versus", "formats": ["story"], "animSeconds": 6.5,
-  "versus": { "hook": "This or that?", "a": { "drink": "pandan-coffee", "name": "Pandan Coffee" }, "b": { "drink": "salted-coffee", "name": "Salted Coffee" }, "cta": "Comment 1 or 2 👇" } }
+{
+ "id": "wk1130v2-thu-versus",
+ "template": "styles/versus",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 6.5,
+ "versus": {
+  "hook": "This or that?",
+  "a": {
+   "drink": "pandan-coffee",
+   "name": "Pandan Coffee",
+   "desc": "Silky pandan cream"
+  },
+  "b": {
+   "drink": "salted-coffee",
+   "name": "Salted Coffee",
+   "desc": "Sweet-salty cream"
+  },
+  "cta": "Comment 1 or 2 👇"
+ }
+}

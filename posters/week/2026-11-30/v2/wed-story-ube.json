@@ -1,1 +1,17 @@
-{"in":"../../../../assets/clips/ig-archive/matcha-ube-pour.mov","out":"out/wk1130v2/wed-story-ube.mp4","start":0,"end":9.4,"band":0.33,"hook":"WATCH THE UBE DROP","sub":"MATCHA LATTE + UBE FOAM · TOP 10","mascot":"white-attractive","mascotPos":"br","color":"#3B2470","endcard":{"title":"TODAY'S PICK?","line":"SIP MUNCH · NORTH AUSTIN","mascot":"white-cute"}}
+{
+ "in": "../../../../assets/clips/ig-archive/matcha-ube-pour.mov",
+ "out": "out/wk1130v2/wed-story-ube.mp4",
+ "start": 0,
+ "end": 9.4,
+ "band": 0.33,
+ "hook": "WATCH THE UBE DROP",
+ "sub": "VELVETY UBE CREAM ON SHIZUOKA MATCHA",
+ "mascot": "white-attractive",
+ "mascotPos": "br",
+ "color": "#3B2470",
+ "endcard": {
+  "title": "TODAY'S PICK?",
+  "line": "SIP MUNCH · NORTH AUSTIN",
+  "mascot": "white-cute"
+ }
+}

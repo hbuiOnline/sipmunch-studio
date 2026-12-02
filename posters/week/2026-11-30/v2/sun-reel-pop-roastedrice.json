@@ -1,6 +1,35 @@
-{ "id": "wk1130v2-sun-pop-roastedrice", "template": "styles/pop", "formats": ["story"], "animSeconds": 7.6,
-  "pop": { "drink": "roasted-rice", "ratio": 0.543, "short": "Roasted Rice", "eyebrow": "Top 10 drinks",
-    "hook": "Toasty. Nutty.\nCozy in a cup.", "layersTitle": "What's in it",
-    "layers": [ {"label": "Jasmine tea", "at": 0.3}, {"label": "Roasted rice", "at": 0.52}, {"label": "Milk", "at": 0.72} ],
-    "name": "Roasted Rice Milk Tea", "nameLines": "Roasted rice\nmilk tea", "line": "Jasmine tea, roasted rice and milk.",
-    "endTitle": "One of our Top 10", "cta": "Open today 10 AM – 10 PM" } }
+{
+ "id": "wk1130v2-sun-pop-roastedrice",
+ "template": "styles/pop",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 7.6,
+ "pop": {
+  "drink": "roasted-rice",
+  "ratio": 0.543,
+  "short": "Roasted Rice",
+  "eyebrow": "Top 10 drinks",
+  "hook": "Toasty. Nutty.\nCozy in a cup.",
+  "layersTitle": "What's in it",
+  "layers": [
+   {
+    "label": "Floral jasmine tea",
+    "at": 0.3
+   },
+   {
+    "label": "Toasty roasted rice",
+    "at": 0.52
+   },
+   {
+    "label": "Creamy milk",
+    "at": 0.72
+   }
+  ],
+  "name": "Roasted Rice Milk Tea",
+  "nameLines": "Roasted rice\nmilk tea",
+  "line": "Floral jasmine tea, toasty roasted rice and creamy milk.",
+  "endTitle": "One of our Top 10",
+  "cta": "Open today 10 AM – 10 PM"
+ }
+}

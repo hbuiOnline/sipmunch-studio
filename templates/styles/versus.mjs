@@ -42,7 +42,8 @@ export default function versus(spec, fmt) {
         <div class="${left ? 'v-inl' : 'v-inr'}" style="${dl(.15 + i * .25)}"><div class="v-bob" style="${dl(1.2 + i * .3)}"><img data-box="v" src="${d.cup}" style="height:${cupH}px;width:auto;display:block"></div></div>
         <div data-box="v" class="v-up" style="${dl(.7 + i * .25)};margin-top:${u * 2.5}px;display:flex;align-items:center;gap:${u * 1.6}px">
           <span class="vt" style="background:${c.ink};color:#FCF8F0;font-size:${u * 7}px;width:${u * 10}px;height:${u * 10}px;border-radius:50%;display:flex;align-items:center;justify-content:center">${i + 1}</span>
-          <span class="vt" style="color:${c.ink};font-size:${Math.min(u * 6.2, (W * .32) / (Math.max(...d.name.split(' ').map(w => w.length)) * .46))}px;max-width:${W * .3}px">${esc(d.name)}</span></div></div>`;
+          <span class="vt" style="color:${c.ink};font-size:${Math.min(u * 6.2, (W * .32) / (Math.max(...d.name.split(' ').map(w => w.length)) * .46))}px;max-width:${W * .3}px">${esc(d.name)}</span></div>
+        ${d.desc ? `<div data-box="v" class="v-up" style="${dl(.85 + i * .25)};margin-top:${u * 1}px;font:700 ${u * 3.2}px 'Plus Jakarta Sans';color:${c.ink};font-style:italic">${esc(d.desc)}</div>` : ''}</div>`;
   };
   return `<style>${CSS}</style><div class="canvas" style="background:#FCF8F0;overflow:hidden">
     ${side(v.a, A, 0)}${side(v.b, B, 1)}

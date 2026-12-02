@@ -35,6 +35,7 @@ python3 tools/cutout.py assets/top10/v2/<drink>.jpg --out assets/cutouts
   dot | leaf | bean | pearl | flake). `palette` in the spec overrides single colours.
 - Names and ingredients come from the menu (`posters/top10/top10-final.json`) — never invent ingredients.
   `at` = where that layer sits on the cup (0 top … 1 bottom); look at the cut-out to place them.
+- Layer labels and the name-scene line use craving words ("Earthy Shizuoka matcha", "Jammy strawberry purée"), see weekly-content 3a.
 - Hook: 2 short lines, ≤ 18 characters each. `nameLines` breaks the name into ≤ 2 lines.
 - Copy rules: no prices, English only, no "best/#1" claims (the #1 reveal post is the only exception, and
   only as "our #1 most ordered" if Han confirms), no health promises.

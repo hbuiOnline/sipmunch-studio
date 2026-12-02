@@ -46,6 +46,15 @@ Roughly 3–4 feed posts/Reels, 5–6 Stories, 1 Google update. Funny/quote card
 - Matcha numbers only from the lab sheet in Drive › Sip Munch › Brand.
 - ALL Stories auto-publish (Han, 2026-11-23: manual reminders are too inconvenient; the Metricool notification did not arrive). Polls become "Reply with your pick 👇" cards instead of sticker polls.
 
+## 3a. Craving copy (Han, 2026-12-01)
+Never list ingredients flat. Every ingredient or layer gets a sensory word, in captions, Google text,
+alt text AND on-video labels: texture (velvety, silky, fluffy, thick, airy, chewy), flavor (earthy, floral,
+toasty, nutty, jammy, sweet-and-salty, bold), temperature (cold, chilled, crisp), color (golden, ruby).
+Add a sip journey where it is true ("fruity, then creamy, then smooth matcha"). Stay factual: adjectives
+describe real ingredients from the menu files, no health claims, no "best".
+Examples: "velvety Shizuoka matcha over silky cold milk and jammy strawberry purée";
+"floral jasmine tea, toasty roasted rice and creamy milk"; "silky pandan cream on bold iced coffee".
+
 ## 3b. References (weekly, 10 min)
 Pull 3–5 winning examples before building: Meta Ad Library (facebook.com/ads/library: search cafes/boba brands,
 long-running ads = winners), TikTok Creative Center (Top Ads, trending songs/hashtags), Instagram saved collection
