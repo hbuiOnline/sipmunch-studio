@@ -1,0 +1,9 @@
+{ "id": "pop-sample-matcha-ube", "template": "styles/pop", "formats": ["story"], "animSeconds": 7.6,
+  "pop": { "drink": "matcha-ube", "ratio": 0.695,
+    "eyebrow": "Top 10 drinks",
+    "hook": "Purple on top.\nGreen underneath.",
+    "layersTitle": "What's inside",
+    "layers": [ { "label": "Ube cream foam", "at": 0.1 }, { "label": "Shizuoka matcha", "at": 0.45 }, { "label": "Milk", "at": 0.8 } ],
+    "name": "Matcha Latte + Ube Foam", "short": "Matcha Ube", "nameLines": "Matcha latte\n+ Ube foam",
+    "line": "Shizuoka matcha latte, topped with ube cream.",
+    "endTitle": "One of our Top 10", "cta": "Sip Munch · North Austin" } }

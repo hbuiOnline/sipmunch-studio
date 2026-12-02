@@ -1,14 +1,47 @@
 {
   "campaign": "2026-11 Holiday Gift Cards",
-  "offer": "$25->+$5, $50->+$12 (Perfect gift), $100->+$25 (Best value); in store only; Nov 23 - Dec 31; bonus valid through Mar 31, 2027; separate bonus card by default, combine only on request",
-  "folders": {"ready_to_post": "1L-6kf13cJmOaVpL_oJ-r7FQ4P1euNKHs", "tv": "1TZHoR6v3bLjnhCLJKujxAW0qcaOjEh_a"},
-  "files": {"feed-4x5": "14sFeWuo63YzqHzTVo3_VTM2qqgFDGzLq", "story-9x16": "1x3fXUp0eAhitvmsW_E2DQb6NvYugwR17", "square-1x1": "141MVZat7cPipPM6b0qjIGmpcBM1M726Y",
-            "google-4x3": "15CfnSCKqHAUkTe8S1Ngkakt3kFd6CB1d", "tv-landscape-37x21": "1KLqFevqAJThrHl6T5bVEc_rPTPeMXXV1", "tv-portrait-21x37": "1MTjt7tgwfzWSgwE5WQ6Sff5S7GQJMYts"},
+  "offer": "$25->+$5, $50->+$12 (Perfect gift), $100->+$25 (Best value); in store only; Nov 23 - Dec 31; bonus NEVER expires; customer chooses: bonus added to the same card OR as a separate 2nd gift card (Han 2026-11-22). Fine for buyers to keep and use it themselves.",
+  "folders": {
+    "ready_to_post": "1L-6kf13cJmOaVpL_oJ-r7FQ4P1euNKHs",
+    "tv": "1TZHoR6v3bLjnhCLJKujxAW0qcaOjEh_a"
+  },
+  "files": {
+    "feed-4x5": "1BRR9b9t7gP4eyazUuxgINTbtpDI1_NRv",
+    "story-9x16": "1AHy3YpAriiiSlFkaS5hf3nqWuIDuYWjB",
+    "square-1x1": "1fboELBwycSWTZUdpfZILM7UqOLPvWDi0",
+    "google-4x3": "1JLaJhKXyQdLF_V865pMQ64kDzaAEKxki",
+    "tv-landscape-37x21": "1pHMx4FmvvdccL8D_utVcLlclwbaK8d4e",
+    "tv-portrait-21x37": "199KMlvX8OOFelIBFYW4NA87DXc-uY0oC"
+  },
   "metricool": [
-    {"when": "2026-11-23T10:00", "network": "facebook", "id": "425292812"},
-    {"when": "2026-11-23T19:00", "network": "instagram", "id": "425292846"},
-    {"when": "2026-11-27T12:30", "network": "instagram+facebook story", "id": "425292861"},
-    {"when": "2026-11-28T09:00", "network": "gmb", "id": "425292890"}
+    {
+      "when": "2026-11-23T10:00",
+      "network": "facebook",
+      "id": "438280458",
+      "status": "PUBLISHED with defects (old card text, overlapping CTA) - Han to delete"
+    },
+    {
+      "when": "2026-11-23T12:00",
+      "network": "facebook",
+      "id": "439071467",
+      "note": "corrected repost"
+    },
+    {
+      "when": "2026-11-23T19:00",
+      "network": "instagram",
+      "id": "439071253"
+    },
+    {
+      "when": "2026-11-27T12:30",
+      "network": "instagram+facebook story",
+      "id": "439071327"
+    },
+    {
+      "when": "2026-11-28T09:00",
+      "network": "gmb",
+      "id": "439047430"
+    }
   ],
-  "november_quota": "20/20 used (15 Shizuoka + 5 gift card)"
+  "november_quota": "20/20 used (15 Shizuoka + 5 gift card)",
+  "updated": "2026-11-23 10:40 CST: stacked layout rebuilt with gaps (no overlaps), collision QA in render.mjs, card MATCHA · COFFEE · MORE."
 }

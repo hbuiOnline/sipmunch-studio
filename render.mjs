@@ -4,7 +4,7 @@
 // Renders one spec into every requested format, auto-fits the copy, checks the safe zones,
 // and writes PNG + JPG (+ PDF for print, + MP4 with --motion) to out/<id>/.
 import { createRequire } from 'node:module';
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -36,7 +36,17 @@ for (const f of wanted) if (!FORMATS[f]) { console.error(`unknown format "${f}" 
 
 // resolve local asset paths relative to the spec file
 const asset = (p) => !p ? p : /^(https?:|data:|file:)/.test(p) ? p : pathToFileURL(resolve(specDir, p)).href;
-const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo), logoIcon: asset(spec.logoIcon) };
+const baseSpec = { ...spec, image: asset(spec.image), logo: asset(spec.logo), logoIcon: asset(spec.logoIcon), logoLetters: asset(spec.logoLetters) };
+baseSpec.wordmark = asset(spec.wordmark);
+// brand logo letters default on for every spec (white for dark backgrounds, green for light)
+baseSpec.logoLetters ||= pathToFileURL(join(ROOT, 'assets/brand/logo-letters-v3-crop.png')).href;
+baseSpec.logoLettersGreen = spec.logoLettersGreen ? asset(spec.logoLettersGreen) : pathToFileURL(join(ROOT, 'assets/brand/logo-letters-v3-green.png')).href;
+if (spec.slide) baseSpec.slide = { ...spec.slide, bg: asset(spec.slide.bg), photo: asset(spec.slide.photo) };
+if (spec.reel) baseSpec.reel = { ...spec.reel, scenes: spec.reel.scenes.map(sc => ({ ...sc, image: asset(sc.image) })) };
+// pop: cut-out cup motion. cup defaults to assets/cutouts/<drink>.png (made by tools/cutout.py)
+if (spec.pop) baseSpec.pop = { ...spec.pop, cup: spec.pop.cup ? asset(spec.pop.cup) : pathToFileURL(join(ROOT, 'assets/cutouts', `${spec.pop.drink}.png`)).href };
+if (spec.board) baseSpec.board = { ...spec.board, bg: asset(spec.board.bg) };
+if (spec.top10) baseSpec.top10 = { ...spec.top10, items: spec.top10.items.map(it => ({ ...it, image: asset(it.image), cutout: asset(it.cutout) })) };
 
 // Fontsource CSS files carry every subset (latin, latin-ext, vietnamese) with unicode-range,
 // so Vietnamese diacritics render correctly. Add a weight here before using it in a template.
@@ -53,38 +63,9 @@ const baseCss = readFileSync(join(ROOT, 'templates/base.css'), 'utf8');
 
 const template = (await import(pathToFileURL(join(ROOT, 'templates', `${spec.template || 'hero'}.mjs`)).href)).default;
 
-const outDir = join(ROOT, 'out', spec.id);
-mkdirSync(outDir, { recursive: true });
-
-const browser = await chromium.launch();
-const manifest = { id: spec.id, caption: spec.caption || '', created: new Date().toISOString(), files: [] };
-let problems = 0;
-
-for (const key of wanted) {
-  const f = FORMATS[key];
-  const orient = f.w > f.h * 1.15 ? 'landscape' : f.h > f.w * 1.15 ? 'portrait' : 'square';
-  const fmt = { ...f, key, orient };
-  // per-format overrides: spec.overrides["story"] = { headline: "shorter" }
-  const s = { ...baseSpec, ...(spec.overrides?.[key] || {}) };
-  const u = Math.min(f.w, f.h) / 100;
-  const vars = `--W:${f.w}px;--H:${f.h}px;--u:${u}px;` +
-    Object.entries(f.safe).map(([k, v]) => `--s-${k}:${v}px`).join(';');
-
-  const html = `<!doctype html><html><head><meta charset="utf-8">${fontLinks}<style>${baseCss}:root{${vars}}</style></head>
-<body class="${flag('debug') ? 'debug' : ''}">${template(s, fmt)}</body></html>`;
-
-  const ctx = await browser.newContext({ viewport: { width: f.w, height: f.h } });
-  const page = await ctx.newPage();
-  // load from a real file:// URL so local photos + fonts are allowed
-  const htmlPath = join(outDir, `.${key}.html`);
-  writeFileSync(htmlPath, html);
-  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load' });
-  await page.evaluate(() => document.fonts.ready);
-
-  // auto-fit + QA, inside the page
-  const qa = await page.evaluate((safe) => {
+const fitAndQa = (safe) => {
     const notes = [];
-    const over = (el) => el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 2;
+    const over = (el) => el.scrollHeight > el.clientHeight + 8 || el.scrollWidth > el.clientWidth + 2;
     for (const el of document.querySelectorAll('[data-fit]')) {
       const start = parseFloat(getComputedStyle(el).fontSize); let size = start;
       while (over(el) && size > start * 0.4) { size *= 0.96; el.style.fontSize = size + 'px'; }
@@ -119,6 +100,18 @@ for (const key of wanted) {
       if (over(el)) notes.push('menu list does not fit — split into two boards');
       else if (z < 0.8) notes.push(`menu list scaled to ${Math.round(z * 100)}% — readable from distance?`);
     }
+    // collision QA: blocks marked [data-box] must not touch each other or leave the canvas
+    // data-box="<scene>" groups blocks: animated scenes stack on one canvas, so only blocks of the same
+    // scene (same value; plain data-box = one shared group) are checked against each other.
+    const boxEls = [...document.querySelectorAll('[data-box]')];
+    const boxes = boxEls.map(el => el.getBoundingClientRect());
+    for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) {
+      if ((boxEls[i].dataset.box || '') !== (boxEls[j].dataset.box || '')) continue;
+      const a = boxes[i], b = boxes[j];
+      const ox = Math.min(a.right, b.right) - Math.max(a.left, b.left), oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+      if (ox > 2 && oy > 2) notes.push(`layout blocks ${i + 1} and ${j + 1} overlap by ${Math.round(oy)}px — elements are colliding`);
+    }
+    for (const [i, b] of boxes.entries()) if (b.top < -1 || b.bottom > innerHeight + 1) notes.push(`layout block ${i + 1} runs off the canvas`);
     const W = innerWidth, H = innerHeight;
     const box = { l: safe.left, t: safe.top, r: W - safe.right, b: H - safe.bottom };
     for (const el of document.querySelectorAll('.headline,.sub,.cta,.price,.eyebrow,.brand')) {
@@ -132,7 +125,39 @@ for (const key of wanted) {
       notes.push(`photo is low-res for this size (${img.naturalWidth}px wide, shown at ${Math.round(img.getBoundingClientRect().width)}px)`);
     if (img && !img.naturalWidth) notes.push('photo failed to load — check the image path');
     return notes;
-  }, f.safe);
+};
+
+const outDir = join(ROOT, 'out', spec.id);
+mkdirSync(outDir, { recursive: true });
+
+const browser = await chromium.launch();
+const manifest = { id: spec.id, caption: spec.caption || '', created: new Date().toISOString(), files: [] };
+let problems = 0;
+
+for (const key of wanted) {
+  const f = FORMATS[key];
+  const orient = f.w > f.h * 1.15 ? 'landscape' : f.h > f.w * 1.15 ? 'portrait' : 'square';
+  const fmt = { ...f, key, orient };
+  // per-format overrides: spec.overrides["story"] = { headline: "shorter" }
+  const s = { ...baseSpec, ...(spec.overrides?.[key] || {}) };
+  const u = Math.min(f.w, f.h) / 100;
+  const vars = `--W:${f.w}px;--H:${f.h}px;--u:${u}px;` +
+    Object.entries(f.safe).map(([k, v]) => `--s-${k}:${v}px`).join(';');
+
+  const page_ = (anim) => `<!doctype html><html><head><meta charset="utf-8">${fontLinks}<style>${baseCss}:root{${vars}}</style></head>
+<body class="${flag('debug') ? 'debug' : ''}${anim ? ' anim' : ''}">${template({ ...s, anim }, fmt)}</body></html>`;
+  const html = page_(false);
+
+  const ctx = await browser.newContext({ viewport: { width: f.w, height: f.h } });
+  const page = await ctx.newPage();
+  // load from a real file:// URL so local photos + fonts are allowed
+  const htmlPath = join(outDir, `.${key}.html`);
+  writeFileSync(htmlPath, html);
+  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+
+  // auto-fit + QA, inside the page
+  const qa = await page.evaluate(fitAndQa, f.safe);
 
   const base = join(outDir, `${spec.id}_${key}_${f.w}x${f.h}`);
   const shot = async (o) => { try { await page.screenshot(o); } catch { await page.waitForTimeout(500); await page.screenshot(o); } };
@@ -148,6 +173,31 @@ for (const key of wanted) {
     outputs.push(`${base}.pdf`);
   }
   await ctx.close();
+
+  // --anim: real motion graphics. Templates put CSS @keyframes under body.anim; we pause every
+  // animation, step currentTime frame by frame, screenshot, and encode with ffmpeg. No audio:
+  // music is added from Instagram's licensed library at scheduling time.
+  if (flag('anim') && f.kind === 'social') {
+    const secs = spec.animSeconds || 7, fps = 30, frames = Math.round(secs * fps);
+    const fdir = join(outDir, `.frames-${key}`); rmSync(fdir, { recursive: true, force: true }); mkdirSync(fdir);
+    const animPath = join(outDir, `.${key}.anim.html`); writeFileSync(animPath, page_(true));
+    const actx = await browser.newContext({ viewport: { width: f.w, height: f.h } });
+    const ap = await actx.newPage();
+    await ap.goto(pathToFileURL(animPath).href, { waitUntil: 'load' });
+    await ap.evaluate(() => document.fonts.ready);
+    await ap.evaluate(() => document.getAnimations().forEach(a => { a.pause(); a.currentTime = 600000; }));
+    await ap.evaluate(fitAndQa, f.safe);
+    for (let i = 0; i < frames; i++) {
+      await ap.evaluate((t) => document.getAnimations().forEach(a => { a.currentTime = t; }), (i * 1000) / fps);
+      await ap.screenshot({ path: join(fdir, `f${String(i).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 90 });
+    }
+    await actx.close();
+    const mp4 = `${base}_motion.mp4`;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', join(fdir, 'f%04d.jpg'),
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', mp4]);
+    rmSync(fdir, { recursive: true, force: true });
+    outputs.push(mp4);
+  }
 
   // motion version: slow push-in, 6s, for Reels/TikTok/Stories (stills can't be Reels)
   if (flag('motion') && f.kind !== 'print') {

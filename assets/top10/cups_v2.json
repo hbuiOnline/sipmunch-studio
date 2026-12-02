@@ -1,0 +1,103 @@
+{
+ "_note": "v2 photos (logo + short shadow). source px: rim left/right x, top of drink y, rim centre y, base y",
+ "matcha-coco-cloud": {
+  "rim": [
+   393,
+   1477
+  ],
+  "top": 383,
+  "rim_y": 620,
+  "base": 1990,
+  "oz": 16
+ },
+ "strawberry-matcha": {
+  "rim": [
+   404,
+   1476
+  ],
+  "top": 427,
+  "rim_y": 560,
+  "base": 1986,
+  "oz": 16
+ },
+ "double-shizuoka": {
+  "rim": [
+   404,
+   1471
+  ],
+  "top": 408,
+  "rim_y": 600,
+  "base": 1986,
+  "oz": 16
+ },
+ "matcha-ube": {
+  "rim": [
+   404,
+   1471
+  ],
+  "top": 408,
+  "rim_y": 600,
+  "base": 1995,
+  "oz": 16
+ },
+ "avocado-coconut-cloud": {
+  "rim": [
+   450,
+   1424
+  ],
+  "top": 464,
+  "rim_y": 650,
+  "base": 1995,
+  "oz": 16
+ },
+ "pandan-coffee": {
+  "rim": [
+   404,
+   1476
+  ],
+  "top": 404,
+  "rim_y": 600,
+  "base": 1986,
+  "oz": 16
+ },
+ "salted-coffee": {
+  "rim": [
+   404,
+   1471
+  ],
+  "top": 408,
+  "rim_y": 600,
+  "base": 1986,
+  "oz": 16
+ },
+ "salted-oolong": {
+  "rim": [
+   520,
+   1336
+  ],
+  "top": 487,
+  "rim_y": 600,
+  "base": 1995,
+  "oz": 22
+ },
+ "roasted-rice": {
+  "rim": [
+   548,
+   1336
+  ],
+  "top": 450,
+  "rim_y": 600,
+  "base": 1995,
+  "oz": 22
+ },
+ "kumquat-sugarcane": {
+  "rim": [
+   487,
+   1322
+  ],
+  "top": 450,
+  "rim_y": 551,
+  "base": 2111,
+  "oz": 22
+ }
+}

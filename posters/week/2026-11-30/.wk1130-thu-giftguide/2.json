@@ -1,0 +1,18 @@
+{
+ "id": "wk1130-thu-giftguide-02",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "paper",
+  "kind": "drink",
+  "label": "For the matcha lover",
+  "title": "Double Shizuoka",
+  "body": "Matcha foam over a matcha latte",
+  "photo": "../../../../assets/top10/v2/double-shizuoka.jpg",
+  "n": 2,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

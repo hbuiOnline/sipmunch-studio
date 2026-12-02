@@ -1,0 +1,3 @@
+{ "id": "wk1130-wed-strawberrymatcha", "template": "styles/spotlight", "image": "../../../assets/top10/v2/strawberry-matcha.jpg",
+  "formats": ["ig-feed", "gbp"], "animSeconds": 7,
+  "spot": { "eyebrow": "Top 10 · Holiday colors", "name": "Strawberry Matcha", "line": "Shizuoka matcha, milk and strawberry purée. Red and green, just in time for the holidays.", "focus": "50% 45%", "cropBottom": 0 } }

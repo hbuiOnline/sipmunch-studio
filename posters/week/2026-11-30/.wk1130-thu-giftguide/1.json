@@ -1,0 +1,17 @@
+{
+ "id": "wk1130-thu-giftguide-01",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "green",
+  "kind": "cover",
+  "label": "Sip Munch gift guide 🎁",
+  "hook": "Match the drink\nto the friend",
+  "body": "Swipe to find their order. Or skip the guessing with a gift card.",
+  "n": 1,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

@@ -5,7 +5,7 @@
   "gift": {
     "eyebrow": "Holiday gift cards",
     "headline": "Give the gift\nof Sip Munch",
-    "sub": "Buy a gift card for someone you love and get a bonus card for yourself.",
+    "sub": "Buy a gift card, get a bonus that never expires. Keep it on the same card or take it as a second gift card.",
     "highlight": 1,
     "tiers": [
       {
@@ -26,10 +26,11 @@
     "cta": "Ask at the counter",
     "dates": "Nov 23 – Dec 31 · In store only",
     "terms": [
-      "Bonus card valid through Mar 31, 2027",
-      "Bonus not redeemable for cash",
-      "While supplies last"
-    ]
+      "Bonus on the same card or as a 2nd gift card, your choice",
+      "No expiration",
+      "Bonus not redeemable for cash"
+    ],
+    "cardLine": "MATCHA · COFFEE · MORE"
   },
   "formats": [
     "tv-landscape",

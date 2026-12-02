@@ -1,0 +1,5 @@
+{ "id": "wk1130-mon-doubleshizuoka", "template": "styles/reel", "formats": ["story"], "animSeconds": 8.4,
+  "reel": { "theme": "matcha", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "Top 10 week starts now", "text": "Matcha lovers, this one's for you", "dur": 2 },
+    { "type": "photo", "image": "../../../assets/top10/v2/double-shizuoka.jpg", "eyebrow": "Top 10", "name": "Double Shizuoka", "line": "Shizuoka matcha foam over a Shizuoka matcha latte. Double the matcha.", "badge": "Top 10", "focus": "50% 40%", "cropBottom": 0, "dur": 3.8 },
+    { "type": "end", "text": "More favorites all week.\nGuess our #1 👀", "cta": "Follow along", "dur": 2.6 } ] } }

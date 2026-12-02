@@ -1,0 +1,34 @@
+{
+ "id": "winter-hours-2026",
+ "template": "styles/hours",
+ "logoIcon": "../../assets/brand/logo-icon.png",
+ "hours": {
+  "eyebrow": "Sip Munch Cafe",
+  "title": "Winter Hours",
+  "start": "",
+  "rows": [
+   {
+    "days": "Monday \u2013 Thursday",
+    "time": "10 AM \u2013 9 PM",
+    "note": "Closing 1 hour earlier",
+    "hi": true
+   },
+   {
+    "days": "Friday \u2013 Sunday",
+    "time": "10 AM \u2013 10 PM",
+    "note": "Same as always",
+    "hi": false
+   }
+  ],
+  "foot": "Stay cozy. See you soon!"
+ },
+ "formats": [
+  "tv-landscape",
+  "tv-portrait",
+  "ig-feed",
+  "story",
+  "square",
+  "gbp"
+ ],
+ "logoLetters": "../../assets/brand/logo-letters-v3-crop.png"
+}

@@ -1,0 +1,2 @@
+{ "id": "wk1123-tue-funny-emails", "template": "styles/card", "formats": ["story"], "animSeconds": 6,
+  "card": { "kind": "funny", "theme": "paper", "eyebrow": "Tuesday priorities", "text": "Matcha first.\nEmails later." } }

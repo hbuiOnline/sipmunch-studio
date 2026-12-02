@@ -1,0 +1,562 @@
+[
+  {
+    "file": "traditional-milk-tea-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/traditional-milk-tea-menu-card.jpg",
+    "drive_id": "1vjaxNvwcRGvtxh4nSxuctG5HEgYoiPBa",
+    "category": "milk-teas",
+    "drink": "Traditional Milk Tea",
+    "w": 2292,
+    "h": 2844,
+    "watermark": "none found",
+    "artifacts": "boba pearls slightly blobby/irregular; otherwise clean. Logo: green+gold SM heart, clean",
+    "text_baked_in": "none (logo only)",
+    "bg": "plain studio (off-white sweep), tea cup + loose leaves props",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean, on-brand, classic hero shot; plain background easy to design around."
+  },
+  {
+    "file": "brown-sugar-tiger-boba-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/brown-sugar-tiger-boba-menu-card.jpg",
+    "drive_id": "1zJJwuyAvmEVCOfvGR6CF6_3mS2-FPlJZ",
+    "category": "milk-teas",
+    "drink": "Brown Sugar Tiger Boba",
+    "w": 2292,
+    "h": 2844,
+    "watermark": "none found",
+    "artifacts": "none significant; tiger streaks and pearls convincing. Logo: green+gold SM heart, clean",
+    "text_baked_in": "none (logo only)",
+    "bg": "studio scene: warm tan backdrop, linen table, rock-sugar props",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Most appetising milk tea; warm brown tones read cozy/wintery."
+  },
+  {
+    "file": "thai-tea-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/thai-tea-menu-card.jpg",
+    "drive_id": "1Hot-bRIgNIvJTFVmMsggr1puHRCpRePX",
+    "category": "milk-teas",
+    "drink": "Thai Tea",
+    "w": 2292,
+    "h": 2844,
+    "watermark": "faint 4-point sparkle, bottom-right corner",
+    "artifacts": "bottom half is purple/near-black, not Thai-tea orange; SM logo murky dark-green with swirly/garbled curls (S tail distorted)",
+    "text_baked_in": "none",
+    "bg": "plain studio (off-white), loose oolong leaves",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "fix",
+    "reason": "Drink colour is wrong for Thai tea and the logo is garbled; recolour/regenerate, then crop watermark."
+  },
+  {
+    "file": "thai-green-tea-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/thai-green-tea-menu-card.jpg",
+    "drive_id": "1VpHTQFoDUq0YkBBg6gLqwg78vbL57XxB",
+    "category": "milk-teas",
+    "drink": "Thai Green Tea",
+    "w": 1589,
+    "h": 1994,
+    "watermark": "none found",
+    "artifacts": "SM logo has an obvious glowing halo (pasted-on look); lower drink is near-black/murky, unappetising",
+    "text_baked_in": "none",
+    "bg": "plain studio with hard window light, dark tea cup + leaves",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "kiosk-only",
+    "reason": "Murky near-black drink and halo'd logo look fake at social sizes."
+  },
+  {
+    "file": "taro-milk-tea-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/taro-milk-tea-menu-card.jpg",
+    "drive_id": "1Jm9gDRxgWWLTW-4vmyQy6Ok5a_Dzb2fH",
+    "category": "milk-teas",
+    "drink": "Taro Milk Tea",
+    "w": 825,
+    "h": 1024,
+    "watermark": "yes - sparkle bottom-right corner (clear)",
+    "artifacts": "pearls a bit lumpy; black speckles in drink; slight seam/band near bottom. Logo: green+gold SM heart, clean",
+    "text_baked_in": "none",
+    "bg": "plain studio (cream), taro slice + powder props",
+    "formats": {
+      "ig_feed_1080x1350": "needs upscale (825x1024 source)",
+      "square_1080x1080": "needs upscale (825x1024 source)",
+      "story_1080x1920": "needs upscale (825x1024 source); also extend for story"
+    },
+    "verdict": "fix",
+    "reason": "Nice image but only 825x1024 - needs an AI upscale (and watermark crop) before any 1080 format."
+  },
+  {
+    "file": "strawberry-milk-tea-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/strawberry-milk-tea-menu-card.jpg",
+    "drive_id": "1AlexLGpsAQELq0Q8e3a4kxSf9u5R06Uc",
+    "category": "milk-teas",
+    "drink": "Strawberry Milk Tea",
+    "w": 2292,
+    "h": 2844,
+    "watermark": "none found",
+    "artifacts": "odd small cream dollop next to the strawberry; otherwise clean. Logo: green+gold SM heart, clean",
+    "text_baked_in": "none",
+    "bg": "plain studio (off-white), halved strawberry",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean, bright, on-brand; optionally clone out the cream blob."
+  },
+  {
+    "file": "satled-oolong-menu-card.png",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/milk-teas/satled-oolong-menu-card.png",
+    "drive_id": "1rrGbYcxHlgs92QkOAhykmDtGJqbPi3rH",
+    "category": "milk-teas",
+    "drink": "Salted Oolong (filename typo: 'satled')",
+    "w": 1686,
+    "h": 2528,
+    "watermark": "yes - sparkle bottom-right corner (clear)",
+    "artifacts": "minor: a few orange specks in cream cap; pearls fine. Logo: green+gold SM heart, clean",
+    "text_baked_in": "none",
+    "bg": "plain studio (warm off-white), oolong leaf props",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean and on-brand once the watermark corner is cropped; rename file to salted-oolong."
+  },
+  {
+    "file": "tropical-bliss-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/tropical-bliss-menu-card.jpg",
+    "drive_id": "1GGr5akewoDRbyZ01GEHqYVoeATBvLTQI",
+    "category": "fruit-teas",
+    "drink": "Tropical Bliss",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "passion-fruit seeds slightly ribbed/grub-like; otherwise good. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Strong, consistent fruit-series image; summery mood."
+  },
+  {
+    "file": "special-peach-lemongrass-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/special-peach-lemongrass-menu-card.jpg",
+    "drive_id": "1z9kTeQFWFKDma6IthhRuxzC9aTwN5dp5",
+    "category": "fruit-teas",
+    "drink": "Special Peach Lemongrass",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "lemongrass stalk runs through drink and over the logo (plausible); orange wedge prop instead of lemon. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean and appetising; summery."
+  },
+  {
+    "file": "special-lychee-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/special-lychee-menu-card.jpg",
+    "drive_id": "1JWn8VcLQJkQ6hyF0YeAf5PZDHZFQSWG9",
+    "category": "fruit-teas",
+    "drink": "Special Lychee",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "lemongrass stalk inside cup; looks plausible. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean, pale drink reads well against green."
+  },
+  {
+    "file": "rosie-dragon-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/rosie-dragon-menu-card.jpg",
+    "drive_id": "1Pj4_iguS128RJBoor66ZvvE1EcIvAI0l",
+    "category": "fruit-teas",
+    "drink": "Rosie Dragon",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "none significant. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Vivid red/pink with rose petals - festive enough for holiday posts."
+  },
+  {
+    "file": "pineapple-passion-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/pineapple-passion-menu-card.jpg",
+    "drive_id": "19BSVhKbLxfUaP99k_p_tVEhMGr123Vgu",
+    "category": "fruit-teas",
+    "drink": "Pineapple Passion",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "passion-fruit pulp ribbed/grub-like texture. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean, bright; summery."
+  },
+  {
+    "file": "peachy-tropic-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/peachy-tropic-menu-card.jpg",
+    "drive_id": "1UhYYXDa9_PVabJkEqQ-Qhr2Xlks0HoXM",
+    "category": "fruit-teas",
+    "drink": "Peachy Tropic",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "none significant. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean, appetising; summery."
+  },
+  {
+    "file": "mango-tango-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/mango-tango-menu-card.jpg",
+    "drive_id": "1mHMtmAAUH-23hC1j1IS3-jAzH9UO90XY",
+    "category": "fruit-teas",
+    "drink": "Mango Tango",
+    "w": 1856,
+    "h": 2304,
+    "watermark": "none found",
+    "artifacts": "slightly soft/over-sharpened; passion-fruit seeds grub-like. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Very appetising mango cheeks; lower res (1856x2304) but enough for 1080."
+  },
+  {
+    "file": "guava-glow-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/guava-glow-menu-card.jpg",
+    "drive_id": "1NQ0ndD-LIUL6bMxg1X5GbPIjphR6UOq-",
+    "category": "fruit-teas",
+    "drink": "Guava Glow",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "none significant. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean pink drink, good fruit props."
+  },
+  {
+    "file": "Dragonberry Pine.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/Dragonberry Pine.jpg",
+    "drive_id": "143QjralR1x8ShWQlCRuF0mahDw9v_TKW",
+    "category": "fruit-teas",
+    "drink": "Dragonberry Pine (filename uses spaces/caps, unlike the rest)",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "none significant. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Clean and vivid; rename to dragonberry-pine-menu-card.jpg."
+  },
+  {
+    "file": "crimson-lychee-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/crimson-lychee-menu-card.jpg",
+    "drive_id": "111DvkiIrRqmRqw89qrsEOEqUDr6BH0OP",
+    "category": "fruit-teas",
+    "drink": "Crimson Lychee",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "dragon-fruit dice overlap/partly break up the M of the logo; logo slightly smeared. Logo: SM heart, brown with orange heart",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Deep red reads festive; logo smear minor at feed size."
+  },
+  {
+    "file": "citrus-rose-menu-card.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/citrus-rose-menu-card.jpg",
+    "drive_id": "1r0N8ZKch90vnL9G8ItLXkWHChfWxnQJC",
+    "category": "fruit-teas",
+    "drink": "Citrus Rose",
+    "w": 5156,
+    "h": 6400,
+    "watermark": "none found",
+    "artifacts": "none significant. SM heart logo in a one-colour brown/amber variant (not the green+gold brand colours); clean",
+    "text_baked_in": "none",
+    "bg": "tropical scene: monstera/palm backdrop, marble counter with palm-shadow light, cut fruit props; pale strip along bottom edge (looks like a patched/extended band) - crop off",
+    "formats": {
+      "ig_feed_1080x1350": "ok (native)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "ok (crop); tight - better to extend top/bottom for text room"
+    },
+    "verdict": "ready",
+    "reason": "Warm amber/orange with rose petals - the most winter-friendly fruit tea."
+  },
+  {
+    "file": "dragon-twist-meta-ads.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/fruit-teas/dragon-twist-meta-ads.jpg",
+    "drive_id": "1JfvGvi7cdF73jM2eup2xcQqb-RFyM-Hu",
+    "category": "fruit-teas",
+    "drink": "Dragon Twist",
+    "w": 1024,
+    "h": 1024,
+    "watermark": "yes - sparkle bottom-right corner (clear)",
+    "artifacts": "orange/mango slice inside cup cuts through the logo; floating loose fruit; generic look. Logo: SM heart, dark brown/orange, OK",
+    "text_baked_in": "none",
+    "bg": "tropical jungle scene with sun flare, stone counter, fruit + tea-leaf props (square ad layout, cup left of centre)",
+    "formats": {
+      "ig_feed_1080x1350": "needs upscale (1024x1024 source)",
+      "square_1080x1080": "needs upscale (1024x1024 source)",
+      "story_1080x1920": "needs upscale (1024x1024 source); also extend for story"
+    },
+    "verdict": "fix",
+    "reason": "Only 1024x1024 with watermark; usable as a square after crop+light upscale, not for 4:5/story."
+  },
+  {
+    "file": "Americano.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Americano.jpg",
+    "drive_id": "16bgWmWSfbLKk-iDAaCscqPswEOppbrnA",
+    "category": "coffees",
+    "drink": "Americano (iced)",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "none significant; crema and condensation convincing",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "warm scene: amber linen backdrop, bird-of-paradise + fern, wood table, brass scoop, beans",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Clean, warm palette; landscape so crop to 4:5 around the cup."
+  },
+  {
+    "file": "Coconut-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Coconut-Coffee.jpg",
+    "drive_id": "1GbJ1of_-QQXIywVmfSKcWzOEsMCHhDGE",
+    "category": "coffees",
+    "drink": "Coconut Coffee",
+    "w": 2053,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "logo heart rendered peach instead of gold (colour drift), slightly plasticky; popping pearls on top fine",
+    "text_baked_in": "SM heart logo (green + peach), no text",
+    "bg": "bold yellow wall, monstera/pothos plants, wood table, coconut + beans",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Eye-catching and appetising; very summery colours."
+  },
+  {
+    "file": "Creme-Brulee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Creme-Brulee.jpg",
+    "drive_id": "13v7U0hOOhwy9RNHDf_yH9OislIrx-m3q",
+    "category": "coffees",
+    "drink": "Creme Brulee Coffee",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "torch nozzle geometry slightly odd; otherwise clean",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "warm cream curtain scene, tropical leaves, wood table, ramekin + torch + scoop",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Torched custard cap + ramekin = the coziest, most wintery image in the set."
+  },
+  {
+    "file": "Ice-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Ice-Coffee.jpg",
+    "drive_id": "1sZaElD4An4HpBUYQmwTHJAPHhm1_fybp",
+    "category": "coffees",
+    "drink": "Iced Coffee",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "none significant",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "same amber-linen scene as Americano",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Clean; near-duplicate composition of Americano, don't post both the same week."
+  },
+  {
+    "file": "Sesame-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Sesame-Coffee.jpg",
+    "drive_id": "1nAJhHX9rOYEN0Fae8hzerpnyMvuUujIj",
+    "category": "coffees",
+    "drink": "Black Sesame Coffee",
+    "w": 1024,
+    "h": 765,
+    "watermark": "none found",
+    "artifacts": "none major; foam drip nice",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "yellow wall + burlap curtain, fern, sesame bowls, mortar",
+    "formats": {
+      "ig_feed_1080x1350": "needs upscale (1024x765 source)",
+      "square_1080x1080": "needs upscale (1024x765 source)",
+      "story_1080x1920": "needs upscale (1024x765 source); also extend for story"
+    },
+    "verdict": "fix",
+    "reason": "Only 1024x765 - needs a good upscale before any 1080 format."
+  },
+  {
+    "file": "Bac-Xiu.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Bac-Xiu.jpg",
+    "drive_id": "16ei1lV-WtjPs6tvOzssSxED18LH43nRU",
+    "category": "coffees",
+    "drink": "Bac Xiu (Vietnamese white coffee)",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "shows a green pandan foam cap plus ube powder/purple yam and salt props - does not depict Bac Xiu; near-duplicate of Pandan-Coffee",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "yellow/green scene, monstera, wood table, mixed props",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "fix",
+    "reason": "Wrong drink depicted (pandan foam, ube props); regenerate as a plain milky Vietnamese coffee."
+  },
+  {
+    "file": "Ube-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Ube-Coffee.jpg",
+    "drive_id": "1h3TbbdRuIGdUWmxKLDXz6XQuIZqn0bDw",
+    "category": "coffees",
+    "drink": "Ube Coffee",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "ube tuber at left has smeared, painterly texture; purple foam slightly flat",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "yellow/green scene, monstera, sweet-potato leaves, wood table",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "fix",
+    "reason": "Crop out the smeared ube tuber (4:5 crop does this) and it is fine."
+  },
+  {
+    "file": "Salted-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Salted-Coffee.jpg",
+    "drive_id": "1rJnkEhYH21I3mAeklabQ1wgBkITUryxy",
+    "category": "coffees",
+    "drink": "Salted (Cream) Coffee",
+    "w": 2400,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "foam overflow is exaggerated but appealing; top of foam close to frame edge",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "yellow/green scene, pothos + monstera, wood table, brass scoop",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Indulgent, scroll-stopping cream drip."
+  },
+  {
+    "file": "Pandan-Coffee.jpg",
+    "local_path": "/home/user/poster-studio/assets/menu-gemini/coffees/Pandan-Coffee.jpg",
+    "drive_id": "1PQjbHIvj2XbSK4qFtWExcNQxJtPu0R0T",
+    "category": "coffees",
+    "drink": "Pandan Coffee",
+    "w": 2398,
+    "h": 1792,
+    "watermark": "none found",
+    "artifacts": "none significant",
+    "text_baked_in": "SM wordmark text 'Sip Munch Cafe / COFFEE TEA & MORE' printed on cup (clean, legible); no SM heart logo",
+    "bg": "yellow/green scene, monstera, pandan knot, wood table",
+    "formats": {
+      "ig_feed_1080x1350": "ok (crop)",
+      "square_1080x1080": "ok (crop)",
+      "story_1080x1920": "needs extending/padding top+bottom (landscape; 9:16 crop would cut props and drop under 1080 wide)"
+    },
+    "verdict": "ready",
+    "reason": "Clean and distinctive green foam."
+  }
+]

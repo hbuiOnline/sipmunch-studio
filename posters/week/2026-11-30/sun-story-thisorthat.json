@@ -1,0 +1,2 @@
+{ "id": "wk1130-sun-thisorthat", "template": "styles/card", "formats": ["story"], "animSeconds": 6,
+  "card": { "kind": "poll", "theme": "paper", "eyebrow": "This or that?", "text": "Salted Coffee or Pandan Coffee?", "options": ["Salted Coffee", "Pandan Coffee"], "foot": "Reply with your pick 👇" } }

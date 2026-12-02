@@ -1,0 +1,59 @@
+{
+ "id": "wk1123-tue-matcha-carousel",
+ "theme": "matcha",
+ "formats": [
+  "ig-feed"
+ ],
+ "_facts": "Numbers from Han's Shizuoka matcha lab data (Han, 2026-11-20). Lab sheet to be filed in Drive > Sip Munch > Brand before publishing.",
+ "slides": [
+  {
+   "kind": "cover",
+   "label": "The Shizuoka Upgrade",
+   "hook": "Why most matcha tastes like grass.\nAnd why ours doesn't.",
+   "body": "We checked the lab numbers on our Shizuoka matcha. Here's what they mean in your cup.",
+   "bg": "../../../assets/aligned/island-shizuoka.jpg"
+  },
+  {
+   "kind": "stat",
+   "stat": "4.5%",
+   "label": "Nitrogen",
+   "title": "Deep umami",
+   "body": "Shade-growing in Shizuoka keeps more nitrogen in the leaf. In the cup that tastes rich and savory, not sharp and grassy."
+  },
+  {
+   "kind": "stat",
+   "stat": "1.9%",
+   "label": "Amino acids",
+   "title": "Natural sweetness",
+   "body": "Amino acids give matcha its soft, sweet finish. Smooth from the first sip, so it doesn't need heavy syrup."
+  },
+  {
+   "kind": "stat",
+   "stat": "0.9%",
+   "label": "L-theanine",
+   "title": "Calm, steady energy",
+   "body": "Theanine is a big reason matcha feels smooth and focused instead of jittery."
+  },
+  {
+   "kind": "stat",
+   "stat": "25.9%",
+   "label": "Fiber",
+   "title": "Whole leaf, every sip",
+   "body": "With matcha you drink the entire stone-ground leaf, not just water steeped through it. That's where the full body comes from."
+  },
+  {
+   "kind": "text",
+   "label": "What that means for you",
+   "title": "Smooth. Sweet.\nZero grass.",
+   "body": "Taste it in the Shizuoka Series: Double Shizuoka, Coco Cloud, Osmanthus, Island, Genmai and Nana Shizuoka."
+  },
+  {
+   "kind": "cta",
+   "label": "Sip Munch Cafe · North Austin",
+   "title": "Taste the\nShizuoka Upgrade",
+   "body": "Save this for your next matcha run 📌",
+   "cta": "See you at the counter",
+   "bg": "../../../assets/aligned/nana-shizuoka-v2.jpg"
+  }
+ ]
+}

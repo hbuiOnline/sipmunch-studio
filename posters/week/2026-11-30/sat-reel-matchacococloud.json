@@ -1,0 +1,5 @@
+{ "id": "wk1130-sat-matchacococloud", "template": "styles/reel", "formats": ["story"], "animSeconds": 8,
+  "reel": { "theme": "matcha", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "Top 10 drinks", "text": "Light, fluffy, tropical", "dur": 1.8 },
+    { "type": "photo", "image": "../../../assets/top10/v3/matcha-coco-cloud.jpg", "eyebrow": "Top 10", "name": "Matcha Coco Cloud", "line": "Shizuoka matcha cloud over coconut water, with toasted coconut flakes.", "badge": "Top 10", "focus": "50% 40%", "cropBottom": 0, "dur": 3.6 },
+    { "type": "end", "text": "Your Saturday sip", "cta": "Open today 10 AM – 10 PM", "dur": 2.6 } ] } }

@@ -1,0 +1,18 @@
+{
+ "id": "wk1130-thu-giftguide-03",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "paper",
+  "kind": "drink",
+  "label": "For the coffee addict",
+  "title": "Salted Coffee",
+  "body": "Iced coffee under salted cream",
+  "photo": "../../../../assets/top10/v2/salted-coffee.jpg",
+  "n": 3,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

@@ -1,0 +1,18 @@
+{
+ "id": "wk1130-thu-giftguide-06",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "green",
+  "kind": "cta",
+  "label": "Still can't decide?",
+  "title": "Give a gift card",
+  "body": "Buy one, get a bonus that never expires. On the same card or a second card.",
+  "cta": "Ask at the counter",
+  "n": 6,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

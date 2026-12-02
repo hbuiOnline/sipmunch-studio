@@ -1,0 +1,2 @@
+{ "id": "wk1130-tue-story-goto", "template": "styles/card", "formats": ["story"], "animSeconds": 6,
+  "card": { "kind": "poll", "theme": "green", "eyebrow": "Settle this for us", "text": "What's your go-to Sip Munch order?", "foot": "Reply with your pick 👇" } }

@@ -1,0 +1,5 @@
+{ "id": "wk1130-sun-roastedrice", "template": "styles/reel", "formats": ["story"], "animSeconds": 8,
+  "reel": { "theme": "gold", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "Top 10 drinks", "text": "Cozy in a cup", "dur": 1.8 },
+    { "type": "photo", "image": "../../../assets/top10/v2/roasted-rice.jpg", "eyebrow": "Top 10", "name": "Roasted Rice Milk Tea", "line": "Jasmine tea, roasted rice and milk. Toasty and smooth.", "badge": "Top 10", "focus": "50% 40%", "cropBottom": 0, "dur": 3.6 },
+    { "type": "end", "text": "Sunday sorted", "cta": "Open today 10 AM – 10 PM", "dur": 2.6 } ] } }

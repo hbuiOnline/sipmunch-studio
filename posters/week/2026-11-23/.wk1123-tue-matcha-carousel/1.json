@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-tue-matcha-carousel-01",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "cover",
+  "label": "The Shizuoka Upgrade",
+  "hook": "Why most matcha tastes like grass.\nAnd why ours doesn't.",
+  "body": "We checked the lab numbers on our Shizuoka matcha. Here's what they mean in your cup.",
+  "bg": "../../../../assets/aligned/island-shizuoka.jpg",
+  "n": 1,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

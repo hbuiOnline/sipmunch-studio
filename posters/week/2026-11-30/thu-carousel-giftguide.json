@@ -1,0 +1,8 @@
+{ "id": "wk1130-thu-giftguide", "theme": "paper", "formats": ["ig-feed"],
+  "slides": [
+    { "kind": "cover", "theme": "green", "label": "Sip Munch gift guide 🎁", "hook": "Match the drink\nto the friend", "body": "Swipe to find their order. Or skip the guessing with a gift card." },
+    { "kind": "drink", "label": "For the matcha lover", "title": "Double Shizuoka", "body": "Matcha foam over a matcha latte", "photo": "../../../assets/top10/v2/double-shizuoka.jpg" },
+    { "kind": "drink", "label": "For the coffee addict", "title": "Salted Coffee", "body": "Iced coffee under salted cream", "photo": "../../../assets/top10/v2/salted-coffee.jpg" },
+    { "kind": "drink", "label": "For the boba fan", "title": "Salted Oolong Milk Tea", "body": "Oolong milk tea, salted cream, boba", "photo": "../../../assets/top10/v2/salted-oolong.jpg" },
+    { "kind": "drink", "label": "For the adventurous one", "title": "Kumquat Sugarcane", "body": "Fresh-pressed sugarcane & kumquat", "photo": "../../../assets/top10/v2/kumquat-sugarcane.jpg" },
+    { "kind": "cta", "theme": "green", "label": "Still can't decide?", "title": "Give a gift card", "body": "Buy one, get a bonus that never expires. On the same card or a second card.", "cta": "Ask at the counter" } ] }

@@ -1,0 +1,5 @@
+{ "id": "wk1123-sun-reel-tigerboba-v2", "template": "styles/reel", "formats": ["story"], "animSeconds": 8.4,
+  "reel": { "theme": "gold", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "It's Sunday, so…", "text": "Treat yourself 🐯", "dur": 1.8 },
+    { "type": "photo", "image": "../../../assets/menu-gemini/milk-teas/brown-sugar-tiger-boba-menu-card.jpg", "eyebrow": "Sunday treat", "name": "Brown Sugar Tiger Boba", "line": "Brown sugar stripes, creamy milk tea, chewy boba.", "badge": "Shake it first!", "focus": "50% 25%", "cropBottom": 0.04, "dur": 3.8 },
+    { "type": "end", "text": "Your Sunday boba run", "cta": "Open today 10 AM – 10 PM", "dur": 2.8 } ] } }

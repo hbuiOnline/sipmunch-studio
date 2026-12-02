@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-tue-matcha-carousel-04",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "stat",
+  "stat": "0.9%",
+  "label": "L-theanine",
+  "title": "Calm, steady energy",
+  "body": "Theanine is a big reason matcha feels smooth and focused instead of jittery.",
+  "n": 4,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

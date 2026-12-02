@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-wed-spotlight-cremebrulee",
+ "template": "styles/spotlight",
+ "image": "../../../assets/menu-gemini/coffees/Creme-Brulee.jpg",
+ "formats": [
+  "ig-feed",
+  "story",
+  "gbp"
+ ],
+ "animSeconds": 7,
+ "spot": {
+  "eyebrow": "Cozy-season coffee",
+  "name": "Crème Brûlée Coffee",
+  "line": "Coffee topped with lightly torched brown sugar for a toasty, burnt-caramel finish.",
+  "focus": "38% 50%",
+  "cropBottom": 0.02
+ }
+}

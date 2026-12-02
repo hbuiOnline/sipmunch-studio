@@ -1,0 +1,72 @@
+{
+ "size": [
+  3840,
+  2160
+ ],
+ "rim": 390,
+ "cups": "assets/top10/cups.json",
+ "src": "assets/top10/src",
+ "bg_top": [
+  244,
+  242,
+  238
+ ],
+ "bg_bottom": [
+  236,
+  233,
+  228
+ ],
+ "items": [
+  {
+   "name": "matcha-coco-cloud",
+   "x": 384.0,
+   "base": 918
+  },
+  {
+   "name": "strawberry-matcha",
+   "x": 1152.0,
+   "base": 918
+  },
+  {
+   "name": "double-shizuoka",
+   "x": 1920.0,
+   "base": 918
+  },
+  {
+   "name": "matcha-ube",
+   "x": 2688.0,
+   "base": 918
+  },
+  {
+   "name": "avocado-coconut-cloud",
+   "x": 3456.0,
+   "base": 918
+  },
+  {
+   "name": "pandan-coffee",
+   "x": 384.0,
+   "base": 1912
+  },
+  {
+   "name": "salted-oolong",
+   "x": 1152.0,
+   "base": 1912
+  },
+  {
+   "name": "salted-coffee",
+   "x": 1920.0,
+   "base": 1912
+  },
+  {
+   "name": "roasted-rice",
+   "x": 2688.0,
+   "base": 1912
+  },
+  {
+   "name": "kumquat-sugarcane",
+   "x": 3456.0,
+   "base": 1912
+  }
+ ],
+ "tall_h": 1.81
+}

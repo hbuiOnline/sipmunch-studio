@@ -1,0 +1,18 @@
+{
+ "id": "wk1130-thu-giftguide-04",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "paper",
+  "kind": "drink",
+  "label": "For the boba fan",
+  "title": "Salted Oolong Milk Tea",
+  "body": "Oolong milk tea, salted cream, boba",
+  "photo": "../../../../assets/top10/v2/salted-oolong.jpg",
+  "n": 4,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

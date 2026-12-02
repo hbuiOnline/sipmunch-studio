@@ -1,0 +1,113 @@
+{
+  "id": "top10-draft",
+  "template": "styles/top10",
+  "logoIcon": "../../assets/brand/logo-icon.png",
+  "top10": {
+    "eyebrow": "Sip Munch favorites",
+    "headline": "Top 10 Drinks",
+    "sub": "Our most-ordered drinks. Can't decide? Start here.",
+    "footer": "Add boba, jelly or cream foam to any drink",
+    "items": [
+      {
+        "name": "Island Shizuoka",
+        "desc": "Shizuoka matcha · lychee",
+        "image": "../../assets/bleed/island-shizuoka.jpg",
+        "cup": {
+          "size": [
+            4097,
+            3767
+          ],
+          "bbox": [
+            1753,
+            1819,
+            2347,
+            2679
+          ]
+        },
+        "bg": "#ece4dc"
+      },
+      {
+        "name": "Egg Coffee",
+        "desc": "Vietnamese coffee · egg cream foam",
+        "image": "../../assets/egg/egg-coffee_v2.jpg",
+        "cup": {
+          "size": [
+            1611,
+            2000
+          ],
+          "bbox": [
+            405,
+            610,
+            1225,
+            1765
+          ],
+          "fill": 0.8
+        },
+        "bg": "#2a1a10"
+      },
+      {
+        "name": "Nana Shizuoka",
+        "desc": "Matcha latte · banana foam",
+        "image": "../../assets/bleed/nana-shizuoka-v2.jpg",
+        "cup": {
+          "size": [
+            4097,
+            3767
+          ],
+          "bbox": [
+            1753,
+            1819,
+            2347,
+            2679
+          ]
+        },
+        "bg": "#e9e0d8"
+      },
+      {
+        "name": "Genmai Shizuoka",
+        "desc": "Roasted rice milk tea · matcha",
+        "image": "../../assets/bleed/amber-green-v2.jpg",
+        "cup": {
+          "size": [
+            4097,
+            3767
+          ],
+          "bbox": [
+            1753,
+            1819,
+            2347,
+            2679
+          ]
+        },
+        "bg": "#ede4dc"
+      },
+      {
+        "name": "Tiger Boba",
+        "desc": "Brown sugar boba · fresh milk"
+      },
+      {
+        "name": "Salted Oolong",
+        "desc": "Oolong milk tea · salted cream"
+      },
+      {
+        "name": "Taro Milk Tea",
+        "desc": "Creamy taro · boba"
+      },
+      {
+        "name": "Dragon Twist",
+        "desc": "Dragon fruit · lychee jelly"
+      },
+      {
+        "name": "Thai Tea",
+        "desc": "Classic Thai milk tea"
+      },
+      {
+        "name": "Fresh Sugarcane",
+        "desc": "Pressed fresh · kumquat"
+      }
+    ]
+  },
+  "formats": [
+    "tv-landscape"
+  ]
+}

@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sip Munch//Social Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sip Munch Social
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0e7de54a-5e64-4d53-bdbc-fd2426aa1d2a@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261123T100000
+DTEND;TZID=America/Chicago:20261123T101500
+SUMMARY:SM post: Gift card post (Facebook)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:6747552d-b134-4d41-b045-80d2b29e65dc@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261123T130000
+DTEND;TZID=America/Chicago:20261123T131500
+SUMMARY:ACTION: Gift card poll Story (add Poll sticker)
+DESCRIPTION:Metricool will ping your phone. Tap it > save video > open Instagram > new Story with that video > add Poll sticker: Mom / My bestie / Me 😌 > Your story.\nNo notification? Get the video from Drive: 1123_Mon_Story_GiftCardPoll.mp4\nhttps://drive.google.com/drive/folders/1fanw4SKC1NOw9A51JznEFBxi8klCMgsd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTION: Gift card poll Story (add Poll sticker)
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTION: Gift card poll Story (add Poll sticker)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a20ec540-38dc-40d4-9e12-42bd82faf247@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261123T190000
+DTEND;TZID=America/Chicago:20261123T191500
+SUMMARY:SM post: Gift card post (Instagram)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d8e3c46-f6ab-4f7c-89df-4416b7846ff8@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261124T100000
+DTEND;TZID=America/Chicago:20261124T101500
+SUMMARY:TO DO: Set Thanksgiving CLOSED (special hours)
+DESCRIPTION:Set Thu 11/26 as closed under special hours on Google Business Profile\, Yelp\, Apple Business Connect and Bing Places.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TO DO: Set Thanksgiving CLOSED (special hours)
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TO DO: Set Thanksgiving CLOSED (special hours)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5affe8d-7191-40db-b12b-48ab6b3f4b81@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261124T120000
+DTEND;TZID=America/Chicago:20261124T121500
+SUMMARY:SM post: Matcha carousel (IG + FB)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:e6706340-8c9b-4bab-8521-7eefa75354c9@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261124T160000
+DTEND;TZID=America/Chicago:20261124T161500
+SUMMARY:SM story: Matcha first. Emails later.
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:9bf733b2-9002-4bba-8fbc-ffdfb389ef9d@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261125T113000
+DTEND;TZID=America/Chicago:20261125T114500
+SUMMARY:SM post: Crème Brûlée Coffee (IG + FB)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:845305b4-0894-4850-a2da-450e58c6ddb9@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261125T120000
+DTEND;TZID=America/Chicago:20261125T121500
+SUMMARY:SM post: Crème Brûlée Google update
+DESCRIPTION:Auto-posts from Metricool. Mentions closed Thanksgiving.
+END:VEVENT
+BEGIN:VEVENT
+UID:68b71dda-9973-46f0-a623-f0c3927bb923@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261125T130000
+DTEND;TZID=America/Chicago:20261125T131500
+SUMMARY:SM story: Pre-Thanksgiving to-do list
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:dd059707-9863-442f-ab09-775579920dd5@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261125T170000
+DTEND;TZID=America/Chicago:20261125T171500
+SUMMARY:SM story: Closed Thursday notice
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:2a083660-a1b7-475a-be3c-b310c2902180@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261126T100000
+DTEND;TZID=America/Chicago:20261126T101500
+SUMMARY:SM story: We're closed today (Thanksgiving)
+DESCRIPTION:Auto-posts from Metricool. Store closed.
+END:VEVENT
+BEGIN:VEVENT
+UID:8f622d27-65c8-4bf0-a1c5-64ef7523897a@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261126T110000
+DTEND;TZID=America/Chicago:20261126T111500
+SUMMARY:SM post: Thanksgiving thank-you (IG + FB)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:f9f9a0ec-22bf-4290-9132-19fcf36be667@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261127T113000
+DTEND;TZID=America/Chicago:20261127T114500
+SUMMARY:SM reel: Black Friday gift card Reel (IG + FB)
+DESCRIPTION:Auto-posts from Metricool. Optional: add a trending sound in Instagram after it posts.
+END:VEVENT
+BEGIN:VEVENT
+UID:267781b3-50ea-41d7-abd5-1bf647dda46d@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261127T123000
+DTEND;TZID=America/Chicago:20261127T124500
+SUMMARY:SM story: Gift card tiers
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:b7052829-f99f-4aea-9ef9-71370c596de3@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261127T150000
+DTEND;TZID=America/Chicago:20261127T151500
+SUMMARY:TO DO: Send Claude next week's inputs
+DESCRIPTION:What to push\, hours/closures\, new drinks\, photos/clips\, events\, reviews\, saved references.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TO DO: Send Claude next week's inputs
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TO DO: Send Claude next week's inputs
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b560ae37-02a9-482c-bc19-131d9f02634e@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261128T090000
+DTEND;TZID=America/Chicago:20261128T091500
+SUMMARY:SM post: Gift card Google update
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:b5c47753-bd8b-4b59-9a3e-47c8268b665c@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261128T110000
+DTEND;TZID=America/Chicago:20261128T111500
+SUMMARY:SM reel: Shop small. Sip local. (IG + FB)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:f152c5fa-077d-4374-a505-8f0bdb8e8894@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261129T123000
+DTEND;TZID=America/Chicago:20261129T124500
+SUMMARY:SM reel: Tiger Boba Reel (IG + FB)
+DESCRIPTION:Auto-posts from Metricool.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb6eb077-7f3f-4d24-9076-fb8740fc0ddf@sipmunch-social
+DTSTAMP:20261123T051310Z
+DTSTART;TZID=America/Chicago:20261129T160000
+DTEND;TZID=America/Chicago:20261129T161500
+SUMMARY:ACTION: This-or-that poll Story (add Poll sticker)
+DESCRIPTION:Metricool will ping your phone. Tap it > save video > open Instagram > new Story > add Poll sticker: Tiger Boba 🐯 / Crème Brûlée ☕ > Your story.\nNo notification? Video in Drive: 1129_Sun_Story_ThisOrThat.mp4\nhttps://drive.google.com/drive/folders/1fanw4SKC1NOw9A51JznEFBxi8klCMgsd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTION: This-or-that poll Story (add Poll sticker)
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTION: This-or-that poll Story (add Poll sticker)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

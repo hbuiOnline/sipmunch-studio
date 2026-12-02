@@ -1,0 +1,5 @@
+{ "id": "wk1123-wed-closed-thanksgiving", "template": "styles/reel", "formats": ["story"], "animSeconds": 8.2,
+  "reel": { "theme": "green", "boba": true, "still": 0, "scenes": [
+    { "type": "notice", "eyebrow": "Thanksgiving 🦃", "text": "Closed Thursday 11/26", "line": "Our team is spending the day with family.", "dur": 2.8 },
+    { "type": "notice", "eyebrow": "Back Friday", "text": "10 AM – 10 PM", "line": "Black Friday boba + holiday gift cards 🎁", "dur": 2.8 },
+    { "type": "end", "text": "Stock up today!", "cta": "Open Wed 10 AM – 9 PM", "dur": 2.6 } ] } }

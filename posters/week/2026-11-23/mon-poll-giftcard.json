@@ -1,0 +1,20 @@
+{
+ "id": "wk1123-mon-poll-giftcard",
+ "template": "styles/card",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 6,
+ "card": {
+  "kind": "poll",
+  "theme": "green",
+  "eyebrow": "Holiday gift cards are here",
+  "text": "Who's getting a Sip Munch gift card from you this year?",
+  "options": [
+   "Mom",
+   "My bestie",
+   "Me 😌"
+  ],
+  "foot": "Reply with your pick 👇"
+ }
+}

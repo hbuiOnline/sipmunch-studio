@@ -1,0 +1,111 @@
+{
+ "id": "top10-final",
+ "template": "styles/top10-final",
+ "logoIcon": "../../assets/brand/logo-icon.png",
+ "board": {
+  "bg": "../../assets/top10/lineup_v2.png",
+  "eyebrow": "Sip Munch favorites",
+  "title": "Top 10 Drinks",
+  "intro": [
+   "The drinks our regulars",
+   "order again and again."
+  ],
+  "footL": "Every matcha drink is made with matcha from Shizuoka, Japan",
+  "footR": "Make it yours: sweetness · ice · boba & toppings",
+  "items": [
+   {
+    "name": "Matcha Coco Cloud",
+    "desc": "Matcha cloud, coconut water & flakes",
+    "tag": "",
+    "badge": "",
+    "x": 384.0,
+    "base": 860,
+    "cupH": 481.80350553505536
+   },
+   {
+    "name": "Strawberry Matcha",
+    "desc": "Matcha, milk & strawberry purée",
+    "tag": "",
+    "badge": "",
+    "x": 1152.0,
+    "base": 860,
+    "cupH": 472.6445895522388
+   },
+   {
+    "name": "Double Shizuoka",
+    "desc": "Matcha foam over matcha latte",
+    "tag": "",
+    "badge": "",
+    "x": 1920.0,
+    "base": 860,
+    "cupH": 480.6466729147142
+   },
+   {
+    "name": "Matcha Latte + Ube Foam",
+    "desc": "Matcha latte with ube cream",
+    "tag": "",
+    "badge": "",
+    "x": 2688.0,
+    "base": 860,
+    "cupH": 483.3880037488285
+   },
+   {
+    "name": "Avocado Coconut Cloud",
+    "desc": "Fresh avocado & coconut milk",
+    "tag": "",
+    "badge": "#1 best seller",
+    "x": 3456.0,
+    "base": 860,
+    "cupH": 510.8572895277207
+   },
+   {
+    "name": "Pandan Coffee",
+    "desc": "Iced coffee, pandan cream",
+    "tag": "",
+    "badge": "",
+    "x": 384.0,
+    "base": 1790,
+    "cupH": 479.6175373134328
+   },
+   {
+    "name": "Salted Oolong Milk Tea",
+    "desc": "Oolong milk tea, salted cream",
+    "tag": "",
+    "badge": "",
+    "x": 1152.0,
+    "base": 1790,
+    "cupH": 635.900358422939
+   },
+   {
+    "name": "Salted Coffee",
+    "desc": "Iced coffee, salted cream",
+    "tag": "",
+    "badge": "",
+    "x": 1920.0,
+    "base": 1790,
+    "cupH": 480.6466729147142
+   },
+   {
+    "name": "Roasted Rice Milk Tea",
+    "desc": "Jasmine tea, roasted rice & milk",
+    "tag": "",
+    "badge": "",
+    "x": 2688.0,
+    "base": 1790,
+    "cupH": 651.502688172043
+   },
+   {
+    "name": "Kumquat Sugarcane",
+    "desc": "Fresh-pressed sugarcane & kumquat",
+    "tag": "",
+    "badge": "",
+    "x": 3456.0,
+    "base": 1790,
+    "cupH": 626.3354166666667
+   }
+  ]
+ },
+ "formats": [
+  "tv-landscape"
+ ]
+}

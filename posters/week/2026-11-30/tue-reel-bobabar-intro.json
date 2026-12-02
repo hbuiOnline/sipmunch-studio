@@ -1,0 +1,3 @@
+{ "id": "wk1130-tue-bobabar-intro", "template": "styles/reel", "formats": ["story"], "animSeconds": 2.2,
+  "reel": { "theme": "gold", "boba": true, "still": 0, "scenes": [
+    { "type": "hook", "eyebrow": "Holiday party coming up? 🎄", "text": "We bring the boba bar", "dur": 2.2 } ] } }

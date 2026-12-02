@@ -1,0 +1,3 @@
+{ "id": "wk1123-sun-reel-tigerboba", "template": "styles/spotlight", "image": "../../../assets/menu-gemini/milk-teas/brown-sugar-tiger-boba-menu-card.jpg",
+  "formats": ["story", "ig-feed"], "animSeconds": 7,
+  "spot": { "eyebrow": "Sunday treat", "name": "Brown Sugar Tiger Boba", "line": "Brown sugar stripes, creamy milk tea and chewy boba. Shake before you sip.", "focus": "50% 30%", "cropBottom": 0.04 } }

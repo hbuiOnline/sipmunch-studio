@@ -1,0 +1,244 @@
+{
+  "id": "top10-flat",
+  "template": "styles/top10-shelf",
+  "logoIcon": "../../assets/brand/logo-icon.png",
+  "top10": {
+    "eyebrow": "Sip Munch favorites",
+    "headline": "Top 10 Drinks",
+    "sub": "Our most-ordered drinks. Can't decide? Start here.",
+    "footer": "Add boba, jelly or cream foam to any drink",
+    "items": [
+      {
+        "name": "Island Shizuoka",
+        "desc": "Shizuoka matcha · lychee",
+        "draw": {
+          "layers": [
+            {
+              "c": "#EDEADC",
+              "h": 1
+            }
+          ],
+          "ice": true,
+          "dome": {
+            "c": "#98B64C",
+            "c2": "#B4CC6A",
+            "h": 24,
+            "inside": 0.32,
+            "toppings": [
+              {
+                "type": "crumbs",
+                "c": "#E5B85E",
+                "n": 70,
+                "from": 0.38,
+                "to": 0.95
+              },
+              {
+                "type": "crumbs",
+                "c": "#C98F3A",
+                "n": 30,
+                "from": 0.42,
+                "to": 0.92
+              },
+              {
+                "type": "flakes",
+                "c": "#FBF7EE",
+                "n": 7,
+                "from": 0.05,
+                "to": 0.35
+              }
+            ],
+            "c3": "#7FA03D"
+          }
+        }
+      },
+      {
+        "name": "Egg Coffee",
+        "desc": "Vietnamese coffee · egg cream",
+        "draw": {
+          "layers": [
+            {
+              "c": "#9A6534",
+              "c2": "#6E3F18",
+              "h": 1
+            }
+          ],
+          "ice": true,
+          "dome": {
+            "c": "#EDCF82",
+            "c2": "#F8E6AE",
+            "h": 24,
+            "inside": 0.22,
+            "c3": "#D9AF5C"
+          }
+        }
+      },
+      {
+        "name": "Nana Shizuoka",
+        "desc": "Matcha latte · banana foam",
+        "draw": {
+          "layers": [
+            {
+              "c": "#7C9E47",
+              "h": 0.5
+            },
+            {
+              "c": "#EEE8D3",
+              "h": 0.5,
+              "edge": "marble"
+            }
+          ],
+          "ice": true,
+          "dome": {
+            "c": "#F6EBC4",
+            "c2": "#FFF8E2",
+            "h": 24,
+            "inside": 0.16,
+            "c3": "#E9D9A4"
+          }
+        }
+      },
+      {
+        "name": "Genmai Shizuoka",
+        "desc": "Roasted rice milk tea · matcha",
+        "draw": {
+          "layers": [
+            {
+              "c": "#EAE1C8",
+              "h": 1
+            }
+          ],
+          "ice": true,
+          "dome": {
+            "c": "#98BE55",
+            "c2": "#B6D474",
+            "h": 24,
+            "inside": 0.28,
+            "toppings": [
+              {
+                "type": "dust",
+                "c": "#5E8A2E",
+                "n": 70,
+                "from": 0.3,
+                "to": 0.75
+              }
+            ],
+            "c3": "#7FA640"
+          }
+        }
+      },
+      {
+        "name": "Tiger Boba",
+        "desc": "Brown sugar boba · fresh milk",
+        "draw": {
+          "layers": [
+            {
+              "c": "#F2EADC",
+              "h": 1
+            }
+          ],
+          "stripes": {
+            "c": "#6E3C16"
+          },
+          "boba": {
+            "c": "#3A1E0E"
+          },
+          "ice": true
+        }
+      },
+      {
+        "name": "Salted Oolong",
+        "desc": "Oolong milk tea · salted cream",
+        "draw": {
+          "layers": [
+            {
+              "c": "#C0905F",
+              "c2": "#A87747",
+              "h": 1
+            }
+          ],
+          "ice": true,
+          "dome": {
+            "c": "#F5EEE0",
+            "c2": "#FFFFFF",
+            "h": 12,
+            "inside": 0.18
+          }
+        }
+      },
+      {
+        "name": "Taro Milk Tea",
+        "desc": "Creamy taro · boba",
+        "draw": {
+          "layers": [
+            {
+              "c": "#C7B2DE",
+              "c2": "#A889C6",
+              "h": 1
+            }
+          ],
+          "boba": {
+            "c": "#3A1E0E"
+          },
+          "ice": true
+        }
+      },
+      {
+        "name": "Dragon Twist",
+        "desc": "Dragon fruit · lychee jelly",
+        "draw": {
+          "layers": [
+            {
+              "c": "#E54C80",
+              "c2": "#C42C62",
+              "h": 1
+            }
+          ],
+          "jelly": {
+            "c": "#F7F2E8",
+            "n": 12
+          },
+          "ice": true
+        }
+      },
+      {
+        "name": "Thai Tea",
+        "desc": "Classic Thai milk tea",
+        "draw": {
+          "layers": [
+            {
+              "c": "#E58436",
+              "h": 0.55
+            },
+            {
+              "c": "#F1B27C",
+              "h": 0.45,
+              "edge": "marble"
+            }
+          ],
+          "ice": true
+        }
+      },
+      {
+        "name": "Fresh Sugarcane",
+        "desc": "Pressed fresh · kumquat",
+        "draw": {
+          "layers": [
+            {
+              "c": "#DEDB94",
+              "h": 1
+            }
+          ],
+          "fruit": {
+            "type": "kumquat"
+          },
+          "ice": true
+        }
+      }
+    ],
+    "mode": "flat"
+  },
+  "formats": [
+    "tv-landscape"
+  ],
+  "logoLetters": "../../assets/brand/logo-letters-v3.png"
+}

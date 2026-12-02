@@ -1,0 +1,5 @@
+{ "id": "wk1123-sat-review", "template": "styles/card", "formats": ["ig-feed", "story"], "animSeconds": 6,
+  "_status": "SAMPLE LAYOUT. Replace text/by/source with a real review Han sends. Never edit the customer's words.",
+  "card": { "kind": "review", "theme": "paper", "eyebrow": "Small Business Saturday 💚", "stars": 5,
+    "text": "[A real customer review goes here, word for word. Short ones (1 to 3 sentences) read best.]",
+    "by": "First name + initial", "source": "Google review" } }

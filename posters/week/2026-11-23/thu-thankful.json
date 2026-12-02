@@ -1,0 +1,16 @@
+{
+ "id": "wk1123-thu-thankful",
+ "template": "styles/card",
+ "formats": [
+  "ig-feed",
+  "story"
+ ],
+ "animSeconds": 6,
+ "card": {
+  "kind": "notice",
+  "theme": "green",
+  "eyebrow": "Happy Thanksgiving",
+  "text": "Thankful for every regular, every first-timer and every \"the usual, please.\"",
+  "foot": "Closed today · back Friday 10 AM"
+ }
+}

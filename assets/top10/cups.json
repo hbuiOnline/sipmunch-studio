@@ -1,0 +1,103 @@
+{
+ "_note": "source px, from gridded contact sheet: rim left/right x, top of drink (dome/garnish) y, base y; rim_y = rim centre line y. 22oz cups are scaled to equal rim->base height (tall_h x rim).",
+ "double-shizuoka": {
+  "rim": [
+   408,
+   1471
+  ],
+  "top": 408,
+  "base": 1972,
+  "oz": 16,
+  "rim_y": 590
+ },
+ "matcha-coco-cloud": {
+  "rim": [
+   399,
+   1471
+  ],
+  "top": 408,
+  "base": 1972,
+  "oz": 16,
+  "rim_y": 600
+ },
+ "strawberry-matcha": {
+  "rim": [
+   408,
+   1475
+  ],
+  "top": 427,
+  "base": 1981,
+  "oz": 16,
+  "rim_y": 570
+ },
+ "matcha-ube": {
+  "rim": [
+   408,
+   1471
+  ],
+  "top": 408,
+  "base": 1972,
+  "oz": 16,
+  "rim_y": 600
+ },
+ "avocado-coconut-cloud": {
+  "rim": [
+   450,
+   1425
+  ],
+  "top": 464,
+  "base": 1972,
+  "oz": 16,
+  "rim_y": 650
+ },
+ "pandan-coffee": {
+  "rim": [
+   408,
+   1471
+  ],
+  "top": 408,
+  "base": 1981,
+  "oz": 16,
+  "rim_y": 590
+ },
+ "salted-coffee": {
+  "rim": [
+   408,
+   1475
+  ],
+  "top": 408,
+  "base": 1981,
+  "oz": 16,
+  "rim_y": 590
+ },
+ "salted-oolong": {
+  "rim": [
+   544,
+   1312
+  ],
+  "top": 487,
+  "base": 1985,
+  "oz": 22,
+  "rim_y": 607
+ },
+ "roasted-rice": {
+  "rim": [
+   540,
+   1312
+  ],
+  "top": 418,
+  "base": 1985,
+  "oz": 22,
+  "rim_y": 607
+ },
+ "kumquat-sugarcane": {
+  "rim": [
+   478,
+   1316
+  ],
+  "top": 441,
+  "base": 2103,
+  "oz": 22,
+  "rim_y": 551
+ }
+}

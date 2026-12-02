@@ -1,0 +1,13 @@
+{
+  "id": "wk1123-wed-funny-todo",
+  "template": "styles/card",
+  "card": {
+    "kind": "funny",
+    "theme": "gold",
+    "eyebrow": "Pre-Thanksgiving to-do list",
+    "text": "1. Groceries\n2. Clean the house\n3. Boba run 🧋",
+    "foot": "Sip Munch Cafe · North Austin"
+  },
+  "formats": ["story", "ig-feed"],
+  "animSeconds": 6
+}

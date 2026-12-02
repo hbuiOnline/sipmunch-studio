@@ -1,0 +1,78 @@
+{
+ "id": "top10-tv",
+ "template": "styles/top10-clean",
+ "wordmark": "../../assets/brand/logo-letters-v3-green.png",
+ "board": {
+  "bg": "../../assets/top10/lineup_v2.png",
+  "title": "Top 10 Drinks",
+  "sub": [
+   "Our most-loved drinks.",
+   "Can't decide? Start here."
+  ],
+  "items": [
+   {
+    "name": "Matcha Coco Cloud",
+    "tag": "Shizuoka matcha",
+    "x": 384.0,
+    "base": 950
+   },
+   {
+    "name": "Strawberry Matcha",
+    "tag": "Shizuoka matcha",
+    "x": 1152.0,
+    "base": 950
+   },
+   {
+    "name": "Double Shizuoka",
+    "tag": "Shizuoka matcha",
+    "x": 1920.0,
+    "base": 950
+   },
+   {
+    "name": "Matcha Latte + Ube Foam",
+    "tag": "Shizuoka matcha",
+    "x": 2688.0,
+    "base": 950
+   },
+   {
+    "name": "Avocado Coconut Cloud",
+    "tag": "",
+    "x": 3456.0,
+    "base": 950
+   },
+   {
+    "name": "Pandan Coffee",
+    "tag": "",
+    "x": 384.0,
+    "base": 1880
+   },
+   {
+    "name": "Salted Oolong Milk Tea",
+    "tag": "",
+    "x": 1152.0,
+    "base": 1880
+   },
+   {
+    "name": "Salted Coffee",
+    "tag": "",
+    "x": 1920.0,
+    "base": 1880
+   },
+   {
+    "name": "Roasted Rice Milk Tea",
+    "tag": "",
+    "x": 2688.0,
+    "base": 1880
+   },
+   {
+    "name": "Kumquat Sugarcane",
+    "tag": "",
+    "x": 3456.0,
+    "base": 1880
+   }
+  ]
+ },
+ "formats": [
+  "tv-landscape"
+ ]
+}

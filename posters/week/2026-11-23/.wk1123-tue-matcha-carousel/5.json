@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-tue-matcha-carousel-05",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "stat",
+  "stat": "25.9%",
+  "label": "Fiber",
+  "title": "Whole leaf, every sip",
+  "body": "With matcha you drink the entire stone-ground leaf, not just water steeped through it. That's where the full body comes from.",
+  "n": 5,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

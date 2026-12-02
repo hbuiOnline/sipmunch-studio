@@ -54,7 +54,8 @@ node render.mjs posters/<id>.json                 # formats from the spec
 node render.mjs posters/<id>.json --formats story,ig-feed --motion   # + 6s MP4s for Reels/TikTok
 node render.mjs posters/<id>.json --debug         # draws the safe zones
 ```
-Read every QA line. `⚠` notes (overflow, safe-zone, low-res photo, shrunk headline) must be
+Read every QA line. Layout blocks marked `[data-box]` are collision-checked: any "overlap" or "runs off the canvas" note is a hard stop.
+Then inspect every social size at FULL size (not just thumbnails), especially the bottom third (CTA, logo, small print) — the 2026-11-23 gift card post shipped with an overlapping CTA because only a thumbnail was checked. `⚠` notes (overflow, safe-zone, low-res photo, shrunk headline) must be
 fixed with a per-format `overrides` entry or shorter copy, not ignored. Then **look** at the
 PNGs (montage them and Read the image) before showing the user. Send the contact sheet
 `out/<id>/index.html` or the PNGs with SendUserFile.

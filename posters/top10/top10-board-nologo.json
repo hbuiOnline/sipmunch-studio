@@ -1,0 +1,76 @@
+{
+ "id": "top10-board-nologo",
+ "template": "styles/top10-photo",
+ "logoIcon": "../../assets/brand/logo-icon.png",
+ "board": {
+  "bg": "../../assets/top10/lineup.png",
+  "eyebrow": "Sip Munch favorites",
+  "headline": "Top 10 Drinks",
+  "sub": "Our most-loved drinks. Can't decide? Start here.",
+  "items": [
+   {
+    "name": "Matcha Coco Cloud",
+    "tag": "Shizuoka matcha",
+    "x": 384.0,
+    "base": 918
+   },
+   {
+    "name": "Strawberry Matcha",
+    "tag": "Shizuoka matcha",
+    "x": 1152.0,
+    "base": 918
+   },
+   {
+    "name": "Double Shizuoka",
+    "tag": "Shizuoka matcha",
+    "x": 1920.0,
+    "base": 918
+   },
+   {
+    "name": "Matcha Latte + Ube Foam",
+    "tag": "Shizuoka matcha",
+    "x": 2688.0,
+    "base": 918
+   },
+   {
+    "name": "Avocado Coconut Cloud",
+    "tag": "",
+    "x": 3456.0,
+    "base": 918
+   },
+   {
+    "name": "Pandan Coffee",
+    "tag": "",
+    "x": 384.0,
+    "base": 1912
+   },
+   {
+    "name": "Salted Oolong Milk Tea",
+    "tag": "",
+    "x": 1152.0,
+    "base": 1912
+   },
+   {
+    "name": "Salted Coffee",
+    "tag": "",
+    "x": 1920.0,
+    "base": 1912
+   },
+   {
+    "name": "Roasted Rice Milk Tea",
+    "tag": "",
+    "x": 2688.0,
+    "base": 1912
+   },
+   {
+    "name": "Kumquat Sugarcane",
+    "tag": "",
+    "x": 3456.0,
+    "base": 1912
+   }
+  ]
+ },
+ "formats": [
+  "tv-landscape"
+ ]
+}

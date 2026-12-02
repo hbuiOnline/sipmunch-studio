@@ -1,0 +1,37 @@
+{
+ "id": "wk1123-sat-reel-shopsmall",
+ "template": "styles/reel",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 8.6,
+ "_status": "Backup for Saturday if no real review arrives in time.",
+ "reel": {
+  "theme": "paper",
+  "boba": true,
+  "still": 0,
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "Thank you for shopping small",
+    "text": "Shop small. Sip local.",
+    "dur": 2
+   },
+   {
+    "type": "list",
+    "items": [
+     "Grab a drink",
+     "Grab a gift card",
+     "Tag a friend who shops small"
+    ],
+    "dur": 3.6
+   },
+   {
+    "type": "end",
+    "text": "Thank you for supporting us 💚",
+    "cta": "Open today 10 AM – 10 PM",
+    "dur": 3
+   }
+  ]
+ }
+}

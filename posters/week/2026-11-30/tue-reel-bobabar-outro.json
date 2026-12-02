@@ -1,0 +1,4 @@
+{ "id": "wk1130-tue-bobabar-outro", "template": "styles/reel", "formats": ["story"], "animSeconds": 6.4,
+  "reel": { "theme": "gold", "boba": true, "still": 1, "scenes": [
+    { "type": "list", "title": "Perfect for", "items": ["Office parties", "Family gatherings", "Weddings & showers"], "dur": 3.4 },
+    { "type": "end", "text": "December dates are filling up", "cta": "DM us your date", "dur": 3 } ] } }

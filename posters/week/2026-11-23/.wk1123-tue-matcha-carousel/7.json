@@ -1,0 +1,19 @@
+{
+ "id": "wk1123-tue-matcha-carousel-07",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "cta",
+  "label": "Sip Munch Cafe · North Austin",
+  "title": "Taste the\nShizuoka Upgrade",
+  "body": "Save this for your next matcha run 📌",
+  "cta": "See you at the counter",
+  "bg": "../../../../assets/aligned/nana-shizuoka-v2.jpg",
+  "n": 7,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

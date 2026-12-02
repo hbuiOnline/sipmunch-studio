@@ -1,0 +1,18 @@
+{
+ "id": "wk1130-thu-giftguide-05",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "paper",
+  "kind": "drink",
+  "label": "For the adventurous one",
+  "title": "Kumquat Sugarcane",
+  "body": "Fresh-pressed sugarcane & kumquat",
+  "photo": "../../../../assets/top10/v2/kumquat-sugarcane.jpg",
+  "n": 5,
+  "total": 6
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

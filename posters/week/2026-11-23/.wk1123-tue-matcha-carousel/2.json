@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-tue-matcha-carousel-02",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "stat",
+  "stat": "4.5%",
+  "label": "Nitrogen",
+  "title": "Deep umami",
+  "body": "Shade-growing in Shizuoka keeps more nitrogen in the leaf. In the cup that tastes rich and savory, not sharp and grassy.",
+  "n": 2,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

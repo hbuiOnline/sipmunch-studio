@@ -1,0 +1,17 @@
+{
+ "id": "wk1123-tue-matcha-carousel-06",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "text",
+  "label": "What that means for you",
+  "title": "Smooth. Sweet.\nZero grass.",
+  "body": "Taste it in the Shizuoka Series: Double Shizuoka, Coco Cloud, Osmanthus, Island, Genmai and Nana Shizuoka.",
+  "n": 6,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

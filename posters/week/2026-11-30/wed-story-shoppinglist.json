@@ -1,0 +1,2 @@
+{ "id": "wk1130-wed-story-shopping", "template": "styles/card", "formats": ["story"], "animSeconds": 6,
+  "card": { "kind": "funny", "theme": "gold", "eyebrow": "Holiday shopping list", "text": "1. Gifts\n2. More gifts\n3. Boba for me 🧋" } }

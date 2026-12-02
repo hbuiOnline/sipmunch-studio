@@ -1,0 +1,3 @@
+{ "id": "wk1130-fri-story-pandan", "template": "styles/reel", "formats": ["story"], "animSeconds": 6,
+  "reel": { "theme": "green", "boba": false, "still": 0, "scenes": [
+    { "type": "photo", "image": "../../../assets/top10/v2/pandan-coffee.jpg", "eyebrow": "Top 10 · Friday treat", "name": "Pandan Coffee", "line": "Iced coffee under fragrant pandan cream.", "badge": "Top 10", "focus": "50% 40%", "cropBottom": 0, "dur": 6 } ] } }

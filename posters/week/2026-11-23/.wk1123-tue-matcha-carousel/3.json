@@ -1,0 +1,18 @@
+{
+ "id": "wk1123-tue-matcha-carousel-03",
+ "template": "styles/slide",
+ "slide": {
+  "theme": "matcha",
+  "kind": "stat",
+  "stat": "1.9%",
+  "label": "Amino acids",
+  "title": "Natural sweetness",
+  "body": "Amino acids give matcha its soft, sweet finish. Smooth from the first sip, so it doesn't need heavy syrup.",
+  "n": 3,
+  "total": 7
+ },
+ "formats": [
+  "ig-feed"
+ ],
+ "animSeconds": 6
+}

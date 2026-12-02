@@ -8,6 +8,16 @@ description: Write platform-optimized captions, alt text and Google Business pos
 Rules verified 2026-11-12 (Instagram Help Center, Google Business Profile guidelines, Metricool Help Center).
 Platforms change: re-check the **Platform rules** table every ~6 months or when a post is rejected.
 
+## Date and time: check before every scheduling decision (Han's rule, 2026-11-14)
+- Sip Munch runs on **Austin time (America/Chicago)**. The session clock is UTC and can already be "tomorrow".
+- Before reading any "today / tomorrow / this morning / tonight", or before creating or moving a post, run
+  `TZ=America/Chicago date '+%A %Y-%m-%d %H:%M %Z'` and state the Austin day + time in the reply
+  (e.g. "It's Fri 11/13, 11:20 pm in Austin, so tomorrow = Sat 11/14").
+- Store hours: opens **10:00 am**. New drinks are ready by about **12:00 pm** on launch day: no launch post
+  (any network) before 12:00 pm on the day a drink first goes on sale.
+- When moving posts, move only what conflicts; leave the rest as scheduled. Show the before/after table.
+- After any change, re-read Metricool (getScheduledPosts) and confirm the final times in Austin time.
+
 ## Platform rules
 
 | Platform | Do | Don't |
@@ -46,9 +56,9 @@ decision 2026-11-12). Always confirm the real drink matches the poster before po
 Hashtag bank: brand `#sipmunchcafe` (used since April 2026, keep consistent) · origin `#shizuokamatcha` · local `#austinboba #northaustin #austinfood #austincoffee #atxeats` ·
 category `#matcha #matchalatte #bubbletea #vietnamesecoffee` · series `#shizuokaseries`.
 
-## Metricool mechanics (Free plan)
-- **20 published posts / calendar month**, counted **per network** (IG + FB = 2). Drafts/scheduled don't count until published. Count every plan before scheduling.
-- **Free plan has no Google Drive integration.** Use a public direct link instead: share the single file
+## Metricool mechanics (Starter plan since 2026-11-19: unlimited posts)
+- No monthly post cap any more. Google Drive is linked in Metricool, but the MCP still rejected `/file/d/…/view` links (2026-11-20).
+- Always use a public direct link: share the single file
   "anyone with the link → viewer" (Drive `share_file`, `permissionId: anyoneWithLink`), then pass
   `https://drive.google.com/uc?export=download&id=<FILE_ID>` in `media`. Metricool copies it to its own storage
   (verified 2026-11-12). Share only the files being posted.

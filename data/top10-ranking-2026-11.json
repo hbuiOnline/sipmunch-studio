@@ -1,0 +1,91 @@
+{
+  "source": "Chowbus Sales by Item, 2026-08-14 to 2026-11-11, all channels (POS, Smart Ordering, third party, online)",
+  "rule": "drinks only (food, croffles, add-ons excluded); duplicate names merged (creme brulee coffee + cream brulee coffee)",
+  "top10": [
+    {
+      "rank": 1,
+      "name": "Avocado Coconut Cloud",
+      "qty": 423
+    },
+    {
+      "rank": 2,
+      "name": "Pandan Coffee",
+      "qty": 398
+    },
+    {
+      "rank": 3,
+      "name": "Crème Brûlée Coffee",
+      "qty": 368
+    },
+    {
+      "rank": 4,
+      "name": "Matcha Coco Cloud",
+      "qty": 338
+    },
+    {
+      "rank": 5,
+      "name": "Salted Coffee",
+      "qty": 326
+    },
+    {
+      "rank": 6,
+      "name": "Salted Oolong Milk Tea",
+      "qty": 318
+    },
+    {
+      "rank": 7,
+      "name": "Kumquat Sugarcane",
+      "qty": 317
+    },
+    {
+      "rank": 8,
+      "name": "Strawberry Matcha",
+      "qty": 304
+    },
+    {
+      "rank": 9,
+      "name": "Nước Mát (Artichoke Drink)",
+      "qty": 273
+    },
+    {
+      "rank": 10,
+      "name": "Thai Tea",
+      "qty": 233
+    }
+  ],
+  "next": [
+    {
+      "rank": 11,
+      "name": "Tiger Brown Sugar Boba",
+      "qty": 219
+    },
+    {
+      "rank": 12,
+      "name": "Ube Coffee",
+      "qty": 204
+    },
+    {
+      "rank": 13,
+      "name": "Osmanthus Matcha",
+      "qty": 201
+    }
+  ],
+  "board": {
+    "decided": "2026-11-13 by Han",
+    "note": "Curated by Han from proven sellers (172+ sold each in 90 days). Thai Tea removed; new matcha without sales history kept off. Separate matcha and coffee menus planned. No rank numbers since the order is curated, not by sales. Crème Brûlée Coffee swapped for Salted Coffee (too many prep steps).",
+    "matcha": [
+      "Matcha Coco Cloud (338)",
+      "Strawberry Matcha (304)",
+      "Matcha Latte + Ube Foam (192)",
+      "Double Shizuoka (180)"
+    ],
+    "others": [
+      "Avocado Coconut Cloud (423)",
+      "Pandan Coffee (398)",
+      "Salted Coffee (326)",
+      "Salted Oolong Milk Tea (318)",
+      "Kumquat Sugarcane (317)",
+      "Roasted Rice Milk Tea (172)"
+    ]
+  }
+}

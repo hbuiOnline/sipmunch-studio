@@ -1,0 +1,19 @@
+{
+ "id": "wk1123-sun-poll-thisorthat",
+ "template": "styles/card",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 6,
+ "card": {
+  "kind": "poll",
+  "theme": "gold",
+  "eyebrow": "This or that?",
+  "text": "Pick your cozy drink for the week.",
+  "options": [
+   "Tiger Boba 🐯",
+   "Crème Brûlée ☕"
+  ],
+  "foot": "Reply with your pick 👇"
+ }
+}

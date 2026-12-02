@@ -1,0 +1,4 @@
+{ "id": "wk1123-thu-closed-story", "template": "styles/reel", "formats": ["story"], "animSeconds": 6.2,
+  "reel": { "theme": "green", "boba": true, "still": 0, "scenes": [
+    { "type": "notice", "eyebrow": "Happy Thanksgiving 💚", "text": "We're closed today", "line": "Thankful for every one of you.", "dur": 3.2 },
+    { "type": "end", "text": "See you Friday!", "cta": "Back Fri 10 AM – 10 PM", "dur": 3 } ] } }

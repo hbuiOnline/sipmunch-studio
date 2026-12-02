@@ -1,0 +1,42 @@
+{
+ "id": "wk1123-fri-reel-blackfriday-v2",
+ "template": "styles/reel",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 10.2,
+ "reel": {
+  "theme": "gold",
+  "boba": true,
+  "still": 2,
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "No lines. No stress.",
+    "text": "Black Friday plan:",
+    "dur": 1.8
+   },
+   {
+    "type": "list",
+    "items": [
+     "Skip the mall",
+     "Grab a boba",
+     "Gift cards for everyone"
+    ],
+    "dur": 3.4
+   },
+   {
+    "type": "giftcard",
+    "title": "Buy a gift card, get a bonus",
+    "line": "On the same card or a 2nd card · never expires",
+    "dur": 2.8
+   },
+   {
+    "type": "end",
+    "text": "Gift shopping: done ✓",
+    "cta": "Open today 10 AM – 10 PM",
+    "dur": 2.2
+   }
+  ]
+ }
+}

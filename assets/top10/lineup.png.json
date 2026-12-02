@@ -1,0 +1,122 @@
+[
+ {
+  "name": "matcha-coco-cloud",
+  "x": 384.0,
+  "base": 918,
+  "cx_canvas": 384.0,
+  "rim_y_canvas": 418.85820895522386,
+  "base_canvas": 918.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.6,
+  "_k": 0.36380597014925375,
+  "_top": 349
+ },
+ {
+  "name": "strawberry-matcha",
+  "x": 1152.0,
+  "base": 918,
+  "cx_canvas": 1152.0,
+  "rim_y_canvas": 402.2642924086223,
+  "base_canvas": 918.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.6,
+  "_k": 0.3655107778819119,
+  "_top": 349
+ },
+ {
+  "name": "double-shizuoka",
+  "x": 1920.0,
+  "base": 918,
+  "cx_canvas": 1920.0,
+  "rim_y_canvas": 410.96331138287866,
+  "base_canvas": 918.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.59999999999997,
+  "_k": 0.36688617121354655,
+  "_top": 344
+ },
+ {
+  "name": "matcha-ube",
+  "x": 2688.0,
+  "base": 918,
+  "cx_canvas": 2688.0,
+  "rim_y_canvas": 414.63217309501414,
+  "base_canvas": 918.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.59999999999997,
+  "_k": 0.36688617121354655,
+  "_top": 344
+ },
+ {
+  "name": "avocado-coconut-cloud",
+  "x": 3456.0,
+  "base": 918,
+  "cx_canvas": 3456.0,
+  "rim_y_canvas": 389.19999999999993,
+  "base_canvas": 918.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.6,
+  "_k": 0.4,
+  "_top": 314
+ },
+ {
+  "name": "pandan-coffee",
+  "x": 384.0,
+  "base": 1912,
+  "cx_canvas": 384.0,
+  "rim_y_canvas": 1401.6613358419568,
+  "base_canvas": 1912.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.59999999999997,
+  "_k": 0.36688617121354655,
+  "_top": 1334
+ },
+ {
+  "name": "salted-oolong",
+  "x": 1152.0,
+  "base": 1912,
+  "cx_canvas": 1152.0,
+  "rim_y_canvas": 1206.1000000000001,
+  "base_canvas": 1912.0,
+  "rim_w_canvas": 393.4188679245283,
+  "base_w_canvas": 247.8538867924528,
+  "_k": 0.5122641509433962,
+  "_top": 1144
+ },
+ {
+  "name": "salted-coffee",
+  "x": 1920.0,
+  "base": 1912,
+  "cx_canvas": 1920.0,
+  "rim_y_canvas": 1403.5745079662606,
+  "base_canvas": 1912.0,
+  "rim_w_canvas": 390.0,
+  "base_w_canvas": 288.6,
+  "_k": 0.3655107778819119,
+  "_top": 1337
+ },
+ {
+  "name": "roasted-rice",
+  "x": 2688.0,
+  "base": 1912,
+  "cx_canvas": 2688.0,
+  "rim_y_canvas": 1206.1000000000001,
+  "base_canvas": 1912.0,
+  "rim_w_canvas": 395.46792452830186,
+  "base_w_canvas": 249.14479245283016,
+  "_k": 0.5122641509433962,
+  "_top": 1109
+ },
+ {
+  "name": "kumquat-sugarcane",
+  "x": 3456.0,
+  "base": 1912,
+  "cx_canvas": 3456.0,
+  "rim_y_canvas": 1206.1,
+  "base_canvas": 1912.0,
+  "rim_w_canvas": 381.14961340206185,
+  "base_w_canvas": 240.124256443299,
+  "_k": 0.4548324742268041,
+  "_top": 1156
+ }
+]

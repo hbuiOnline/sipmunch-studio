@@ -1,51 +1,59 @@
 #!/usr/bin/env python3
-"""Cut the cup out of aligned photos (same cup shape for the whole series).
+"""Cut a drink cup out of its studio background -> transparent PNG.
 
-All series photos are aligned first (tools/align.py), so one traced outline fits
-every cup. Writes RGBA PNGs next to the aligned JPGs: <name>_cup.png
-Usage: python3 -I tools/cutout.py assets/cup-shape.json
+    python3 tools/cutout.py assets/top10/v2/strawberry-matcha.jpg [more.jpg ...] [--out assets/cutouts]
+
+Uses the free ISNet background-removal model (tools/models/isnet-general-use.onnx, runs locally with
+onnxruntime, no account, no cost). Writes <name>.png (alpha, cropped to the cup) and <name>_check.jpg
+(the cut-out on magenta) — always look at the check image at full size before using a cut-out.
+If the model file is missing:
+  curl -L -o tools/models/isnet-general-use.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx
 """
-import json, sys
-from pathlib import Path
-from PIL import Image, ImageDraw, ImageFilter
+import sys, os
+import numpy as np, cv2, onnxruntime as ort
 
-cfg = json.loads(Path(sys.argv[1]).read_text()); root = Path(sys.argv[1]).parent
-for f in cfg['files']:
-    src = root / 'aligned' / f
-    im = Image.open(src).convert('RGB'); W, H = im.size
-    S = 4  # supersample for smooth edges
-    m = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(m)
-    sc = lambda pts: [(x * S, y * S) for x, y in pts]
-    dome = cfg['dome']; d.ellipse(sc([(dome['cx'] - dome['rx'], dome['cy'] - dome['ry']), (dome['cx'] + dome['rx'], dome['cy'] + dome['ry'])]), fill=255)
-    d.polygon(sc(cfg['body']), fill=255)
-    b = cfg['base']; d.ellipse(sc([(b['cx'] - b['rx'], b['cy'] - b['ry']), (b['cx'] + b['rx'], b['cy'] + b['ry'])]), fill=255)
-    m = m.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(cfg.get('feather', 1.5)))
-    # Auto-trim above the rim: the traced dome is generic, real foam heights differ per drink. Any pixel
-    # there that matches the studio wall beside the cup (same row) is wall, not foam -> transparent.
-    import numpy as np
-    px = np.asarray(im).astype(np.float32)
-    ma = np.asarray(m).astype(np.float32)
-    rim_y = int(cfg['dome']['cy'])
-    top_y = int(cfg['dome']['cy'] - cfg['dome']['ry']) - 4
-    xl, xr = int(cfg['dome']['cx'] - cfg['dome']['rx']), int(cfg['dome']['cx'] + cfg['dome']['rx'])
-    for y in range(max(top_y, 0), rim_y):
-        wall = np.concatenate([px[y, max(xl - 70, 0):max(xl - 20, 1)], px[y, xr + 20:xr + 70]])
-        if len(wall) < 10: continue
-        ref = np.median(wall, 0)
-        d = np.abs(px[y, xl:xr] - ref).max(1)              # colour distance to the wall on this row
-        tol = cfg.get('wall_tol_per_file', {}).get(f, cfg.get('wall_tol', 10))
-        if tol <= 0: break                                   # trimming disabled for this photo
-        keep = np.clip((d - tol) / 6, 0, 1)
-        ma[y, xl:xr] *= keep
-    m = Image.fromarray(ma.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
-    # background colour = median of the top band (used to blend photo edges into the canvas)
-    import statistics as st
-    band = list(im.crop((0, 0, W, int(H * 0.12))).getdata())
-    bg = '#%02x%02x%02x' % tuple(int(st.median(c[i] for c in band)) for i in range(3))
-    meta = {'image': f, 'cutout': src.stem + '_cup.png', 'size': [W, H], 'bg': bg,
-            'cup_bbox': [min(p[0] for p in cfg['body']), cfg['dome']['cy'] - cfg['dome']['ry'],
-                         max(p[0] for p in cfg['body']), cfg['base']['cy'] + cfg['base']['ry']]}
-    src.with_name(src.stem + '.json').write_text(json.dumps(meta, indent=1))
-    out = im.copy(); out.putalpha(m)
-    out.save(src.with_name(src.stem + '_cup.png'))
-    print('->', src.with_name(src.stem + '_cup.png').name)
+MODEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'models', 'isnet-general-use.onnx')
+_sess = None
+
+def mask_for(img):
+    global _sess
+    if _sess is None:
+        _sess = ort.InferenceSession(MODEL, providers=['CPUExecutionProvider'])
+    H, W = img.shape[:2]
+    x = cv2.resize(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), (1024, 1024), interpolation=cv2.INTER_LANCZOS4).astype(np.float32) / 255
+    x = (x - .5) / 1.0
+    x = x.transpose(2, 0, 1)[None]
+    out = _sess.run(None, {_sess.get_inputs()[0].name: x})[0][0, 0]
+    out = (out - out.min()) / (out.max() - out.min() + 1e-8)
+    return cv2.resize(out, (W, H), interpolation=cv2.INTER_LINEAR)
+
+def cutout(path, out_dir):
+    img = cv2.imread(path)
+    H, W = img.shape[:2]
+    a = mask_for(img)
+    # keep only the main object (drops stray specks)
+    n, lbl, stats, _ = cv2.connectedComponentsWithStats((a > .5).astype(np.uint8), 8)
+    if n > 1:
+        k = 1 + np.argmax(stats[1:, cv2.CC_STAT_AREA])
+        keep = cv2.dilate((lbl == k).astype(np.uint8), np.ones((15, 15), np.uint8))
+        a = a * keep
+    a = np.clip((a - .08) / .84, 0, 1)  # firm up the edge, keep soft anti-aliasing
+    yy, xx = np.where(a > .05)
+    m = int(.02 * max(H, W))
+    y0, y1, x0, x1 = max(0, yy.min() - m), min(H, yy.max() + m), max(0, xx.min() - m), min(W, xx.max() + m)
+    rgba = np.dstack([img, (a * 255).astype(np.uint8)])[y0:y1, x0:x1]
+    name = os.path.splitext(os.path.basename(path))[0]
+    os.makedirs(out_dir, exist_ok=True)
+    cv2.imwrite(os.path.join(out_dir, name + '.png'), rgba)
+    al = rgba[..., 3:] / 255
+    chk = rgba[..., :3] * al + np.array([200, 30, 220]) * (1 - al)
+    cv2.imwrite(os.path.join(out_dir, name + '_check.jpg'), chk.astype(np.uint8))
+    print(f'{name}: {rgba.shape[1]}x{rgba.shape[0]} -> {out_dir}/{name}.png')
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    out = 'assets/cutouts'
+    if '--out' in args:
+        i = args.index('--out'); out = args[i + 1]; del args[i:i + 2]
+    for p in args:
+        cutout(p, out)
