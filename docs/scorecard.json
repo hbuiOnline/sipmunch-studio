@@ -1,0 +1,23 @@
+{
+  "_notes": "Style registry + weekly results for the weekly-autopilot skill. status: active (in rotation) | trial (approved sample, joins via rollout) | pending-sample (not approved yet, never used) | resting | dropped.",
+  "styles": {
+    "pop":            { "template": "styles/pop",       "status": "active", "use": "single-drink Reel/Story, cut-out cup", "lovedByHan": true },
+    "reel":           { "template": "styles/reel",      "status": "active", "use": "multi-scene message Reels (offers, news, countdowns)" },
+    "real-clip":      { "template": "clip edit + end card", "status": "active", "use": "staff phone clips from Drive › Clips", "lovedByHan": true },
+    "card-funny":     { "template": "styles/card",      "status": "active", "use": "funny Stories" },
+    "card-poll":      { "template": "styles/card",      "status": "active", "use": "this-or-that / reply-with-your-pick Stories" },
+    "card-review":    { "template": "styles/card",      "status": "active", "use": "real customer reviews, word for word" },
+    "spotlight":      { "template": "styles/spotlight", "status": "active", "use": "feed drink photo + Google update" },
+    "carousel":       { "template": "tools/carousel.mjs", "status": "active", "use": "education / guides" },
+    "giftcard":       { "template": "styles/giftcard",  "status": "active", "use": "gift card offer (through Dec 31)" },
+    "this-or-that":   { "template": "TBD",              "status": "pending-sample", "use": "two cut-out cups face off, comment 1 or 2" },
+    "build-a-drink":  { "template": "TBD",              "status": "pending-sample", "use": "drink assembles layer by layer" },
+    "pov-meme":       { "template": "TBD",              "status": "pending-sample", "use": "kinetic POV captions over clip or color" },
+    "color-switch":   { "template": "TBD",              "status": "pending-sample", "use": "lineup with per-drink colors; recaps/teasers, not Top 10 features" }
+  },
+  "rollout": ["this-or-that", "pov-meme", "build-a-drink", "color-switch"],
+  "rolloutPerWeek": 2,
+  "clearedFaces": [],
+  "posts": [],
+  "weeks": []
+}
