@@ -9,7 +9,8 @@
   "hook": "WATCH THE UBE DROP", "sub": "MATCHA LATTE + UBE FOAM · TOP 10",
   "mascot": "white-attractive", "mascotPos": "br",   # assets/mascot/<name>.png, br | bl | none
   "end": {"title": "Sip Munch Cafe", "line": "North Austin · open 10 AM", "mascot": "white-hospitality", "secs": 1.6},
-  "color": "#0A3D22" }
+  "color": "#0A3D22",
+  "center": false }                        # true: centre text in a band made tall to hide a big sticker
 Text sits below y=250 so it clears the Story profile bar. The old Instagram stickers in archived clips can't be
 removed from the pixels, so the band covers them; pick start/end so no sticker shows below the band.
 """
@@ -42,9 +43,12 @@ def overlay(sp, path):
     sf = fit(d, sp['sub'], 44, W - 140) if sp.get('sub') else None
     text_bottom = y0 + sum(f.size + 6 for f in fonts) + (sf.size + 10 if sf else 0)
     bh = max(int(H * sp.get('band', .31)), text_bottom + 34)  # band always clears the text
+    if sp.get('center'):  # tall band (big sticker to hide): centre the logo+text block in the space below the profile bar
+        dy = (bh - 10 - text_bottom - 34) // 2
+        y0 += dy; text_bottom += dy
     d.rectangle([0, 0, W, bh], fill=hexrgb(sp.get('color', '#0A3D22')) + (255,))
     d.rectangle([0, bh - 10, W, bh], fill=(251, 184, 97, 255))
-    img.alpha_composite(logo, ((W - logo.width) // 2, 255))
+    img.alpha_composite(logo, ((W - logo.width) // 2, y0 - logo.height - 24))
     y = y0
     for ln, f in zip(lines, fonts):
         d.text((W // 2, y), ln, font=f, fill=(252, 248, 240), anchor='mt'); y += f.size + 6

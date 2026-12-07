@@ -1,0 +1,16 @@
+{
+ "id": "wk1207-wed-story-tip",
+ "template": "styles/card",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 6,
+ "mascot": "white-hospitality",
+ "card": {
+  "kind": "funny",
+  "theme": "gold",
+  "eyebrow": "Order like a regular",
+  "text": "1. Pick your sweetness\n2. Choose your ice\n3. Add boba or toppings",
+  "foot": "Sip Munch Cafe · North Austin"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "wk1207-fri-story-hours",
+ "template": "styles/card",
+ "formats": [
+  "story"
+ ],
+ "animSeconds": 6,
+ "mascot": "green-announce",
+ "card": {
+  "kind": "funny",
+  "theme": "green",
+  "rows": true,
+  "eyebrow": "Winter hours",
+  "text": "Mon–Thu 10 AM – 9 PM\nFri–Sun 10 AM – 10 PM",
+  "foot": "Open till 10 tonight · North Austin"
+ }
+}

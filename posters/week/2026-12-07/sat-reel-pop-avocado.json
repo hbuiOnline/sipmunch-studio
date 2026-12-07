@@ -1,6 +1,6 @@
 { "id": "wk1207-sat-pop-avocado", "template": "styles/pop", "formats": ["story"], "animSeconds": 7.6,
-  "pop": { "drink": "avocado-coconut-cloud", "ratio": 0.66, "short": "Avocado Cloud", "eyebrow": "Top 10 drinks",
-    "hook": "Our most\nunderrated drink?", "layersTitle": "What's inside",
+  "pop": { "drink": "avocado-coconut-cloud", "ratio": 0.66, "short": "Avocado Cloud", "eyebrow": "Sip Munch favorites",
+    "hook": "Our #1\nbest seller", "layersTitle": "What's inside",
     "layers": [ {"label": "Golden toasted coconut", "at": 0.07}, {"label": "Fresh, creamy avocado", "at": 0.45}, {"label": "Silky coconut milk", "at": 0.8} ],
     "name": "Avocado Coconut Cloud", "nameLines": "Avocado\ncoconut cloud", "line": "Fresh, creamy avocado and silky coconut milk, crowned with toasted coconut.",
-    "endTitle": "Try it this weekend", "cta": "Open today 10 AM – 10 PM" } }
+    "endTitle": "See what the hype is about", "cta": "Open today 10 AM – 10 PM" } }
