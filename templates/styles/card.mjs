@@ -17,6 +17,16 @@ import { theme, logo, words, ANIM_CSS, delay } from './_social.mjs';
 const sparkle = (x, y, r, c, o, d) => `<path class="a-pop" style="${delay(d)};transform-box:fill-box;transform-origin:center" opacity="${o}" fill="${c}"
   d="M${x} ${y - r}C${x + r * .15} ${y - r * .15} ${x + r * .15} ${y - r * .15} ${x + r} ${y}C${x + r * .15} ${y + r * .15} ${x + r * .15} ${y + r * .15} ${x} ${y + r}C${x - r * .15} ${y + r * .15} ${x - r * .15} ${y + r * .15} ${x - r} ${y}C${x - r * .15} ${y - r * .15} ${x - r * .15} ${y - r * .15} ${x} ${y - r}Z"/>`;
 
+// numbered list -> one row per item, never wrapping; render.mjs [data-fit-rows] grows/shrinks all rows to one size
+const listRows = (text, size, t) => {
+  let n = 0;
+  const rows = text.split('\n').filter(l => l.trim()).map(l => {
+    const html = words(l, 0.5 + 0.07 * n); n += l.split(/\s+/).filter(Boolean).length;
+    return `<div style="white-space:nowrap;overflow:hidden;padding:.04em 0">${html}</div>`;
+  }).join('');
+  return `<div data-box data-fit-rows="${(size * 1.25).toFixed(0)}" style="font-family:Fraunces,serif;font-weight:900;line-height:1.12;letter-spacing:-.015em;font-size:${size}px;color:${t.ink}">${rows}</div>`;
+};
+
 export default function card(spec, fmt) {
   const { W, H, u, safe } = dims(fmt);
   const c = spec.card, t = theme(c.theme);
@@ -50,8 +60,9 @@ export default function card(spec, fmt) {
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:${u * 4}px ${spec.mascot ? u * (tall ? 30 : 22) : u * 2}px ${u * 4}px ${u * 2}px">
       ${quoteMark}${stars}
       ${c.eyebrow ? `<div class="a-up" style="${delay(.3)};font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:${u * (tall ? 3.6 : 2.8)}px;color:${t.eyebrow || t.accent};margin-bottom:${u * 3}px">${esc(c.eyebrow)}</div>` : ''}
-      <div data-fit style="font-family:${isReview ? "'Plus Jakarta Sans'" : 'Fraunces,serif'};font-weight:${isReview ? 700 : 900};line-height:${listy ? 1.18 : isReview ? 1.28 : 1.05};letter-spacing:${isReview ? '0' : '-.015em'};
-           font-size:${isReview ? size * .62 : size}px;max-height:${H * (tall ? .5 : .52)}px;overflow:hidden;padding:.06em 0">${words(c.text || '')}</div>
+      ${listy ? '' : `<div data-fit style="font-family:${isReview ? "'Plus Jakarta Sans'" : 'Fraunces,serif'};font-weight:${isReview ? 700 : 900};line-height:${listy ? 1.18 : isReview ? 1.28 : 1.05};letter-spacing:${isReview ? '0' : '-.015em'};
+           font-size:${isReview ? size * .62 : size}px;max-height:${H * (tall ? .5 : .52)}px;overflow:hidden;padding:.06em 0">${words(c.text || '')}</div>`}
+      ${listy ? listRows(c.text, size, t) : ''}
       ${by}${options}
     </div>
     <div class="a-fade" style="${delay(after + .3)};display:flex;align-items:center;gap:${u * 2}px;font-weight:700;font-size:${u * (tall ? 3.2 : 2.4)}px;color:${t.soft};letter-spacing:.04em">
