@@ -49,7 +49,7 @@ export default function versus(spec, fmt) {
     ${side(v.a, A, 0)}${side(v.b, B, 1)}
     <div data-box="v" style="position:absolute;left:${X0}px;width:${AW}px;top:${Y0}px;text-align:center">
       <img class="v-up" src="${spec.logoLetters}" style="${dl(.05)};height:${u * 7}px;width:auto;display:inline-block">
-      <div class="vt v-slam" style="${dl(.35)};margin-top:${u * 2}px;font-size:${u * 15}px;color:#FCF8F0;-webkit-text-stroke:${u * .5}px #0A3D22;paint-order:stroke fill">${esc(v.hook || 'This or that?')}</div>
+      <div class="vt v-slam" style="${dl(.35)};margin-top:${u * 2}px;font-size:${Math.min(u * 15, AW / ((v.hook || 'This or that?').length * .47))}px;color:#FCF8F0;-webkit-text-stroke:${u * .5}px #0A3D22;paint-order:stroke fill">${esc(v.hook || 'This or that?')}</div>
     </div>
     <div class="v-vs" style="${dl(.75)};position:absolute;left:${W / 2 - u * 11}px;top:${Y0 + (Y1 - Y0) * .4}px;width:${u * 22}px;height:${u * 22}px">
       <i style="display:flex;width:100%;height:100%;border-radius:50%;background:#FBB861;border:${u * 1.2}px solid #0A3D22;align-items:center;justify-content:center;font:400 ${u * 10}px Anton;color:#0A3D22;font-style:normal">VS</i></div>

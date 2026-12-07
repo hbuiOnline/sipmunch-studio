@@ -1,0 +1,2 @@
+{ "id": "wk1207-fri-story-poll", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "green-funny",
+  "card": { "kind": "poll", "theme": "paper", "eyebrow": "Friday treat", "text": "Sweet or salty?", "options": ["Sweet", "Salty", "Sweet-and-salty"], "foot": "Reply with your pick" } }

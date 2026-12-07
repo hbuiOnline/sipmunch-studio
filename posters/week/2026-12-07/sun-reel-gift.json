@@ -1,0 +1,5 @@
+{ "id": "wk1207-sun-gift", "template": "styles/reel", "formats": ["story"], "animSeconds": 7.6,
+  "reel": { "theme": "green", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "Holiday countdown", "text": "2 weeks to Christmas", "dur": 1.8 },
+    { "type": "giftcard", "title": "The easiest stocking stuffer", "line": "Bonus never expires · same card or a 2nd card", "dur": 3.2 },
+    { "type": "end", "text": "Gift the boba lover", "cta": "Open today 10 AM – 10 PM", "dur": 2.6 } ] } }

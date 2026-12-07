@@ -1,0 +1,2 @@
+{ "id": "wk1207-sat-story-poll", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "white-attractive",
+  "card": { "kind": "poll", "theme": "matcha", "eyebrow": "Be honest", "text": "Have you tried the Avocado Coconut Cloud?", "options": ["Obsessed", "Not yet"], "foot": "Reply with your pick" } }

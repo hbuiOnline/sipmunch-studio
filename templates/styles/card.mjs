@@ -40,12 +40,14 @@ export default function card(spec, fmt) {
     ? `<svg viewBox="0 0 ${W} ${H}" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
         ${sparkle(W * .86, H * (tall ? .3 : .24), u * 4, t.accent, .9, after)}${sparkle(W * .93, H * (tall ? .35 : .31), u * 2, t.accent, .7, after + .1)}${sparkle(W * .1, H * .78, u * 2.6, t.accent, .6, after + .2)}</svg>` : '';
 
+  // optional mascot sticker (spec.mascot resolved by render.mjs), pops in after the headline, bottom-right
+  const mascot = spec.mascot ? `<img class="a-pop" src="${spec.mascot}" style="${delay(after + .25)};position:absolute;right:${safe.right - u * 2}px;bottom:${safe.bottom + u * (tall ? 8 : 6)}px;width:${u * (tall ? 28 : 20)}px;height:auto;z-index:2">` : '';
   return `<style>${ANIM_CSS}</style>
 <div class="canvas" style="background:${t.bg};color:${t.ink}">
-  ${sparks}
+  ${sparks}${mascot}
   <div style="position:absolute;left:${safe.left}px;right:${safe.right}px;top:${safe.top}px;bottom:${safe.bottom}px;display:flex;flex-direction:column">
     <div style="display:flex;justify-content:${tall ? 'center' : 'flex-start'}">${logo(spec, t, u * (tall ? 15 : 9))}</div>
-    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:${u * 4}px ${u * 2}px">
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:${u * 4}px ${spec.mascot ? u * (tall ? 30 : 22) : u * 2}px ${u * 4}px ${u * 2}px">
       ${quoteMark}${stars}
       ${c.eyebrow ? `<div class="a-up" style="${delay(.3)};font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:${u * (tall ? 3.6 : 2.8)}px;color:${t.eyebrow || t.accent};margin-bottom:${u * 3}px">${esc(c.eyebrow)}</div>` : ''}
       <div data-fit style="font-family:${isReview ? "'Plus Jakarta Sans'" : 'Fraunces,serif'};font-weight:${isReview ? 700 : 900};line-height:${listy ? 1.18 : isReview ? 1.28 : 1.05};letter-spacing:${isReview ? '0' : '-.015em'};

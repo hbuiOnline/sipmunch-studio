@@ -1,0 +1,5 @@
+{ "id": "wk1207-fri-saltedcoffee", "template": "styles/reel", "formats": ["story"], "animSeconds": 7.6,
+  "reel": { "theme": "gold", "boba": true, "still": 1, "scenes": [
+    { "type": "hook", "eyebrow": "Friday fuel", "text": "Sweet. Salty. Bold.", "dur": 1.8 },
+    { "type": "photo", "image": "../../../assets/top10/v2/salted-coffee.jpg", "eyebrow": "Top 10", "name": "Salted Coffee", "line": "Bold iced coffee under a rich, sweet-and-salty cream.", "badge": "Top 10", "focus": "50% 42%", "cropBottom": 0, "dur": 3.4 },
+    { "type": "end", "text": "Your Friday treat", "cta": "Open today 10 AM – 10 PM", "dur": 2.4 } ] } }

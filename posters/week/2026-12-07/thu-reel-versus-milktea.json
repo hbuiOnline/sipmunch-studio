@@ -1,0 +1,2 @@
+{ "id": "wk1207-thu-versus", "template": "styles/versus", "formats": ["story"], "animSeconds": 6.5,
+  "versus": { "hook": "Milk tea night", "a": { "drink": "roasted-rice", "name": "Roasted Rice", "desc": "Toasty & nutty" }, "b": { "drink": "salted-oolong", "name": "Salted Oolong", "desc": "Sweet-salty cream" }, "cta": "Comment 1 or 2 👇" } }

@@ -1,0 +1,2 @@
+{ "id": "wk1207-mon-story-poll", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "white-cute",
+  "card": { "kind": "poll", "theme": "matcha", "eyebrow": "Settle this", "text": "Ube or matcha?", "options": ["Ube", "Matcha", "Both, obviously"], "foot": "Reply with your pick" } }

@@ -43,6 +43,7 @@ baseSpec.logoLetters ||= pathToFileURL(join(ROOT, 'assets/brand/logo-letters-v3-
 baseSpec.logoLettersGreen = spec.logoLettersGreen ? asset(spec.logoLettersGreen) : pathToFileURL(join(ROOT, 'assets/brand/logo-letters-v3-green.png')).href;
 if (spec.slide) baseSpec.slide = { ...spec.slide, bg: asset(spec.slide.bg), photo: asset(spec.slide.photo) };
 if (spec.reel) baseSpec.reel = { ...spec.reel, scenes: spec.reel.scenes.map(sc => ({ ...sc, image: asset(sc.image) })) };
+if (spec.pov) baseSpec.cup = pathToFileURL(join(ROOT, 'assets/cutouts', `${spec.pov.drink}.png`)).href;
 // pop: cut-out cup motion. cup defaults to assets/cutouts/<drink>.png (made by tools/cutout.py)
 if (spec.pop) baseSpec.pop = { ...spec.pop, cup: spec.pop.cup ? asset(spec.pop.cup) : pathToFileURL(join(ROOT, 'assets/cutouts', `${spec.pop.drink}.png`)).href };
 // versus: two cut-out cups (default assets/cutouts/<drink>.png) + optional mascot sticker

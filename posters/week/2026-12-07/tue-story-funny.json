@@ -1,0 +1,2 @@
+{ "id": "wk1207-tue-story-funny", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "white-funny",
+  "card": { "kind": "funny", "theme": "paper", "eyebrow": "Tuesday mood", "text": "Me: just one sip.\nAlso me: orders a second one.", "foot": "Sip Munch Cafe · North Austin" } }

@@ -1,0 +1,2 @@
+{ "id": "wk1207-wed-story-poll", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "white-attractive",
+  "card": { "kind": "poll", "theme": "gold", "eyebrow": "Today you are...", "text": "Bright and citrusy or cozy and creamy?", "options": ["Citrusy", "Creamy"], "foot": "Reply with your pick" } }

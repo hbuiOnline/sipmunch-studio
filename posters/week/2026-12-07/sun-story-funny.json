@@ -1,0 +1,2 @@
+{ "id": "wk1207-sun-story-funny", "template": "styles/card", "formats": ["story"], "animSeconds": 6, "mascot": "white-hospitality",
+  "card": { "kind": "funny", "theme": "gold", "eyebrow": "Sunday plan", "text": "Boba. Nap.\nMore boba.", "foot": "Open today 10 AM – 10 PM" } }

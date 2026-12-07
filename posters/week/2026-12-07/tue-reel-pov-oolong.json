@@ -1,0 +1,2 @@
+{ "id": "wk1207-tue-pov-oolong", "template": "styles/pov", "formats": ["story"], "animSeconds": 6.8, "mascot": "white-funny",
+  "pov": { "drink": "salted-oolong", "setup": "POV: you said\n'just one sip'", "punch": "of my\nsalted oolong", "after": "now I need\nmy own", "name": "Salted Oolong Milk Tea", "line": "Smooth oolong milk tea under a silky, sweet-and-salty cream." } }
