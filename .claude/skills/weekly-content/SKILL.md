@@ -55,6 +55,13 @@ describe real ingredients from the menu files, no health claims, no "best".
 Examples: "velvety Shizuoka matcha over silky cold milk and jammy strawberry purée";
 "floral jasmine tea, toasty roasted rice and creamy milk"; "silky pandan cream on bold iced coffee".
 
+## 3a-2. No invented store facts (Han, 2026-12-09)
+Never state how the cafe operates unless Han confirmed it in writing: ordering options, customizations,
+prep steps ("torched in front of you"), ice, sizes, toppings, sweetness levels, services, policies.
+A menu-board phrase is not enough to build a how-to post on: the "Order like a regular / choose your ice"
+card (Dec 9) was wrong because Sip Munch has one kind of ice. If a post needs an operational fact, ask Han
+first or leave it out. Only describe what the photo or clip visibly shows, plus confirmed menu ingredients.
+
 ## 3b. References (weekly, 10 min)
 Pull 3–5 winning examples before building: Meta Ad Library (facebook.com/ads/library: search cafes/boba brands,
 long-running ads = winners), TikTok Creative Center (Top Ads, trending songs/hashtags), Instagram saved collection
